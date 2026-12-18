@@ -36,7 +36,7 @@ Open guides to tax and social benefit legislation: what the law says, how it has
 
 - [Morocco](countries/morocco/index.qmd) [early draft]{.etiquette-compte}
 
-  Guide: [Français]{lang="fr"} · [العربية]{lang="ar"}
+  Guide: [Français]{lang="fr"} · [العربية]{lang="ar"} · Public Policy Lab
 
 - [Paraguay](countries/paraguay/index.qmd) [draft]{.etiquette-compte}
 
