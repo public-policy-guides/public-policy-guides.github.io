@@ -1,0 +1,20 @@
+---
+title: "Paraguay"
+subtitle: "Guía de políticas públicas"
+pagetitle: "Paraguay — Public Policy Guides"
+lang: es
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[English](index.qmd){lang="en" hreflang="en"}
+:::
+
+::: {.objet-precis}
+Una guía abierta y documentada de la legislación tributaria y de protección social de Paraguay: lo que dice la ley, cómo ha cambiado y de dónde viene cada regla, con referencias a los textos oficiales.
+
+[en preparación, aún no publicada]{.etiquette-compte}
+:::

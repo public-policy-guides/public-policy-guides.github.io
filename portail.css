@@ -1,0 +1,5 @@
+/* Règles propres au portail ; le reste vient du socle (_socle_theme.scss, _socle_accueil.html). */
+.retour { font-size: 0.95rem; margin-block-end: 0.5rem; }
+.retour a { text-decoration: none; }
+.sommaire-parties .etiquette-compte { margin-inline-start: 0.4rem; vertical-align: 0.1em; font-weight: 400; }
+.portail-pied { margin-block: 2.5rem 2rem; font-size: 0.85rem; color: var(--bs-secondary-color, #6c757d); }

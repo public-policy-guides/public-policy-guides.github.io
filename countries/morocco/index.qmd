@@ -1,0 +1,31 @@
+---
+title: "Maroc"
+subtitle: "Guide des politiques publiques"
+pagetitle: "Maroc — Public Policy Guides"
+lang: fr
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[العربية](ar.qmd){lang="ar" hreflang="ar"}
+:::
+
+::: {.objet-precis}
+Un guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.
+
+[première ébauche]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [Le guide](https://public-policy-guides.github.io/morocco/fr/)
+
+  Le guide en français, dispositif par dispositif.
+
+- [Sources et corrections](https://github.com/public-policy-guides/morocco)
+
+  Le dépôt du guide : textes, données, et suivi des corrections et commentaires.
+
+:::
