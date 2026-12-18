@@ -16,5 +16,16 @@ lang: en
 ::: {.objet-precis}
 An open, sourced guide to the tax and social benefit legislation of Paraguay: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
 
-[in preparation, not yet published]{.etiquette-compte}
+[draft]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [The guide](https://public-policy-guides.github.io/paraguay/en/)
+
+  The guide in English, scheme by scheme.
+
+- [Sources and corrections](https://github.com/public-policy-guides/paraguay)
+
+  The guide’s repository: texts, data, and tracking of corrections and comments.
+
 :::

@@ -38,7 +38,7 @@ Open guides to tax and social benefit legislation: what the law says, how it has
 
   Guide: [Français]{lang="fr"} · [العربية]{lang="ar"}
 
-- [Paraguay](countries/paraguay/index.qmd) [in preparation, not yet published]{.etiquette-compte}
+- [Paraguay](countries/paraguay/index.qmd) [draft]{.etiquette-compte}
 
   Guide: [English]{lang="en"} · [Español]{lang="es"}
 
