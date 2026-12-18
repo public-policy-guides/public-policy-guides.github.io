@@ -16,5 +16,16 @@ lang: es
 ::: {.objet-precis}
 Una guía abierta y documentada de la legislación tributaria y de protección social de Paraguay: lo que dice la ley, cómo ha cambiado y de dónde viene cada regla, con referencias a los textos oficiales.
 
-[en preparación, aún no publicada]{.etiquette-compte}
+[borrador]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [La guía](https://public-policy-guides.github.io/paraguay/es/)
+
+  La guía en español, dispositivo por dispositivo.
+
+- [Fuentes y correcciones](https://github.com/public-policy-guides/paraguay)
+
+  El repositorio de la guía: textos, datos y seguimiento de las correcciones y los comentarios.
+
 :::
