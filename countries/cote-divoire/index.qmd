@@ -1,0 +1,31 @@
+---
+title: "Côte d’Ivoire"
+subtitle: "Guide des politiques publiques"
+pagetitle: "Côte d’Ivoire — Public Policy Guides"
+lang: fr
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.objet-precis}
+Un guide ouvert et sourcé de la législation fiscale et sociale de la Côte d’Ivoire : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.
+
+[ébauche]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [Le guide](https://public-policy-guides.github.io/cote-divoire/fr/)
+
+  Le guide en français, dispositif par dispositif.
+
+- [Public Policy Lab](https://lab-cote-divoire.tax-benefit.org/)
+
+  Simulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.
+
+- [Sources et corrections](https://github.com/public-policy-guides/cote-divoire)
+
+  Le dépôt du guide : textes, données, et suivi des corrections et commentaires.
+
+:::

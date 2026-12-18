@@ -1,0 +1,20 @@
+---
+title: "Paraguay"
+subtitle: "Public Policy Guide"
+pagetitle: "Paraguay — Public Policy Guides"
+lang: en
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[Español](es.qmd){lang="es" hreflang="es"}
+:::
+
+::: {.objet-precis}
+An open, sourced guide to the tax and social benefit legislation of Paraguay: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+[in preparation, not yet published]{.etiquette-compte}
+:::

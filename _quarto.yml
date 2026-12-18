@@ -1,0 +1,19 @@
+# Portail des Public Policy Guides : site Quarto, même habillage que les guides (thème et style d'accueil du
+# socle, déposés par scripts/deposer_socle.py en `_socle_*`, ignorés par git).
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Public Policy Guides"
+  site-url: https://public-policy-guides.github.io/
+
+lang: en
+
+format:
+  html:
+    theme: [cosmo, _socle_theme.scss]
+    css: portail.css
+    include-in-header: _socle_accueil.html
+    toc: false
+    anchor-sections: false

@@ -1,0 +1,35 @@
+---
+title: "المغرب"
+subtitle: "دليل السياسات العمومية"
+pagetitle: "المغرب — Public Policy Guides"
+lang: ar
+dir: rtl
+format:
+  html:
+    theme: [cosmo, ../../_socle_theme.scss, ../../_socle_rtl.scss]
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[Français](index.qmd){lang="fr" hreflang="fr"}
+:::
+
+::: {.objet-precis}
+دليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في المغرب: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.
+
+[مسودة أولى]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [الدليل](https://public-policy-guides.github.io/morocco/ar/)
+
+  الدليل باللغة العربية، آليةً بآلية.
+
+- [المصادر والتصويبات](https://github.com/public-policy-guides/morocco)
+
+  مستودع الدليل: النصوص والبيانات ومتابعة التصويبات والملاحظات.
+
+:::

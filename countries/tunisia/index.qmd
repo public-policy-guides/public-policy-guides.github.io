@@ -1,0 +1,35 @@
+---
+title: "Tunisie"
+subtitle: "Guide des politiques publiques"
+pagetitle: "Tunisie — Public Policy Guides"
+lang: fr
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[العربية](ar.qmd){lang="ar" hreflang="ar"}
+:::
+
+::: {.objet-precis}
+Un guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.
+
+[le plus complet de la collection]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [Le guide](https://public-policy-guides.github.io/tunisia/fr/)
+
+  Le guide en français, dispositif par dispositif.
+
+- [Public Policy Lab](https://lab-tunisia.tax-benefit.org/)
+
+  Simulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.
+
+- [Sources et corrections](https://github.com/public-policy-guides/tunisia)
+
+  Le dépôt du guide : textes, données, et suivi des corrections et commentaires.
+
+:::

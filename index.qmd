@@ -1,0 +1,51 @@
+---
+title: "Public Policy Guides"
+subtitle: "Tax and social benefit legislation, country by country"
+---
+
+::: {.objet-precis}
+Open guides to tax and social benefit legislation: what the law says, how it has changed, and where each rule comes from, with references to the official texts. Some countries also have a *Public Policy Lab*: an online microsimulation tool (sign-in required) to change a tax or benefit parameter and see its effect on revenue and households.
+:::
+
+## Countries
+
+::: {.sommaire-parties}
+- [Tunisia](countries/tunisia/index.qmd) [most complete]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"} · [العربية]{lang="ar"} · Public Policy Lab
+
+- [Jordan](countries/jordan/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [English]{lang="en"}
+
+- [Egypt](countries/egypt/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [English]{lang="en"}
+
+- [Senegal](countries/senegal/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"} · Public Policy Lab
+
+- [Côte d’Ivoire](countries/cote-divoire/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"} · Public Policy Lab
+
+- [Mali](countries/mali/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"} · Public Policy Lab
+
+- [Morocco](countries/morocco/index.qmd) [early draft]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"} · [العربية]{lang="ar"}
+
+- [Paraguay](countries/paraguay/index.qmd) [in preparation, not yet published]{.etiquette-compte}
+
+  Guide: [English]{lang="en"} · [Español]{lang="es"}
+
+:::
+
+Each guide is a work in progress. Corrections and comments are welcome through the issues of each repository.
+
+::: {.portail-pied}
+Maintained by [Mahdi Ben Jelloul](https://benjello.github.io) · [github.com/public-policy-guides](https://github.com/public-policy-guides)
+:::

@@ -1,0 +1,39 @@
+---
+title: "تونس"
+subtitle: "دليل السياسات العمومية"
+pagetitle: "تونس — Public Policy Guides"
+lang: ar
+dir: rtl
+format:
+  html:
+    theme: [cosmo, ../../_socle_theme.scss, ../../_socle_rtl.scss]
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.lien-langue}
+[Français](index.qmd){lang="fr" hreflang="fr"}
+:::
+
+::: {.objet-precis}
+دليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في تونس: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.
+
+[الأكثر اكتمالاً في السلسلة]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [الدليل](https://public-policy-guides.github.io/tunisia/ar/)
+
+  الدليل باللغة العربية، آليةً بآلية.
+
+- [مختبر السياسات العمومية](https://lab-tunisia.tax-benefit.org/)
+
+  محاكاة على الإنترنت: تعديل معيار جبائي أو اجتماعي ورؤية أثره على الموارد وعلى الأسر. يتطلّب تسجيل الدخول.
+
+- [المصادر والتصويبات](https://github.com/public-policy-guides/tunisia)
+
+  مستودع الدليل: النصوص والبيانات ومتابعة التصويبات والملاحظات.
+
+:::

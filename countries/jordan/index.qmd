@@ -1,0 +1,27 @@
+---
+title: "Jordan"
+subtitle: "Public Policy Guide"
+pagetitle: "Jordan — Public Policy Guides"
+lang: en
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.objet-precis}
+An open, sourced guide to the tax and social benefit legislation of Jordan: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+[draft]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [The guide](https://public-policy-guides.github.io/jordan/en/)
+
+  The guide in English, scheme by scheme.
+
+- [Sources and corrections](https://github.com/public-policy-guides/jordan)
+
+  The guide’s repository: texts, data, and tracking of corrections and comments.
+
+:::
