@@ -24,7 +24,7 @@ format:
 :::
 
 ::: {.sommaire-parties}
-- [الدليل](https://public-policy-guides.github.io/morocco/ar/)
+- [الدليل](/morocco/ar/)
 
   الدليل باللغة العربية، آليةً بآلية.
 

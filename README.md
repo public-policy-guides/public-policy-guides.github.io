@@ -4,8 +4,10 @@ Portal of the [Public Policy Guides](https://public-policy-guides.github.io/): a
 countries covered (`index.qmd`, in English) and one page per country (`countries/<country>/`), written in the
 languages of its guide (first language in `index.qmd`, the others in `<lang>.qmd`; Arabic right-to-left), with
 links to the guide, the Public Policy Lab (when there is one) and the repository. Mirrored daily on
-tax-benefit.org from the `site` branch: the CI force-pushes the rendered site there as a single commit (flat
-history; the mirror runs `git fetch --depth 1` and builds nothing).
+tax-benefit.org from the `site` branch: the CI (on push and every night at 01:30 UTC) force-pushes there, as a
+single commit, the rendered portal plus the `site` branch of each guide (`public-policy-guides/<country>`, published by
+the guide's own workflow) under `/<country>/` (flat history; the mirror runs `git fetch --depth 1` and builds
+nothing). Links to the guides are root-relative (`/tunisia/fr/`), so they stay on the mirror's host.
 
 A Quarto site with the guides' look and feel, taken from socle-socio-fiscal (not copied): theme
 `[cosmo, socle:theme]`, right-to-left layout `socle:rtl`, style of the guides' home pages. The CI

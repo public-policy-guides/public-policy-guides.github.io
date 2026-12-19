@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Chaque nuit avant la recopie de tax-benefit.org (03:20 UTC) : reprend les branches `site` des guides à jour.
+  schedule:
+    - cron: "30 1 * * *"
 
 permissions:
   contents: write  # branche `site` (miroir tax-benefit.org)
@@ -50,22 +53,36 @@ jobs:
       - name: Recette de qualité
         run: uv run ppg-acceptance --site _site
 
-      # Miroir tax-benefit.org (Emmanuel, Newt) : site rendu complet sur la branche `site`, un seul commit réécrit à
-      # chaque publication (historique plat, le miroir fait `git fetch --depth 1`) ; aucun build côté miroir.
+      # Miroir tax-benefit.org (Emmanuel, Newt) : site COMPLET sur la branche `site` — portail + branche `site` de
+      # chaque guide (public-policy-guides/<pays>, publiée par son propre workflow) sous /<pays>/, comme sur Pages.
+      # Un seul commit réécrit à chaque publication (historique plat ; le miroir fait `git fetch --depth 1` et ne
+      # construit rien). Assemblé hors de _site : l'artefact Pages du portail reste inchangé. Un échec n'empêche pas Pages.
       - name: Publier la branche site (miroir tax-benefit.org)
         if: github.ref == 'refs/heads/main'
-        working-directory: _site
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          rm -rf _miroir _guides && cp -a _site _miroir && mkdir _guides
+          for d in countries/*/; do
+            g=$(basename "$d")
+            if git clone -q --depth 1 -b site "https://github.com/${GITHUB_REPOSITORY_OWNER}/$g.git" "_guides/$g"; then
+              rm -rf "_guides/$g/.git" "_guides/$g/.nojekyll"
+              mkdir -p "_miroir/$g" && cp -a "_guides/$g/." "_miroir/$g/"
+              echo "guide $g : $(du -sh "_miroir/$g" | cut -f1)"
+            else
+              echo "::warning::guide $g : pas de branche site (absent du miroir)"
+            fi
+          done
+          cd _miroir
           touch .nojekyll
           git init -q -b site
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -q -m "Site rendu de ${GITHUB_SHA::7} (${GITHUB_REPOSITORY})"
+          git commit -q -m "Site rendu de ${GITHUB_SHA::7} (${GITHUB_REPOSITORY}) + guides"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
-          rm -rf .git
+          du -sh --exclude=.git .
 
       - name: Préparer l'artefact Pages
         uses: actions/upload-pages-artifact@v3

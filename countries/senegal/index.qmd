@@ -16,7 +16,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale du Sénégal : 
 :::
 
 ::: {.sommaire-parties}
-- [Le guide](https://public-policy-guides.github.io/senegal/fr/)
+- [Le guide](/senegal/fr/)
 
   Le guide en français, dispositif par dispositif.
 

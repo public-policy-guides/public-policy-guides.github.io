@@ -20,7 +20,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie :
 :::
 
 ::: {.sommaire-parties}
-- [Le guide](https://public-policy-guides.github.io/tunisia/fr/)
+- [Le guide](/tunisia/fr/)
 
   Le guide en français, dispositif par dispositif.
 

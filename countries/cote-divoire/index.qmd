@@ -16,7 +16,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale de la Côte d�
 :::
 
 ::: {.sommaire-parties}
-- [Le guide](https://public-policy-guides.github.io/cote-divoire/fr/)
+- [Le guide](/cote-divoire/fr/)
 
   Le guide en français, dispositif par dispositif.
 

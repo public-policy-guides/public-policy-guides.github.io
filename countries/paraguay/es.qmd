@@ -20,7 +20,7 @@ Una guía abierta y documentada de la legislación tributaria y de protección s
 :::
 
 ::: {.sommaire-parties}
-- [La guía](https://public-policy-guides.github.io/paraguay/es/)
+- [La guía](/paraguay/es/)
 
   La guía en español, dispositivo por dispositivo.
 
