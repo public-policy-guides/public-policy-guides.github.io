@@ -24,7 +24,7 @@ format:
 :::
 
 ::: {.sommaire-parties}
-- [الدليل](https://public-policy-guides.github.io/tunisia/ar/)
+- [الدليل](/tunisia/ar/)
 
   الدليل باللغة العربية، آليةً بآلية.
 

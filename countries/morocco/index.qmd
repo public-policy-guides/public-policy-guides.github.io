@@ -20,7 +20,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce q
 :::
 
 ::: {.sommaire-parties}
-- [Le guide](https://public-policy-guides.github.io/morocco/fr/)
+- [Le guide](/morocco/fr/)
 
   Le guide en français, dispositif par dispositif.
 

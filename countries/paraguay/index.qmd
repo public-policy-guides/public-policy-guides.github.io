@@ -20,7 +20,7 @@ An open, sourced guide to the tax and social benefit legislation of Paraguay: wh
 :::
 
 ::: {.sommaire-parties}
-- [The guide](https://public-policy-guides.github.io/paraguay/en/)
+- [The guide](/paraguay/en/)
 
   The guide in English, scheme by scheme.
 

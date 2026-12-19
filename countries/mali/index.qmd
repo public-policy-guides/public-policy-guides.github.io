@@ -16,7 +16,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale du Mali : ce qu
 :::
 
 ::: {.sommaire-parties}
-- [Le guide](https://public-policy-guides.github.io/mali/fr/)
+- [Le guide](/mali/fr/)
 
   Le guide en français, dispositif par dispositif.
 
