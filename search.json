@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Public Policy Guides",
+    "section": "",
+    "text": "Open guides to tax and social benefit legislation: what the law says, how it has changed, and where each rule comes from, with references to the official texts. Some countries also have a Public Policy Lab: an online microsimulation tool (sign-in required) to change a tax or benefit parameter and see its effect on revenue and households."
+  },
+  {
+    "objectID": "index.html#countries",
+    "href": "index.html#countries",
+    "title": "Public Policy Guides",
+    "section": "Countries",
+    "text": "Countries\n\n\nTunisia most complete\nGuide: Français · العربية · Public Policy Lab\nJordan draft\nGuide: English\nEgypt draft\nGuide: English\nSenegal draft\nGuide: Français · Public Policy Lab\nCôte d’Ivoire draft\nGuide: Français · Public Policy Lab\nMali draft\nGuide: Français · Public Policy Lab\nMorocco early draft\nGuide: Français · العربية · Public Policy Lab\nParaguay draft\nGuide: English · Español · Public Policy Lab\n\n\nEach guide is a work in progress. Corrections and comments are welcome through the issues of each repository.\n\nMaintained by Mahdi Ben Jelloul · github.com/public-policy-guides"
+  },
+  {
+    "objectID": "countries/paraguay/index.html",
+    "href": "countries/paraguay/index.html",
+    "title": "Paraguay",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nEspañol\n\n\nAn open, sourced guide to the tax and social benefit legislation of Paraguay: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\nPublic Policy Lab\nOnline simulation: change a tax or benefit parameter and see its effect on typical households. Sign-in required.\nSources and corrections\nThe guide’s repository: texts, data, and tracking of corrections and comments."
+  },
+  {
+    "objectID": "countries/jordan/index.html",
+    "href": "countries/jordan/index.html",
+    "title": "Jordan",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nAn open, sourced guide to the tax and social benefit legislation of Jordan: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\nSources and corrections\nThe guide’s repository: texts, data, and tracking of corrections and comments."
+  },
+  {
+    "objectID": "countries/senegal/index.html",
+    "href": "countries/senegal/index.html",
+    "title": "Sénégal",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Sénégal : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\nSources et corrections\nLe dépôt du guide : textes, données, et suivi des corrections et commentaires."
+  },
+  {
+    "objectID": "countries/morocco/ar.html",
+    "href": "countries/morocco/ar.html",
+    "title": "المغرب",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nFrançais\n\n\nدليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في المغرب: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.\nمسودة أولى\n\n\n\nالدليل\nالدليل باللغة العربية، آليةً بآلية.\nمختبر السياسات العمومية\nمحاكاة على الإنترنت: تعديل معيار جبائي أو اجتماعي ورؤية أثره على أسر نموذجية. يتطلّب تسجيل الدخول. الواجهة حالياً بالفرنسية والإنجليزية.\nالمصادر والتصويبات\nمستودع الدليل: النصوص والبيانات ومتابعة التصويبات والملاحظات."
+  },
+  {
+    "objectID": "countries/tunisia/index.html",
+    "href": "countries/tunisia/index.html",
+    "title": "Tunisie",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nالعربية\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nle plus complet de la collection\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\nSources et corrections\nLe dépôt du guide : textes, données, et suivi des corrections et commentaires."
+  },
+  {
+    "objectID": "countries/tunisia/ar.html",
+    "href": "countries/tunisia/ar.html",
+    "title": "تونس",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nFrançais\n\n\nدليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في تونس: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.\nالأكثر اكتمالاً في السلسلة\n\n\n\nالدليل\nالدليل باللغة العربية، آليةً بآلية.\nمختبر السياسات العمومية\nمحاكاة على الإنترنت: تعديل معيار جبائي أو اجتماعي ورؤية أثره على الموارد وعلى الأسر. يتطلّب تسجيل الدخول.\nالمصادر والتصويبات\nمستودع الدليل: النصوص والبيانات ومتابعة التصويبات والملاحظات."
+  },
+  {
+    "objectID": "countries/cote-divoire/index.html",
+    "href": "countries/cote-divoire/index.html",
+    "title": "Côte d’Ivoire",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale de la Côte d’Ivoire : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\nSources et corrections\nLe dépôt du guide : textes, données, et suivi des corrections et commentaires."
+  },
+  {
+    "objectID": "countries/morocco/index.html",
+    "href": "countries/morocco/index.html",
+    "title": "Maroc",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nالعربية\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\npremière ébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur des ménages types. Connexion requise.\nSources et corrections\nLe dépôt du guide : textes, données, et suivi des corrections et commentaires."
+  },
+  {
+    "objectID": "countries/mali/index.html",
+    "href": "countries/mali/index.html",
+    "title": "Mali",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Mali : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\nSources et corrections\nLe dépôt du guide : textes, données, et suivi des corrections et commentaires."
+  },
+  {
+    "objectID": "countries/paraguay/es.html",
+    "href": "countries/paraguay/es.html",
+    "title": "Paraguay",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nEnglish\n\n\nUna guía abierta y documentada de la legislación tributaria y de protección social de Paraguay: lo que dice la ley, cómo ha cambiado y de dónde viene cada regla, con referencias a los textos oficiales.\nborrador\n\n\n\nLa guía\nLa guía en español, dispositivo por dispositivo.\nPublic Policy Lab\nSimulación en línea: modificar un parámetro tributario o social y ver su efecto en hogares tipo. Requiere iniciar sesión.\nFuentes y correcciones\nEl repositorio de la guía: textos, datos y seguimiento de las correcciones y los comentarios."
+  },
+  {
+    "objectID": "countries/egypt/index.html",
+    "href": "countries/egypt/index.html",
+    "title": "Egypt",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nAn open, sourced guide to the tax and social benefit legislation of Egypt: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\nSources and corrections\nThe guide’s repository: texts, data, and tracking of corrections and comments."
+  }
+]
