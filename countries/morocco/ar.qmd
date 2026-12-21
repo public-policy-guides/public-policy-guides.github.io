@@ -34,7 +34,7 @@ format:
 
 - [معايير التشريع](https://parameters.ma.tax-benefit.org/ar/)
 
-  قيم معايير نموذج OpenFisca-Morocco، تاريخاً بتاريخ، مع الإحالة إلى النصوص الرسمية؛ تصدير بصيغتي CSV وXLSX.
+  قيم معايير التشريع، تاريخاً بتاريخ، مع الإحالة إلى النصوص الرسمية؛ تصدير بصيغتي CSV وXLSX.
 
 - [المصادر والتصويبات](https://github.com/public-policy-guides/morocco)
 
