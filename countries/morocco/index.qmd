@@ -28,6 +28,10 @@ Un guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce q
 
   Simulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur des ménages types. Connexion requise.
 
+- [Paramètres de la législation](https://parameters.ma.tax-benefit.org/)
+
+  Les valeurs des paramètres du modèle OpenFisca-Morocco, date par date, avec leurs références officielles ; exports CSV et XLSX.
+
 - [Sources et corrections](https://github.com/public-policy-guides/morocco)
 
   Le dépôt du guide : textes, données, et suivi des corrections et commentaires.
