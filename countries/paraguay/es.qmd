@@ -26,7 +26,7 @@ Una guía abierta y documentada de la legislación tributaria y de protección s
 
 - [Public Policy Lab](https://lab-paraguay.tax-benefit.org/?lang=es)
 
-  Simulación en línea: modificar un parámetro tributario o social y ver su efecto en hogares tipo. Requiere iniciar sesión.
+  Simulación en línea: modificar un parámetro tributario o social y ver su efecto en hogares tipo.
 
 - [Parámetros de la legislación](https://parameters.py.tax-benefit.org/es/)
 

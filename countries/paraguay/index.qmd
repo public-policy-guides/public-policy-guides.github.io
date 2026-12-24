@@ -26,7 +26,7 @@ An open, sourced guide to the tax and social benefit legislation of Paraguay: wh
 
 - [Public Policy Lab](https://lab-paraguay.tax-benefit.org/?lang=en)
 
-  Online simulation: change a tax or benefit parameter and see its effect on typical households. Sign-in required.
+  Online simulation: change a tax or benefit parameter and see its effect on typical households.
 
 - [Legislation parameters](https://parameters.py.tax-benefit.org/)
 

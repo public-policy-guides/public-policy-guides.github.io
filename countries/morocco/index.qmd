@@ -26,7 +26,7 @@ Un guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce q
 
 - [Public Policy Lab](https://lab-morocco.tax-benefit.org/?lang=fr)
 
-  Simulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur des ménages types. Connexion requise.
+  Simulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur des ménages types.
 
 - [Paramètres de la législation](https://parameters.ma.tax-benefit.org/)
 

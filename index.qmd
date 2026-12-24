@@ -4,7 +4,7 @@ subtitle: "Tax and social benefit legislation, country by country"
 ---
 
 ::: {.objet-precis}
-Open guides to tax and social benefit legislation: what the law says, how it has changed, and where each rule comes from, with references to the official texts. Some countries also have a *Public Policy Lab*: an online microsimulation tool (sign-in required) to change a tax or benefit parameter and see its effect on revenue and households; and a public explorer of the *legislation parameters*: their values date by date, with official references.
+Open guides to tax and social benefit legislation: what the law says, how it has changed, and where each rule comes from, with references to the official texts. Some countries also have a *Public Policy Lab*: an online microsimulation tool (sign-in required for some countries) to change a tax or benefit parameter and see its effect on revenue and households; and a public explorer of the *legislation parameters*: their values date by date, with official references.
 :::
 
 ## Countries
