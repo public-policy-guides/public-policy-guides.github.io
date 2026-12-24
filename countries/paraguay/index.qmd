@@ -32,8 +32,8 @@ An open, sourced guide to the tax and social benefit legislation of Paraguay: wh
 
   The values of the legislation’s parameters, date by date, with their official references; CSV and XLSX exports.
 
-- [Sources and corrections](https://github.com/public-policy-guides/paraguay)
+:::
 
-  The guide’s repository: texts, data, and tracking of corrections and comments.
-
+::: {.portail-pied}
+Texts, data and tracking of corrections: [the guide’s repository](https://github.com/public-policy-guides/paraguay).
 :::
