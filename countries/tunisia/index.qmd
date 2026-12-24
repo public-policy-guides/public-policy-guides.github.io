@@ -36,8 +36,8 @@ Un guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie :
 
   Recherche dans le Journal officiel de la République tunisienne : textes, numéros et fac-similés PDF. Connexion requise.
 
-- [Sources et corrections](https://github.com/public-policy-guides/tunisia)
+:::
 
-  Le dépôt du guide : textes, données, et suivi des corrections et commentaires.
-
+::: {.portail-pied}
+Textes, données et suivi des corrections : [le dépôt du guide](https://github.com/public-policy-guides/tunisia).
 :::

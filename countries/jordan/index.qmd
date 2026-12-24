@@ -20,8 +20,8 @@ An open, sourced guide to the tax and social benefit legislation of Jordan: what
 
   The guide in English, scheme by scheme.
 
-- [Sources and corrections](https://github.com/public-policy-guides/jordan)
+:::
 
-  The guide’s repository: texts, data, and tracking of corrections and comments.
-
+::: {.portail-pied}
+Texts, data and tracking of corrections: [the guide’s repository](https://github.com/public-policy-guides/jordan).
 :::
