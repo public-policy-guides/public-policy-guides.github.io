@@ -82,7 +82,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#fea208bacea062dde78760629abce4d6c318ff91" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#6e0862f6c22bf41e0011835b859e012abd3b87c9" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -99,7 +99,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" }]
+requires-dist = [{ name = "ppg-core", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" }]
 
 [[package]]
 name = "pydantic"

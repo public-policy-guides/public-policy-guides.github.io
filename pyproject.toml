@@ -9,4 +9,4 @@ dependencies = ["ppg-core"]
 package = false
 
 [tool.uv.sources]
-ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/public-policy-guides/core.git", branch = "main" }
