@@ -3,10 +3,10 @@ name = "public-policy-guides-portal"
 version = "0.1.0"
 description = "Portal of the Public Policy Guides (Quarto site, look and feel of the guides from socle-socio-fiscal)."
 requires-python = ">=3.11"
-dependencies = ["socle-socio-fiscal"]
+dependencies = ["ppg-core"]
 
 [tool.uv]
 package = false
 
 [tool.uv.sources]
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
