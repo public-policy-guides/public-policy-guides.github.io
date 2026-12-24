@@ -64,3 +64,18 @@ destiné au public → ne pas le lier (question à poser à l'utilisateur au moi
 - Langue servie à la racine de `parameters.py` (en ou es ?) — détermine les préfixes à déclarer côté guide.
 - Terme arabe consacré pour « paramètres » dans les guides.
 - L'explorateur py est-il public et à jour (version du modèle) ?
+
+## État (2026-12-24)
+
+Décisions de l'utilisateur : Paraguay lié ; racine de `parameters.py` = anglais (page en → `/`, page es → `/es/`) ;
+terme arabe laissé au choix → « معايير التشريع », déjà employé par la page Maroc et cohérent avec les guides
+(« المعايير » ×70 dans le guide tunisien ; l'interface de l'explorateur dit « المعلمات »).
+Le Maroc avait déjà ses liens (« Paramètres de la législation ») : Tunisie et Paraguay alignés sur cette formulation.
+Fait : 4 pages pays, `index.qmd`, README ; `_quarto.yml` exclut `docs/` du rendu ; `ppg-acceptance` OK.
+
+Reports :
+- guide `paraguay` : déclarer `[modele] explorateur` (racine en, `prefixes_langue = { es = "/es" }`) ;
+- pages Paraguay et Maroc du portail : le Lab est public depuis le 22/12 (policy-lab-deploy/README), or les pages
+  disent encore « Connexion requise » / « Requiere iniciar sesión » — à corriger (et la phrase « sign-in required »
+  de `index.qmd`) ;
+- explorateurs Sénégal, Mali, Côte d'Ivoire : voir la procédure (réponse du 24/12), à lier quand ils seront en ligne.
