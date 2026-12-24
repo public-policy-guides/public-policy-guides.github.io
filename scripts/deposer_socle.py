@@ -6,8 +6,8 @@ Lancé avant chaque rendu (CI et local) : le portail suit le socle verrouillé d
 
 from pathlib import Path
 
-from socle.depots import contenu
-from socle.ressources import chemin_navigation
+from ppg_core.depots import contenu
+from ppg_core.ressources import chemin_navigation
 
 COULEUR = "#1b6b4f"   # couleur_principale des manifestes des guides (structure-*.yml)
 RACINE = Path(__file__).resolve().parent.parent
