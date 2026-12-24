@@ -3,6 +3,9 @@
 project:
   type: website
   output-dir: _site
+  render:   # notes de travail (docs/) hors du site
+    - "*.qmd"
+    - "countries/"
 
 website:
   title: "Public Policy Guides"

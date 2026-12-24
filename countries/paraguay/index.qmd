@@ -28,6 +28,10 @@ An open, sourced guide to the tax and social benefit legislation of Paraguay: wh
 
   Online simulation: change a tax or benefit parameter and see its effect on typical households. Sign-in required.
 
+- [Legislation parameters](https://parameters.py.tax-benefit.org/)
+
+  The values of the legislation’s parameters, date by date, with their official references; CSV and XLSX exports.
+
 - [Sources and corrections](https://github.com/public-policy-guides/paraguay)
 
   The guide’s repository: texts, data, and tracking of corrections and comments.

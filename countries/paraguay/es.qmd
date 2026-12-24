@@ -28,6 +28,10 @@ Una guía abierta y documentada de la legislación tributaria y de protección s
 
   Simulación en línea: modificar un parámetro tributario o social y ver su efecto en hogares tipo. Requiere iniciar sesión.
 
+- [Parámetros de la legislación](https://parameters.py.tax-benefit.org/es/)
+
+  Los valores de los parámetros de la legislación, fecha por fecha, con sus referencias oficiales; exportación en CSV y XLSX.
+
 - [Fuentes y correcciones](https://github.com/public-policy-guides/paraguay)
 
   El repositorio de la guía: textos, datos y seguimiento de las correcciones y los comentarios.
