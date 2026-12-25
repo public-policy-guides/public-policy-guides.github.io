@@ -9,16 +9,16 @@ totaux:
   niveau3:
     textes: 1
     statistiques: 1
-    microdonnees: 1
+    microdonnees: 4
     modele: 3
     explorateur: 3
     guide: 1
     lab: 6
-  niveau3_total: 16
+  niveau3_total: 19
   niveau2:
     textes: 4
     statistiques: 8
-    microdonnees: 1
+    microdonnees: 4
     modele: 6
     explorateur: 3
     guide: 8
@@ -116,11 +116,11 @@ pays:
         state_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
         phrase_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
       microdonnees:
-        niveau: 0
-        state_en: 'No microdata yet: the lab runs on test cases.'
-        phrase_en: 'No microdata yet: the lab runs on test cases.'
-        state_fr: 'Pas encore de microdonnées : le lab fonctionne sur des cas types.'
-        phrase_fr: 'Pas encore de microdonnées : le lab fonctionne sur des cas types.'
+        niveau: 1
+        state_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
+        phrase_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
+        state_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
+        phrase_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
       modele:
         niveau: 3
         state_en: Released on PyPI; 40 parameter files, all referenced, 978 dated values.
@@ -169,6 +169,14 @@ pays:
         phrase_en: 21 sources registered; dated series for GDP, government operations and prices.
         state_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
         phrase_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
+      microdonnees:
+        niveau: 3
+        state_en: 2011 survey data in the lab.
+        limits_en: EHCVM 2018 and 2021 converted, not yet plugged in.
+        phrase_en: 2011 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.
+        state_fr: Données d'enquête de 2011 intégrées au lab.
+        limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        phrase_fr: Données d'enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
       modele:
         niveau: 3
         state_en: Released on PyPI; 45 parameter files, all referenced.
@@ -217,6 +225,14 @@ pays:
         phrase_en: 13 sources registered; dated series for GDP, government operations and prices; debt series checked.
         state_fr: 13 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix ; séries de dette vérifiées.
         phrase_fr: 13 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix ; séries de dette vérifiées.
+      microdonnees:
+        niveau: 3
+        state_en: 2011 survey data in the lab.
+        limits_en: EHCVM 2018 and 2021 converted, not yet plugged in.
+        phrase_en: 2011 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.
+        state_fr: Données d'enquête de 2011 intégrées au lab.
+        limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        phrase_fr: Données d'enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
       modele:
         niveau: 2
         state_en: Released on PyPI; 24 parameter files, 66% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
@@ -269,6 +285,14 @@ pays:
         phrase_en: 19 sources registered; dated series for government operations and prices.
         state_fr: 19 sources répertoriées ; séries datées des opérations de l'État et des prix.
         phrase_fr: 19 sources répertoriées ; séries datées des opérations de l'État et des prix.
+      microdonnees:
+        niveau: 3
+        state_en: 2014 survey data in the lab.
+        limits_en: EHCVM 2018 and 2021 converted, not yet plugged in.
+        phrase_en: 2014 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.
+        state_fr: Données d'enquête de 2014 intégrées au lab.
+        limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        phrase_fr: Données d'enquête de 2014 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
       modele:
         niveau: 2
         state_en: Released on PyPI; 79 parameter files, 98% referenced.
@@ -451,7 +475,4 @@ pays:
         phrase_en: Comes with the model.
         state_fr: Prévu une fois le modèle construit.
         phrase_fr: Prévu une fois le modèle construit.
-ecartes:
-- sn.microdonnees (dit)
-- ml.microdonnees (dit)
-- ci.microdonnees (dit)
+ecartes: []
