@@ -7,6 +7,9 @@ chiffres.py. Le bloc n'écrit aucune phrase ni adresse en dur : il appelle `{{< 
 Limites : par défaut affichées (`phrase_en`, phrase relue entière) ; `--limites non` n'affiche que `state_en` (la partie
 « limite » découpée dans `limits_en` est masquée ; les phrases non découpées restent entières).
 
+Français : le bloc fr appelle `phrase_fr` / `state_fr` (chiffres.py les tire de `state_fr` / `limits_fr` de carte.yml, avec
+repli sur l'anglais quand `state_fr` manque). Tant qu'un pays affiché n'a pas `state_fr_relu: true`, une note le signale.
+
 Usage : uv run --with pyyaml python scripts/blocs_etat_pays.py [--carte CARTE] [--limites oui|non]
 """
 from __future__ import annotations
@@ -37,9 +40,9 @@ LIENS = {
 TEXTES = {
     "en": {"titre": "Where things stand, country by country", "maillon": "Link in the chain", "etat": "State",
            "intro": "Measured state of each link in the chain, as recorded on {{< var date_carte >}}.", "note": ""},
-    "fr": {"titre": "Où en est chaque pays", "maillon": "Maillon", "etat": "État (en anglais)",
+    "fr": {"titre": "Où en est chaque pays", "maillon": "Maillon", "etat": "État",
            "intro": "État mesuré de chaque maillon de la chaîne, relevé le {{< var date_carte >}}.",
-           "note": "Les descriptions sont celles de l'inventaire mesuré, rédigées en anglais."},
+           "note": "", "brouillon": "Traduction française des descriptions en cours de relecture."},
 }
 
 
@@ -58,7 +61,7 @@ def cle_existe(variables: dict, chemin: str) -> bool:
 
 def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
     t = TEXTES[langue]
-    champ = "phrase_en" if limites else "state_en"
+    champ = ("phrase_" if limites else "state_") + langue
     manquantes: list[str] = []
 
     def var(chemin: str) -> str:
@@ -70,6 +73,9 @@ def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
          f"Limites {'affichées' if limites else 'masquées'}. -->", "", f"## {t['titre']}", "", t["intro"]]
     if t["note"]:
         L += ["", t["note"]]
+    affiches = [p for p in (carte.get("pays") or {}).values() if p.get("state_en_relu") is True]
+    if t.get("brouillon") and any(p.get("state_fr_relu") is not True for p in affiches):
+        L += ["", t["brouillon"]]
     for code, p in (carte.get("pays") or {}).items():
         if p.get("state_en_relu") is not True:
             continue
