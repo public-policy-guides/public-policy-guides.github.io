@@ -6,12 +6,14 @@
 
 Traduction française des descriptions en cours de relecture.
 
+::: {.etat-pays}
+
 ### {{< var pays.tn.nom_fr >}}
 
 [Guide]({{< var pays.tn.liens.guide >}}) · [Lab]({{< var pays.tn.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.tn.liens.lab_public >}}) · [Explorateur des paramètres]({{< var pays.tn.liens.explorateur >}}) · [Page du pays]({{< var pays.tn.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.tn.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.tn.maillons.statistiques.phrase_fr >}} |
 | Microdonnées | {{< var pays.tn.maillons.microdonnees.phrase_fr >}} |
@@ -25,7 +27,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.ma.liens.guide >}}) · [Lab]({{< var pays.ma.liens.lab >}}) · [Explorateur des paramètres]({{< var pays.ma.liens.explorateur >}}) · [Page du pays]({{< var pays.ma.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.ma.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.ma.maillons.statistiques.phrase_fr >}} |
 | Microdonnées | {{< var pays.ma.maillons.microdonnees.phrase_fr >}} |
@@ -39,7 +41,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.sn.liens.guide >}}) · [Lab]({{< var pays.sn.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.sn.liens.lab_public >}}) · [Page du pays]({{< var pays.sn.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.sn.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.sn.maillons.statistiques.phrase_fr >}} |
 | Modèle de microsimulation | {{< var pays.sn.maillons.modele.phrase_fr >}} |
@@ -52,7 +54,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.ml.liens.guide >}}) · [Lab]({{< var pays.ml.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.ml.liens.lab_public >}}) · [Page du pays]({{< var pays.ml.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.ml.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.ml.maillons.statistiques.phrase_fr >}} |
 | Modèle de microsimulation | {{< var pays.ml.maillons.modele.phrase_fr >}} |
@@ -65,7 +67,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.ci.liens.guide >}}) · [Lab]({{< var pays.ci.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.ci.liens.lab_public >}}) · [Page du pays]({{< var pays.ci.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.ci.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.ci.maillons.statistiques.phrase_fr >}} |
 | Modèle de microsimulation | {{< var pays.ci.maillons.modele.phrase_fr >}} |
@@ -78,7 +80,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.py.liens.guide >}}) · [Lab]({{< var pays.py.liens.lab >}}) · [Explorateur des paramètres]({{< var pays.py.liens.explorateur >}}) · [Page du pays]({{< var pays.py.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.py.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.py.maillons.statistiques.phrase_fr >}} |
 | Microdonnées | {{< var pays.py.maillons.microdonnees.phrase_fr >}} |
@@ -92,7 +94,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.eg.liens.guide >}}) · [Page du pays]({{< var pays.eg.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.eg.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.eg.maillons.statistiques.phrase_fr >}} |
 | Microdonnées | {{< var pays.eg.maillons.microdonnees.phrase_fr >}} |
@@ -106,7 +108,7 @@ Traduction française des descriptions en cours de relecture.
 [Guide]({{< var pays.jo.liens.guide >}}) · [Page du pays]({{< var pays.jo.liens.portail >}})
 
 | Maillon | État |
-|---|---|
+|----|------------|
 | Textes juridiques | {{< var pays.jo.maillons.textes.phrase_fr >}} |
 | Statistiques | {{< var pays.jo.maillons.statistiques.phrase_fr >}} |
 | Microdonnées | {{< var pays.jo.maillons.microdonnees.phrase_fr >}} |
@@ -114,3 +116,5 @@ Traduction française des descriptions en cours de relecture.
 | Explorateur des paramètres | {{< var pays.jo.maillons.explorateur.phrase_fr >}} |
 | Guide | {{< var pays.jo.maillons.guide.phrase_fr >}} |
 | Lab de politiques publiques | {{< var pays.jo.maillons.lab.phrase_fr >}} |
+
+:::

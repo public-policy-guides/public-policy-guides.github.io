@@ -76,6 +76,8 @@ def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
     affiches = [p for p in (carte.get("pays") or {}).values() if p.get("state_en_relu") is True]
     if t.get("brouillon") and any(p.get("state_fr_relu") is not True for p in affiches):
         L += ["", t["brouillon"]]
+    # Classe `etat-pays` (portail.css) : tableaux pays resserrés ; colonnes 25/75 (largeurs relatives tirées des tirets).
+    L += ["", "::: {.etat-pays}"]
     for code, p in (carte.get("pays") or {}).items():
         if p.get("state_en_relu") is not True:
             continue
@@ -84,11 +86,12 @@ def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
         morceaux = [f"[{lib}]({var(f'pays.{code}.liens.{k}')})" for k, lib in LIENS[langue].items() if liens.get(k)]
         if morceaux:
             L += [" · ".join(morceaux), ""]
-        L += [f"| {t['maillon']} | {t['etat']} |", "|---|---|"]
+        L += [f"| {t['maillon']} | {t['etat']} |", "|----|------------|"]
         for m in carte["maillons"]:
             e = p.get(m) or {}
             if e and est_mesure(e) and e.get("state_en"):
                 L.append(f"| {MAILLONS[langue][m]} | {var(f'pays.{code}.maillons.{m}.{champ}')} |")
+    L += ["", ":::"]
     if manquantes:
         raise SystemExit("blocs_etat_pays.py : clés absentes de _variables.yml (relancer chiffres.py puis importer_variables.py) : "
                          + ", ".join(manquantes))
