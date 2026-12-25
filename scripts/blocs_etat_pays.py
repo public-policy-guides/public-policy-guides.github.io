@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -39,11 +40,26 @@ LIENS = {
 }
 TEXTES = {
     "en": {"titre": "Where things stand, country by country", "maillon": "Link in the chain", "etat": "State",
-           "intro": "Measured state of each link in the chain, as recorded on {{< var date_carte >}}.", "note": ""},
+           "intro": "Measured state of each link in the chain, as recorded on {date}.", "note": ""},
     "fr": {"titre": "Où en est chaque pays", "maillon": "Maillon", "etat": "État",
-           "intro": "État mesuré de chaque maillon de la chaîne, relevé le {{< var date_carte >}}.",
+           "intro": "État mesuré de chaque maillon de la chaîne, relevé le {date}.",
            "note": "", "brouillon": "Traduction française des descriptions en cours de relecture."},
 }
+
+
+MOIS = {
+    "en": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
+           "December"),
+    "fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre",
+           "décembre"),
+}
+
+
+def date_longue(valeur: object, langue: str) -> str:
+    """`2026-12-24` -> « 24 décembre 2026 » (fr) / « 24 December 2026 » (en), sans dépendre de la locale système."""
+    d = valeur if isinstance(valeur, date) else date.fromisoformat(str(valeur))
+    jour = "1er" if langue == "fr" and d.day == 1 else str(d.day)
+    return f"{jour} {MOIS[langue][d.month - 1]} {d.year}"
 
 
 def est_mesure(e: dict) -> bool:
@@ -70,7 +86,8 @@ def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
         return "{{< var " + chemin + " >}}"
 
     L = ["<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. "
-         f"Limites {'affichées' if limites else 'masquées'}. -->", "", f"## {t['titre']}", "", t["intro"]]
+         f"Limites {'affichées' if limites else 'masquées'}. -->", "", f"## {t['titre']}", "",
+         t["intro"].format(date=date_longue(variables["date_carte"], langue))]
     if t["note"]:
         L += ["", t["note"]]
     affiches = [p for p in (carte.get("pays") or {}).values() if p.get("state_en_relu") is True]

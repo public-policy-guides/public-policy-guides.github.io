@@ -2,9 +2,7 @@
 
 ## Où en est chaque pays
 
-État mesuré de chaque maillon de la chaîne, relevé le {{< var date_carte >}}.
-
-Traduction française des descriptions en cours de relecture.
+État mesuré de chaque maillon de la chaîne, relevé le 24 décembre 2026.
 
 ::: {.etat-pays}
 

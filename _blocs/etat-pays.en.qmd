@@ -2,7 +2,7 @@
 
 ## Where things stand, country by country
 
-Measured state of each link in the chain, as recorded on {{< var date_carte >}}.
+Measured state of each link in the chain, as recorded on 24 December 2026.
 
 ::: {.etat-pays}
 

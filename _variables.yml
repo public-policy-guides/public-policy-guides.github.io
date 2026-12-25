@@ -39,7 +39,7 @@ pays:
   tn:
     nom_fr: Tunisie
     nom_en: Tunisia
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/tunisia/index.html
       guide: https://public-policy-guides.github.io/tunisia/fr/
@@ -96,7 +96,7 @@ pays:
   ma:
     nom_fr: Maroc
     nom_en: Morocco
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/morocco/index.html
       guide: https://public-policy-guides.github.io/morocco/fr/
@@ -150,7 +150,7 @@ pays:
   sn:
     nom_fr: Sénégal
     nom_en: Senegal
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/senegal/index.html
       guide: https://public-policy-guides.github.io/senegal/fr/
@@ -196,7 +196,7 @@ pays:
   ml:
     nom_fr: Mali
     nom_en: Mali
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/mali/index.html
       guide: https://public-policy-guides.github.io/mali/fr/
@@ -248,7 +248,7 @@ pays:
   ci:
     nom_fr: Côte d'Ivoire
     nom_en: Côte d'Ivoire
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/cote-divoire/index.html
       guide: https://public-policy-guides.github.io/cote-divoire/fr/
@@ -296,7 +296,7 @@ pays:
   py:
     nom_fr: Paraguay
     nom_en: Paraguay
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/paraguay/index.html
       guide: https://public-policy-guides.github.io/paraguay/en/
@@ -350,7 +350,7 @@ pays:
   eg:
     nom_fr: Égypte
     nom_en: Egypt
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/egypt/index.html
       guide: https://public-policy-guides.github.io/egypt/
@@ -402,7 +402,7 @@ pays:
   jo:
     nom_fr: Jordanie
     nom_en: Jordan
-    state_fr_relu: false
+    state_fr_relu: true
     liens:
       portail: https://public-policy-guides.github.io/countries/jordan/index.html
       guide: https://public-policy-guides.github.io/jordan/en/
