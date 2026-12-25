@@ -1,0 +1,4 @@
+# Profil local (`--profile local`) : rend visibles les pages brouillons (draft: true), p. ex. about.qmd, pour relecture
+# en local. Jamais utilisé par la CI : sans ce profil, les brouillons sont rendus vides et non liés (draft-mode: gone).
+website:
+  draft-mode: visible

@@ -1,0 +1,26 @@
+---
+title: "Le projet"
+pagetitle: "Le projet — Public Policy Guides"
+lang: fr
+# Non publiée : page brouillon, liée ni depuis la navigation ni depuis l'accueil. Avec le réglage par défaut du site
+# (`draft-mode: gone`), `quarto render` (CI) l'écrit vide et non liée. Vue locale :
+# `quarto render about.fr.qmd --profile local` (_quarto-local.yml : draft-mode: visible).
+# Publication seulement sur accord de l'auteur : retirer alors `draft: true`.
+draft: true
+---
+
+::: {.retour}
+[English version](about.qmd){lang="en"}
+:::
+
+{{< include _blocs/pitch-150.fr.qmd >}}
+
+{{< include _blocs/chaine.fr.qmd >}}
+
+{{< include _blocs/methode.fr.qmd >}}
+
+{{< include _blocs/etat-pays.fr.qmd >}}
+
+{{< include _blocs/ouverture.fr.qmd >}}
+
+{{< include _blocs/contribuer.fr.qmd >}}

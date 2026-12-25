@@ -1,0 +1,25 @@
+---
+title: "About the project"
+pagetitle: "About — Public Policy Guides"
+# Not published: draft page, not linked from the navigation nor the home page. With the site default
+# (`draft-mode: gone`), `quarto render` (CI) writes it empty and unlinked. Local view:
+# `quarto render about.qmd --profile local` (_quarto-local.yml sets draft-mode: visible).
+# Publication only with the author's agreement: then remove `draft: true`.
+draft: true
+---
+
+::: {.retour}
+[Version française](about.fr.qmd){lang="fr"}
+:::
+
+{{< include _blocs/pitch-150.en.qmd >}}
+
+{{< include _blocs/chaine.en.qmd >}}
+
+{{< include _blocs/methode.en.qmd >}}
+
+{{< include _blocs/etat-pays.en.qmd >}}
+
+{{< include _blocs/ouverture.en.qmd >}}
+
+{{< include _blocs/contribuer.en.qmd >}}
