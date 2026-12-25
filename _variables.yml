@@ -161,8 +161,8 @@ pays:
         niveau: 1
         state_en: 658 official journal issues collected for every year since 2020; 227 with OCR.
         phrase_en: 658 official journal issues collected for every year since 2020; 227 with OCR.
-        state_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 avec reconnaissance optique des caractères.
-        phrase_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 avec reconnaissance optique des caractères.
+        state_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
+        phrase_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
       statistiques:
         niveau: 2
         state_en: 21 sources registered; dated series for GDP, government operations and prices.
@@ -385,8 +385,8 @@ pays:
         niveau: 0
         state_en: Comes with the model.
         phrase_en: Comes with the model.
-        state_fr: Viendra avec le modèle.
-        phrase_fr: Viendra avec le modèle.
+        state_fr: Prévu une fois le modèle construit.
+        phrase_fr: Prévu une fois le modèle construit.
       guide:
         niveau: 2
         state_en: Online in English, about 90,000 words, 180 legal texts cited.
@@ -397,8 +397,8 @@ pays:
         niveau: 0
         state_en: Comes with the model.
         phrase_en: Comes with the model.
-        state_fr: Viendra avec le modèle.
-        phrase_fr: Viendra avec le modèle.
+        state_fr: Prévu une fois le modèle construit.
+        phrase_fr: Prévu une fois le modèle construit.
   jo:
     nom_fr: Jordanie
     nom_en: Jordan
@@ -437,8 +437,8 @@ pays:
         niveau: 0
         state_en: Comes with the model.
         phrase_en: Comes with the model.
-        state_fr: Viendra avec le modèle.
-        phrase_fr: Viendra avec le modèle.
+        state_fr: Prévu une fois le modèle construit.
+        phrase_fr: Prévu une fois le modèle construit.
       guide:
         niveau: 2
         state_en: Online in English, 6 policy instruments.
@@ -449,8 +449,8 @@ pays:
         niveau: 0
         state_en: Comes with the model.
         phrase_en: Comes with the model.
-        state_fr: Viendra avec le modèle.
-        phrase_fr: Viendra avec le modèle.
+        state_fr: Prévu une fois le modèle construit.
+        phrase_fr: Prévu une fois le modèle construit.
 ecartes:
 - sn.microdonnees (dit)
 - ml.microdonnees (dit)
