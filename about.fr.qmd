@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.retour}
-[English version](about.qmd){lang="en"}
+[← Public Policy Guides](index.qmd) · [English version](about.qmd){lang="en"}
 :::
 
 {{< include _blocs/pitch-150.fr.qmd >}}

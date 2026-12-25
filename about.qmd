@@ -4,7 +4,7 @@ pagetitle: "About — Public Policy Guides"
 ---
 
 ::: {.retour}
-[Version française](about.fr.qmd){lang="fr"}
+[← Public Policy Guides](index.qmd) · [Version française](about.fr.qmd){lang="fr"}
 :::
 
 {{< include _blocs/pitch-150.en.qmd >}}
