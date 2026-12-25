@@ -51,7 +51,7 @@ jobs:
         run: uv run ppg-optimize --site _site --steps polices
 
       - name: Recette de qualité
-        run: uv run ppg-acceptance --site _site
+        run: uv run ppg-acceptance --site _site --mentions "tax_benefit,CountryTaxBenefitSystem"  # portail : OpenFisca nommé (Q31, décision de l'auteur 25/12)
 
       # Miroir tax-benefit.org (Emmanuel, Newt) : site COMPLET sur la branche `site` — portail + branche `site` de
       # chaque guide (public-policy-guides/<pays>, publiée par son propre workflow) sous /<pays>/, comme sur Pages.

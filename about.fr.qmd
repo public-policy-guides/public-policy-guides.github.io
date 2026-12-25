@@ -1,0 +1,21 @@
+---
+title: "Le projet"
+pagetitle: "Le projet — Public Policy Guides"
+lang: fr
+---
+
+::: {.retour}
+[← Public Policy Guides](index.qmd) · [English version](about.qmd){lang="en"}
+:::
+
+{{< include _blocs/pitch-150.fr.qmd >}}
+
+{{< include _blocs/chaine.fr.qmd >}}
+
+{{< include _blocs/methode.fr.qmd >}}
+
+{{< include _blocs/etat-pays.fr.qmd >}}
+
+{{< include _blocs/ouverture.fr.qmd >}}
+
+{{< include _blocs/contribuer.fr.qmd >}}

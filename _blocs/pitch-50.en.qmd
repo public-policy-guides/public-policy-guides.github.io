@@ -1,0 +1,3 @@
+<!-- Bloc de présentation « pitch-50 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+Public Policy Guides document tax and social benefit legislation country by country, citing the official texts. Guides are online for {{< var totaux.liens_guide >}} countries; {{< var totaux.niveau2.modele >}} also have an OpenFisca microsimulation model, and {{< var totaux.liens_lab >}} a policy lab to simulate reforms. Guides and models are developed in public repositories.

@@ -1,0 +1,11 @@
+<!-- Bloc de présentation « contribuer » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Contribuer
+
+Corrections et commentaires sont bienvenus par les tickets de chaque dépôt. L'aide est particulièrement utile pour :
+
+- **relire** un guide ou un chapitre au regard du droit d'un pays que vous connaissez ;
+- **traduire ou relire une langue**, en particulier l'arabe ;
+- **fournir des textes juridiques** (journaux officiels, lois, circulaires) difficiles à obtenir en ligne ;
+- **fournir des statistiques ou des données d'enquête** pour comparer les modèles aux chiffres publiés ;
+- **utiliser un lab** et nous dire ce qui manque ou ce qui est faux.

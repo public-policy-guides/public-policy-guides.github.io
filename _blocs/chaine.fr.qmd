@@ -1,0 +1,12 @@
+<!-- Bloc de présentation « chaine » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## De la loi au lab
+
+1. **Textes juridiques.** Journaux officiels et lois sont collectés, avec la trace de la provenance de chaque fichier.
+2. **Paramètres sourcés.** Chaque taux, seuil et montant est consigné avec sa date d'effet et la référence du texte qui le fixe.
+3. **Modèle.** Un modèle de microsimulation OpenFisca calcule impôts, cotisations et prestations à partir de ces paramètres. Des modèles sont publiés pour {{< var totaux.niveau2.modele >}} pays.
+4. **Explorateur des paramètres.** Un site public montre les valeurs de chaque paramètre date par date, avec leurs références. En ligne pour {{< var totaux.liens_explorateur >}} pays.
+5. **Guide.** Chaque dispositif est décrit avec son histoire, ses textes, ses montants et ses sources. En ligne pour {{< var totaux.liens_guide >}} pays.
+6. **Lab.** Un outil en ligne pour changer un paramètre et en voir l'effet, sur des cas types ou sur des données d'enquête auprès des ménages. Ouvert pour {{< var totaux.liens_lab >}} pays ; {{< var totaux.liens_lab_public >}} ont aussi une version publique, sans compte et sans données d'enquête.
+
+C'est une chaîne, pas un ordre obligé : on peut entrer par n'importe quel maillon, et les maillons voisins sont tenus en phase (le guide et le modèle partagent les mêmes paramètres et les mêmes références).

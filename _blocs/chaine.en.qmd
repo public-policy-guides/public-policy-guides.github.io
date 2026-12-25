@@ -1,0 +1,12 @@
+<!-- Bloc de présentation « chaine » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## From the law to the policy lab
+
+1. **Legal texts.** Official gazettes and laws are collected, with a record of where each file comes from.
+2. **Sourced parameters.** Each rate, threshold and amount is written down with the date it applies from and a reference to the text that sets it.
+3. **Model.** An OpenFisca microsimulation model computes taxes, contributions and benefits from these parameters. Models are released for {{< var totaux.niveau2.modele >}} countries.
+4. **Parameter explorer.** A public site shows each parameter's values date by date, with their references. Online for {{< var totaux.liens_explorateur >}} countries.
+5. **Guide.** Each policy instrument is described with its history, legal texts, amounts and sources. Online for {{< var totaux.liens_guide >}} countries.
+6. **Policy lab.** An online tool to change a parameter and see its effect, on test cases or on household survey data. Running for {{< var totaux.liens_lab >}} countries; {{< var totaux.liens_lab_public >}} also have a public version, without sign-in and without survey data.
+
+This is a chain, not a fixed order: work can start from any link, and neighbouring links are kept in step (the guide and the model share the same parameters and references).

@@ -1,0 +1,8 @@
+<!-- Bloc de présentation « ouverture » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Open by design
+
+- **Free software.** The models are built on OpenFisca, a free software microsimulation engine, and released as Python packages.
+- **Public repositories.** Guides and models are developed on public repositories; their history, issues and corrections are visible.
+- **Sources cited.** The guides cite {{< var totaux.textes_cites_en >}} legal texts, {{< var totaux.textes_cites_avec_lien >}} of them with a link to the text; model parameters carry their legal references.
+- **Survey data protected.** Where a policy lab uses household survey data, access is by invitation; the public versions of the labs run on test cases only.

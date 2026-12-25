@@ -1,0 +1,9 @@
+<!-- Bloc de présentation « methode » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Méthode
+
+- **Chaque chiffre a une source.** Les montants et les taux des guides et des modèles renvoient au texte officiel qui les fixe, avec leur date d'effet.
+- **Les mêmes paramètres partout.** Le guide et le modèle d'un pays déclarent les mêmes paramètres ; des contrôles mesurent leur concordance.
+- **Un état mesuré, pas annoncé.** Pour chaque pays et chaque maillon, l'état est relevé par inventaire (fichiers comptés, sites testés, versions lues) et daté. Ce qui n'est pas mesuré n'est pas affiché.
+- **Les limites sont dites.** Ce qui manque ou reste à faire est écrit à côté de ce qui existe.
+- **Un modèle minimal mais juste d'abord.** Un modèle commence par quelques dispositifs et s'étend ; les données d'enquête sont ajoutées au lab là où elles existent.

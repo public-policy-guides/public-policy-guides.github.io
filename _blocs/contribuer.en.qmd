@@ -1,0 +1,11 @@
+<!-- Bloc de présentation « contribuer » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Contribute
+
+Corrections and comments are welcome through the issues of each repository. Help is especially useful to:
+
+- **review** a guide or a chapter against the law of a country you know;
+- **translate or review a language**, in particular Arabic;
+- **provide legal texts** (official gazettes, laws, circulars) that are hard to obtain online;
+- **provide statistics or survey data** to compare the models with published figures;
+- **use a policy lab** and tell us what is missing or wrong.

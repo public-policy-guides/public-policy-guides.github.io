@@ -1,0 +1,118 @@
+<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées. -->
+
+## Where things stand, country by country
+
+Measured state of each link in the chain, as recorded on 24 December 2026.
+
+::: {.etat-pays}
+
+### {{< var pays.tn.nom_en >}}
+
+[Guide]({{< var pays.tn.liens.guide >}}) · [Policy lab]({{< var pays.tn.liens.lab >}}) · [Public policy lab (no sign-in, no data)]({{< var pays.tn.liens.lab_public >}}) · [Parameter explorer]({{< var pays.tn.liens.explorateur >}}) · [Country page]({{< var pays.tn.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.tn.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.tn.maillons.statistiques.phrase_en >}} |
+| Microdata | {{< var pays.tn.maillons.microdonnees.phrase_en >}} |
+| Microsimulation model | {{< var pays.tn.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.tn.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.tn.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.tn.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ma.nom_en >}}
+
+[Guide]({{< var pays.ma.liens.guide >}}) · [Policy lab]({{< var pays.ma.liens.lab >}}) · [Parameter explorer]({{< var pays.ma.liens.explorateur >}}) · [Country page]({{< var pays.ma.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.ma.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.ma.maillons.statistiques.phrase_en >}} |
+| Microdata | {{< var pays.ma.maillons.microdonnees.phrase_en >}} |
+| Microsimulation model | {{< var pays.ma.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.ma.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ma.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.ma.maillons.lab.phrase_en >}} |
+
+### {{< var pays.sn.nom_en >}}
+
+[Guide]({{< var pays.sn.liens.guide >}}) · [Policy lab]({{< var pays.sn.liens.lab >}}) · [Public policy lab (no sign-in, no data)]({{< var pays.sn.liens.lab_public >}}) · [Country page]({{< var pays.sn.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.sn.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.sn.maillons.statistiques.phrase_en >}} |
+| Microsimulation model | {{< var pays.sn.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.sn.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.sn.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.sn.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ml.nom_en >}}
+
+[Guide]({{< var pays.ml.liens.guide >}}) · [Policy lab]({{< var pays.ml.liens.lab >}}) · [Public policy lab (no sign-in, no data)]({{< var pays.ml.liens.lab_public >}}) · [Country page]({{< var pays.ml.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.ml.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.ml.maillons.statistiques.phrase_en >}} |
+| Microsimulation model | {{< var pays.ml.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.ml.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ml.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.ml.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ci.nom_en >}}
+
+[Guide]({{< var pays.ci.liens.guide >}}) · [Policy lab]({{< var pays.ci.liens.lab >}}) · [Public policy lab (no sign-in, no data)]({{< var pays.ci.liens.lab_public >}}) · [Country page]({{< var pays.ci.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.ci.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.ci.maillons.statistiques.phrase_en >}} |
+| Microsimulation model | {{< var pays.ci.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.ci.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ci.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.ci.maillons.lab.phrase_en >}} |
+
+### {{< var pays.py.nom_en >}}
+
+[Guide]({{< var pays.py.liens.guide >}}) · [Policy lab]({{< var pays.py.liens.lab >}}) · [Parameter explorer]({{< var pays.py.liens.explorateur >}}) · [Country page]({{< var pays.py.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.py.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.py.maillons.statistiques.phrase_en >}} |
+| Microdata | {{< var pays.py.maillons.microdonnees.phrase_en >}} |
+| Microsimulation model | {{< var pays.py.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.py.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.py.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.py.maillons.lab.phrase_en >}} |
+
+### {{< var pays.eg.nom_en >}}
+
+[Guide]({{< var pays.eg.liens.guide >}}) · [Country page]({{< var pays.eg.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.eg.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.eg.maillons.statistiques.phrase_en >}} |
+| Microdata | {{< var pays.eg.maillons.microdonnees.phrase_en >}} |
+| Microsimulation model | {{< var pays.eg.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.eg.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.eg.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.eg.maillons.lab.phrase_en >}} |
+
+### {{< var pays.jo.nom_en >}}
+
+[Guide]({{< var pays.jo.liens.guide >}}) · [Country page]({{< var pays.jo.liens.portail >}})
+
+| Link in the chain | State |
+|----|------------|
+| Legal texts | {{< var pays.jo.maillons.textes.phrase_en >}} |
+| Statistics | {{< var pays.jo.maillons.statistiques.phrase_en >}} |
+| Microdata | {{< var pays.jo.maillons.microdonnees.phrase_en >}} |
+| Microsimulation model | {{< var pays.jo.maillons.modele.phrase_en >}} |
+| Parameter explorer | {{< var pays.jo.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.jo.maillons.guide.phrase_en >}} |
+| Policy lab | {{< var pays.jo.maillons.lab.phrase_en >}} |
+
+:::

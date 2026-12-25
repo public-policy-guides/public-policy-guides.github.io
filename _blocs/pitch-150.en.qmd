@@ -1,0 +1,7 @@
+<!-- Bloc de présentation « pitch-150 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+Public Policy Guides document tax and social benefit legislation, country by country: what the law says, how it has changed, and where each rule comes from. The guides cite {{< var totaux.textes_cites_en >}} legal texts, {{< var totaux.textes_cites_avec_lien >}} of them with a link to the text.
+
+The guides are one link in a chain that goes from the law to simulation. Official texts are collected; the parameters of each policy instrument (rates, thresholds, amounts) are written down with their dates and legal references; an OpenFisca microsimulation model computes taxes and benefits from them; a public explorer shows each parameter date by date; and a policy lab lets users change a parameter and see its effect on households and revenue.
+
+The project covers {{< var nb_pays >}} countries: {{< var pays_liste_en >}}. Guides are online for {{< var totaux.liens_guide >}} of them, models are released for {{< var totaux.niveau2.modele >}}, policy labs run for {{< var totaux.liens_lab >}} and parameter explorers for {{< var totaux.liens_explorateur >}}. How far each link goes differs from country to country; the state of each one is measured and published.

@@ -1,0 +1,7 @@
+<!-- Bloc de présentation « pitch-150 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+Les Public Policy Guides décrivent la législation fiscale et sociale, pays par pays : ce que dit la loi, comment elle a changé, et d'où vient chaque règle. Les guides citent {{< var totaux.textes_cites_fr >}} textes juridiques, dont {{< var totaux.textes_cites_avec_lien >}} avec un lien vers le texte.
+
+Les guides sont un maillon d'une chaîne qui va de la loi à la simulation. Les textes officiels sont collectés ; les paramètres de chaque dispositif (taux, seuils, montants) sont consignés avec leurs dates et leurs références juridiques ; un modèle de microsimulation OpenFisca calcule à partir d'eux impôts et prestations ; un explorateur public montre chaque paramètre date par date ; un lab permet de changer un paramètre et d'en voir l'effet sur les ménages et les recettes.
+
+Le projet couvre {{< var nb_pays >}} pays : {{< var pays_liste_fr >}}. Des guides sont en ligne pour {{< var totaux.liens_guide >}} d'entre eux, des modèles publiés pour {{< var totaux.niveau2.modele >}}, des labs ouverts pour {{< var totaux.liens_lab >}} et des explorateurs des paramètres pour {{< var totaux.liens_explorateur >}}. Chaque maillon n'est pas au même point dans chaque pays ; l'état de chacun est mesuré et publié.
