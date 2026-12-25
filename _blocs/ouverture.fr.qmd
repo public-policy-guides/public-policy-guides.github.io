@@ -1,0 +1,8 @@
+<!-- Bloc de présentation « ouverture » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Ouvert par construction
+
+- **Logiciel libre.** Les modèles reposent sur OpenFisca, moteur de microsimulation libre, et sont publiés comme paquets Python.
+- **Dépôts publics.** Guides et modèles sont développés sur des dépôts publics ; leur historique, leurs tickets et leurs corrections sont visibles.
+- **Sources citées.** Les guides citent {{< var totaux.textes_cites_fr >}} textes juridiques, dont {{< var totaux.textes_cites_avec_lien >}} avec un lien vers le texte ; les paramètres des modèles portent leurs références juridiques.
+- **Données d'enquête protégées.** Quand un lab utilise des données d'enquête auprès des ménages, l'accès se fait sur invitation ; les versions publiques des labs ne tournent que sur des cas types.

@@ -1,0 +1,9 @@
+<!-- Bloc de présentation « methode » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+
+## Method
+
+- **Every figure has a source.** Amounts and rates in the guides and in the models refer to the official text that sets them, with the date from which they apply.
+- **The same parameters everywhere.** The guide and the model of a country declare the same parameters; checks measure how far they match.
+- **Measured state, not announcements.** For each country and each link in the chain, the state is recorded from an inventory (files counted, sites tested, versions read) and dated. What is not measured is not shown.
+- **Limits stated.** What is missing or still to do is written next to what exists.
+- **A minimal but correct model first.** A model starts with a few policy instruments and grows; survey data are added to the lab where they are available.

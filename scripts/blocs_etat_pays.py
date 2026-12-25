@@ -1,0 +1,111 @@
+"""blocs_etat_pays.py — génère `_blocs/etat-pays.{en,fr}.qmd` depuis `roadmap/carte.yml`.
+
+Seuls les pays relus (`state_en_relu: true`) et les maillons mesurés (preuve `mesuré…` ou `lu…`) sont repris, comme dans
+chiffres.py. Le bloc n'écrit aucune phrase ni adresse en dur : il appelle `{{< var pays.<code>.… >}}` dans `_variables.yml`
+(copie faite par scripts/importer_variables.py), et vérifie que chaque clé appelée y existe.
+
+Limites : par défaut affichées (`phrase_en`, phrase relue entière) ; `--limites non` n'affiche que `state_en` (la partie
+« limite » découpée dans `limits_en` est masquée ; les phrases non découpées restent entières).
+
+Usage : uv run --with pyyaml python scripts/blocs_etat_pays.py [--carte CARTE] [--limites oui|non]
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+import yaml
+
+RACINE = Path(__file__).resolve().parents[1]
+CARTE_DEFAUT = Path.home() / "projets/public-policy-guides/roadmap/carte.yml"
+PREUVES_MESUREES = ("mesur", "lu")
+
+MAILLONS = {
+    "en": {"textes": "Legal texts", "statistiques": "Statistics", "microdonnees": "Microdata", "modele": "Microsimulation model",
+           "explorateur": "Parameter explorer", "guide": "Guide", "lab": "Policy lab"},
+    "fr": {"textes": "Textes juridiques", "statistiques": "Statistiques", "microdonnees": "Microdonnées",
+           "modele": "Modèle de microsimulation", "explorateur": "Explorateur des paramètres", "guide": "Guide",
+           "lab": "Lab de politiques publiques"},
+}
+LIENS = {
+    "en": {"guide": "Guide", "lab": "Policy lab", "lab_public": "Public policy lab (no sign-in, no data)",
+           "explorateur": "Parameter explorer", "portail": "Country page"},
+    "fr": {"guide": "Guide", "lab": "Lab", "lab_public": "Lab public (sans compte, sans données)",
+           "explorateur": "Explorateur des paramètres", "portail": "Page du pays"},
+}
+TEXTES = {
+    "en": {"titre": "Where things stand, country by country", "maillon": "Link in the chain", "etat": "State",
+           "intro": "Measured state of each link in the chain, as recorded on {{< var date_carte >}}.", "note": ""},
+    "fr": {"titre": "Où en est chaque pays", "maillon": "Maillon", "etat": "État (en anglais)",
+           "intro": "État mesuré de chaque maillon de la chaîne, relevé le {{< var date_carte >}}.",
+           "note": "Les descriptions sont celles de l'inventaire mesuré, rédigées en anglais."},
+}
+
+
+def est_mesure(e: dict) -> bool:
+    return str(e.get("preuve", "")).strip().lower().startswith(PREUVES_MESUREES)
+
+
+def cle_existe(variables: dict, chemin: str) -> bool:
+    v = variables
+    for k in chemin.split("."):
+        if not isinstance(v, dict) or k not in v:
+            return False
+        v = v[k]
+    return True
+
+
+def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
+    t = TEXTES[langue]
+    champ = "phrase_en" if limites else "state_en"
+    manquantes: list[str] = []
+
+    def var(chemin: str) -> str:
+        if not cle_existe(variables, chemin):
+            manquantes.append(chemin)
+        return "{{< var " + chemin + " >}}"
+
+    L = ["<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. "
+         f"Limites {'affichées' if limites else 'masquées'}. -->", "", f"## {t['titre']}", "", t["intro"]]
+    if t["note"]:
+        L += ["", t["note"]]
+    for code, p in (carte.get("pays") or {}).items():
+        if p.get("state_en_relu") is not True:
+            continue
+        L += ["", f"### {var(f'pays.{code}.nom_{langue}')}", ""]
+        liens = p.get("liens") or {}
+        morceaux = [f"[{lib}]({var(f'pays.{code}.liens.{k}')})" for k, lib in LIENS[langue].items() if liens.get(k)]
+        if morceaux:
+            L += [" · ".join(morceaux), ""]
+        L += [f"| {t['maillon']} | {t['etat']} |", "|---|---|"]
+        for m in carte["maillons"]:
+            e = p.get(m) or {}
+            if e and est_mesure(e) and e.get("state_en"):
+                L.append(f"| {MAILLONS[langue][m]} | {var(f'pays.{code}.maillons.{m}.{champ}')} |")
+    if manquantes:
+        raise SystemExit("blocs_etat_pays.py : clés absentes de _variables.yml (relancer chiffres.py puis importer_variables.py) : "
+                         + ", ".join(manquantes))
+    return "\n".join(L) + "\n"
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--carte", type=Path, default=CARTE_DEFAUT)
+    ap.add_argument("--variables", type=Path, default=RACINE / "_variables.yml")
+    ap.add_argument("--limites", choices=["oui", "non"], default="oui")
+    a = ap.parse_args(argv)
+    carte = yaml.safe_load(a.carte.read_text(encoding="utf-8"))
+    variables = yaml.safe_load(a.variables.read_text(encoding="utf-8"))
+    if a.limites == "oui" and variables.get("limites") != "oui":
+        raise SystemExit("blocs_etat_pays.py : _variables.yml a été généré avec --limites non ; phrase_en n'y porte pas les limites")
+    for langue in ("en", "fr"):
+        sortie = RACINE / "_blocs" / f"etat-pays.{langue}.qmd"
+        sortie.parent.mkdir(exist_ok=True)
+        sortie.write_text(generer(carte, variables, langue, a.limites == "oui"), encoding="utf-8")
+        print(sortie)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

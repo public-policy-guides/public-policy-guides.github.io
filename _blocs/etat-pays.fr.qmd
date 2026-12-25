@@ -1,0 +1,116 @@
+<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées. -->
+
+## Où en est chaque pays
+
+État mesuré de chaque maillon de la chaîne, relevé le {{< var date_carte >}}.
+
+Les descriptions sont celles de l'inventaire mesuré, rédigées en anglais.
+
+### {{< var pays.tn.nom_fr >}}
+
+[Guide]({{< var pays.tn.liens.guide >}}) · [Lab]({{< var pays.tn.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.tn.liens.lab_public >}}) · [Explorateur des paramètres]({{< var pays.tn.liens.explorateur >}}) · [Page du pays]({{< var pays.tn.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.tn.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.tn.maillons.statistiques.phrase_en >}} |
+| Microdonnées | {{< var pays.tn.maillons.microdonnees.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.tn.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.tn.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.tn.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.tn.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ma.nom_fr >}}
+
+[Guide]({{< var pays.ma.liens.guide >}}) · [Lab]({{< var pays.ma.liens.lab >}}) · [Explorateur des paramètres]({{< var pays.ma.liens.explorateur >}}) · [Page du pays]({{< var pays.ma.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.ma.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.ma.maillons.statistiques.phrase_en >}} |
+| Microdonnées | {{< var pays.ma.maillons.microdonnees.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.ma.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.ma.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ma.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.ma.maillons.lab.phrase_en >}} |
+
+### {{< var pays.sn.nom_fr >}}
+
+[Guide]({{< var pays.sn.liens.guide >}}) · [Lab]({{< var pays.sn.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.sn.liens.lab_public >}}) · [Page du pays]({{< var pays.sn.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.sn.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.sn.maillons.statistiques.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.sn.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.sn.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.sn.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.sn.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ml.nom_fr >}}
+
+[Guide]({{< var pays.ml.liens.guide >}}) · [Lab]({{< var pays.ml.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.ml.liens.lab_public >}}) · [Page du pays]({{< var pays.ml.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.ml.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.ml.maillons.statistiques.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.ml.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.ml.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ml.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.ml.maillons.lab.phrase_en >}} |
+
+### {{< var pays.ci.nom_fr >}}
+
+[Guide]({{< var pays.ci.liens.guide >}}) · [Lab]({{< var pays.ci.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.ci.liens.lab_public >}}) · [Page du pays]({{< var pays.ci.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.ci.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.ci.maillons.statistiques.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.ci.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.ci.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.ci.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.ci.maillons.lab.phrase_en >}} |
+
+### {{< var pays.py.nom_fr >}}
+
+[Guide]({{< var pays.py.liens.guide >}}) · [Lab]({{< var pays.py.liens.lab >}}) · [Explorateur des paramètres]({{< var pays.py.liens.explorateur >}}) · [Page du pays]({{< var pays.py.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.py.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.py.maillons.statistiques.phrase_en >}} |
+| Microdonnées | {{< var pays.py.maillons.microdonnees.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.py.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.py.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.py.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.py.maillons.lab.phrase_en >}} |
+
+### {{< var pays.eg.nom_fr >}}
+
+[Guide]({{< var pays.eg.liens.guide >}}) · [Page du pays]({{< var pays.eg.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.eg.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.eg.maillons.statistiques.phrase_en >}} |
+| Microdonnées | {{< var pays.eg.maillons.microdonnees.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.eg.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.eg.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.eg.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.eg.maillons.lab.phrase_en >}} |
+
+### {{< var pays.jo.nom_fr >}}
+
+[Guide]({{< var pays.jo.liens.guide >}}) · [Page du pays]({{< var pays.jo.liens.portail >}})
+
+| Maillon | État (en anglais) |
+|---|---|
+| Textes juridiques | {{< var pays.jo.maillons.textes.phrase_en >}} |
+| Statistiques | {{< var pays.jo.maillons.statistiques.phrase_en >}} |
+| Microdonnées | {{< var pays.jo.maillons.microdonnees.phrase_en >}} |
+| Modèle de microsimulation | {{< var pays.jo.maillons.modele.phrase_en >}} |
+| Explorateur des paramètres | {{< var pays.jo.maillons.explorateur.phrase_en >}} |
+| Guide | {{< var pays.jo.maillons.guide.phrase_en >}} |
+| Lab de politiques publiques | {{< var pays.jo.maillons.lab.phrase_en >}} |
