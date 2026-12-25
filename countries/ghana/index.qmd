@@ -1,0 +1,27 @@
+---
+title: "Ghana"
+subtitle: "Public Policy Guide"
+pagetitle: "Ghana — Public Policy Guides"
+lang: en
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.objet-precis}
+An open, sourced guide to the tax and social benefit legislation of Ghana: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+[draft]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [The guide](/ghana/en/)
+
+  The guide in English, scheme by scheme (income tax and VAT verified so far).
+
+:::
+
+::: {.portail-pied}
+Texts, data and tracking of corrections: [the guide’s repository](https://github.com/public-policy-guides/ghana).
+:::
