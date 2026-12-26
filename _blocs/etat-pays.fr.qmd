@@ -6,13 +6,13 @@ niveau: public
 statut: publiable
 origine: "généré depuis roadmap/carte.yml"
 max: {mots: 1500}
-nombres_admis: [24, 2026]
+nombres_admis: [26, 2026]
 note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées."
 -->
 
 ## Où en est chaque pays
 
-État mesuré de chaque maillon de la chaîne, relevé le 24 décembre 2026.
+État mesuré de chaque maillon de la chaîne, relevé le 26 décembre 2026.
 
 ::: {.etat-pays}
 
