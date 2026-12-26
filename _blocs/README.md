@@ -27,7 +27,11 @@ demi-page, page), `publics`, `niveau` (toujours `public` ici), `statut` (`brouil
 | `usages` | page |
 | `usages-limite`, `etat-projet` | 5 lignes |
 
-Ils ne sont inclus dans aucune page tant qu'ils sont à l'état de brouillon. Un document privé peut les assembler et les
+Les blocs plus anciens (`pitch-50`, `pitch-150`, `chaine`, `methode`, `ouverture`, `contribuer`, `etat-pays`) portent le
+même en-tête : niveau `public`, statut `publiable` constaté (déjà publiés), sans empreinte de relecture (`relu_empreinte`,
+posée par l'auteur seul) ; l'en-tête de `etat-pays` est écrit par `scripts/blocs_etat_pays.py`.
+
+Les blocs à l'état de brouillon ne sont inclus dans aucune page. Un document privé peut les assembler et les
 rendre en PDF hors Quarto (outil qui résout `include` et `var` à partir de ce dossier, en local).
 
 Contrôle : `python3 scripts/controle_mots.py` (CI : `.github/workflows/controle-blocs.yml`) ; la liste privée de mots

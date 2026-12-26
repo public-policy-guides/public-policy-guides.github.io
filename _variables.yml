@@ -39,6 +39,8 @@ totaux:
     complet: 1
   chaines_completes: 6
   chaines_completes_liste_fr: Tunisie, Maroc, Sénégal, Mali, Côte d'Ivoire et Paraguay
+  guide_seul: 2
+  guide_seul_liste_fr: Égypte et Jordanie
   labs_enquete: 4
   labs_enquete_liste_fr: Tunisie, Sénégal, Mali et Côte d'Ivoire
   labs_enquete_detail_fr: Tunisie (2021), Sénégal et Mali (2011), Côte d'Ivoire (2014)
@@ -50,12 +52,14 @@ totaux:
   lettres:
     nb_pays: huit
     chaines_completes: six
+    guide_seul: deux
     labs_enquete: quatre
     pays_en_preparation: trois
     modeles_publies: six
   lettres_maj:
     nb_pays: Huit
     chaines_completes: Six
+    guide_seul: Deux
     labs_enquete: Quatre
     pays_en_preparation: Trois
     modeles_publies: Six

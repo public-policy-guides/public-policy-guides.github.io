@@ -1,4 +1,14 @@
-<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées. -->
+<!-- bloc
+theme: etat-pays
+longueur: page
+publics: [tous]
+niveau: public
+statut: publiable
+origine: "généré depuis roadmap/carte.yml"
+max: {mots: 1500}
+nombres_admis: [24, 2026]
+note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées."
+-->
 
 ## Où en est chaque pays
 

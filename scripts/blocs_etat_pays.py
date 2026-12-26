@@ -15,6 +15,7 @@ Usage : uv run --with pyyaml python scripts/blocs_etat_pays.py [--carte CARTE] [
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -85,9 +86,15 @@ def generer(carte: dict, variables: dict, langue: str, limites: bool) -> str:
             manquantes.append(chemin)
         return "{{< var " + chemin + " >}}"
 
-    L = ["<!-- Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. "
-         f"Limites {'affichées' if limites else 'masquées'}. -->", "", f"## {t['titre']}", "",
-         t["intro"].format(date=date_longue(variables["date_carte"], langue))]
+    # En-tête de bloc (contrôle par niveau) ; statut publiable constaté (bloc publié), sans empreinte : le corps suit carte.yml.
+    note = ("Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. "
+            f"Limites {'affichées' if limites else 'masquées'}.")
+    date_txt = date_longue(variables["date_carte"], langue)
+    admis = ", ".join(dict.fromkeys(re.findall(r"\d+", date_txt)))  # nombres de la date : seuls nombres tapés admis
+    L = ["<!-- bloc", "theme: etat-pays", "longueur: page", "publics: [tous]", "niveau: public", "statut: publiable",
+         'origine: "généré depuis roadmap/carte.yml"', "max: {mots: 1500}", f"nombres_admis: [{admis}]", f'note: "{note}"', "-->",
+         "", f"## {t['titre']}", "",
+         t["intro"].format(date=date_txt)]
     if t["note"]:
         L += ["", t["note"]]
     affiches = [p for p in (carte.get("pays") or {}).values() if p.get("state_en_relu") is True]
