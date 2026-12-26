@@ -1,0 +1,184 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Public Policy Guides",
+    "section": "",
+    "text": "Open guides to tax and social benefit legislation: what the law says, how it has changed, and where each rule comes from, with references to the official texts. Some countries also have a Public Policy Lab: an online microsimulation tool (sign-in required for some countries) to change a tax or benefit parameter and see its effect on revenue and households; and a public explorer of the legislation parameters: their values date by date, with official references.\nAbout the project · Le projet (en français)"
+  },
+  {
+    "objectID": "index.html#countries",
+    "href": "index.html#countries",
+    "title": "Public Policy Guides",
+    "section": "Countries",
+    "text": "Countries\n\n\nTunisia most complete\nGuide: Français · العربية · Public Policy Lab · legislation parameters\nJordan draft\nGuide: English\nEgypt draft\nGuide: English\nGhana draft\nGuide: English\nSenegal draft\nGuide: Français · Public Policy Lab\nCôte d’Ivoire draft\nGuide: Français · Public Policy Lab\nMali draft\nGuide: Français · Public Policy Lab\nMorocco early draft\nGuide: Français · العربية · Public Policy Lab · legislation parameters\nParaguay draft\nGuide: English · Español · Public Policy Lab · legislation parameters\n\n\nEach guide is a work in progress. Corrections and comments are welcome through the issues of each repository.\n\nMaintained by Mahdi Ben Jelloul · github.com/public-policy-guides"
+  },
+  {
+    "objectID": "countries/tunisia/ar.html",
+    "href": "countries/tunisia/ar.html",
+    "title": "تونس",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nFrançais\n\n\nدليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في تونس: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.\nالأكثر اكتمالاً في السلسلة\n\n\n\nالدليل\nالدليل باللغة العربية، آليةً بآلية.\nمختبر السياسات العمومية\nمحاكاة على الإنترنت: تعديل معيار جبائي أو اجتماعي ورؤية أثره على الموارد وعلى الأسر. يتطلّب تسجيل الدخول.\nمعايير التشريع\nقيم معايير التشريع، تاريخاً بتاريخ، مع الإحالة إلى النصوص الرسمية؛ تصدير بصيغتي CSV وXLSX.\nفهرس الرائد الرسمي\nالبحث في الرائد الرسمي للجمهورية التونسية: النصوص والأعداد ونسخها بصيغة PDF. يتطلّب تسجيل الدخول.\n\n\n\nالنصوص والبيانات ومتابعة التصويبات: مستودع الدليل."
+  },
+  {
+    "objectID": "countries/paraguay/index.html",
+    "href": "countries/paraguay/index.html",
+    "title": "Paraguay",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nEspañol\n\n\nAn open, sourced guide to the tax and social benefit legislation of Paraguay: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\nPublic Policy Lab\nOnline simulation: change a tax or benefit parameter and see its effect on typical households.\nLegislation parameters\nThe values of the legislation’s parameters, date by date, with their official references; CSV and XLSX exports.\n\n\n\nTexts, data and tracking of corrections: the guide’s repository."
+  },
+  {
+    "objectID": "countries/morocco/index.html",
+    "href": "countries/morocco/index.html",
+    "title": "Maroc",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nالعربية\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Maroc : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\npremière ébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur des ménages types.\nParamètres de la législation\nLes valeurs des paramètres de la législation, date par date, avec leurs références officielles ; exports CSV et XLSX.\n\n\n\nTextes, données et suivi des corrections : le dépôt du guide."
+  },
+  {
+    "objectID": "countries/mali/index.html",
+    "href": "countries/mali/index.html",
+    "title": "Mali",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Mali : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\n\n\n\nTextes, données et suivi des corrections : le dépôt du guide."
+  },
+  {
+    "objectID": "countries/ghana/index.html",
+    "href": "countries/ghana/index.html",
+    "title": "Ghana",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nAn open, sourced guide to the tax and social benefit legislation of Ghana: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme (income tax and VAT verified so far).\n\n\n\nTexts, data and tracking of corrections: the guide’s repository."
+  },
+  {
+    "objectID": "countries/cote-divoire/index.html",
+    "href": "countries/cote-divoire/index.html",
+    "title": "Côte d’Ivoire",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale de la Côte d’Ivoire : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\n\n\n\nTextes, données et suivi des corrections : le dépôt du guide."
+  },
+  {
+    "objectID": "about.fr.html",
+    "href": "about.fr.html",
+    "title": "Le projet",
+    "section": "",
+    "text": "← Public Policy Guides · English version\nLes Public Policy Guides décrivent la législation fiscale et sociale, pays par pays : ce que dit la loi, comment elle a changé, et d’où vient chaque règle. Les guides citent 3 260 textes juridiques, dont 3097 avec un lien vers le texte.\nLes guides sont un maillon d’une chaîne qui va de la loi à la simulation. Les textes officiels sont collectés ; les paramètres de chaque dispositif (taux, seuils, montants) sont consignés avec leurs dates et leurs références juridiques ; un modèle de microsimulation OpenFisca calcule à partir d’eux impôts et prestations ; un explorateur public montre chaque paramètre date par date ; un lab permet de changer un paramètre et d’en voir l’effet sur les ménages et les recettes.\nLe projet couvre 8 pays : Tunisie, Maroc, Sénégal, Mali, Côte d’Ivoire, Paraguay, Égypte et Jordanie. Des guides sont en ligne pour 8 d’entre eux, des modèles publiés pour 6, des labs ouverts pour 6 et des explorateurs des paramètres pour 3. Chaque maillon n’est pas au même point dans chaque pays ; l’état de chacun est mesuré et publié."
+  },
+  {
+    "objectID": "about.fr.html#de-la-loi-au-lab",
+    "href": "about.fr.html#de-la-loi-au-lab",
+    "title": "Le projet",
+    "section": "De la loi au lab",
+    "text": "De la loi au lab\n\nTextes juridiques. Journaux officiels et lois sont collectés, avec la trace de la provenance de chaque fichier.\nParamètres sourcés. Chaque taux, seuil et montant est consigné avec sa date d’effet et la référence du texte qui le fixe.\nModèle. Un modèle de microsimulation OpenFisca calcule impôts, cotisations et prestations à partir de ces paramètres. Des modèles sont publiés pour 6 pays.\nExplorateur des paramètres. Un site public montre les valeurs de chaque paramètre date par date, avec leurs références. En ligne pour 3 pays.\nGuide. Chaque dispositif est décrit avec son histoire, ses textes, ses montants et ses sources. En ligne pour 8 pays.\nLab. Un outil en ligne pour changer un paramètre et en voir l’effet, sur des cas types ou sur des données d’enquête auprès des ménages. Ouvert pour 6 pays ; 4 ont aussi une version publique, sans compte et sans données d’enquête.\n\nC’est une chaîne, pas un ordre obligé : on peut entrer par n’importe quel maillon, et les maillons voisins sont tenus en phase (le guide et le modèle partagent les mêmes paramètres et les mêmes références)."
+  },
+  {
+    "objectID": "about.fr.html#méthode",
+    "href": "about.fr.html#méthode",
+    "title": "Le projet",
+    "section": "Méthode",
+    "text": "Méthode\n\nChaque chiffre a une source. Les montants et les taux des guides et des modèles renvoient au texte officiel qui les fixe, avec leur date d’effet.\nLes mêmes paramètres partout. Le guide et le modèle d’un pays déclarent les mêmes paramètres ; des contrôles mesurent leur concordance.\nUn état mesuré, pas annoncé. Pour chaque pays et chaque maillon, l’état est relevé par inventaire (fichiers comptés, sites testés, versions lues) et daté. Ce qui n’est pas mesuré n’est pas affiché.\nLes limites sont dites. Ce qui manque ou reste à faire est écrit à côté de ce qui existe.\nUn modèle minimal mais juste d’abord. Un modèle commence par quelques dispositifs et s’étend ; les données d’enquête sont ajoutées au lab là où elles existent."
+  },
+  {
+    "objectID": "about.fr.html#où-en-est-chaque-pays",
+    "href": "about.fr.html#où-en-est-chaque-pays",
+    "title": "Le projet",
+    "section": "Où en est chaque pays",
+    "text": "Où en est chaque pays\nÉtat mesuré de chaque maillon de la chaîne, relevé le 24 décembre 2026.\n\n\nTunisie\nGuide · Lab · Lab public (sans compte, sans données) · Explorateur des paramètres · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\nPlus de 14 000 numéros du journal officiel collectés, de 1860 à aujourd’hui, en arabe et en français (20 907 fichiers) ; catalogue en production, accès sur demande.\n\n\nStatistiques\n274 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.\n\n\nMicrodonnées\nEnquête sur le budget des ménages de 2021 intégrée au lab ; enquêtes antérieures (de 1995 à 2015) conservées pour un usage ultérieur.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 2 605 fichiers de paramètres, dont 89 % avec une référence juridique.\n\n\nExplorateur des paramètres\nEn ligne sur parameters.tn ; version arabe en cours.\n\n\nGuide\nEn ligne en français et en arabe, 12 volumes.\n\n\nLab de politiques publiques\nOuvert aux utilisateurs invités, avec l’enquête sur le budget des ménages de 2021.\n\n\n\n\n\nMaroc\nGuide · Lab · Explorateur des paramètres · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\nBulletin officiel disponible en PDF sur le site officiel ; collecte engagée.\n\n\nStatistiques\n9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.\n\n\nMicrodonnées\nEnquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 40 fichiers de paramètres, tous référencés, 978 valeurs datées.\n\n\nExplorateur des paramètres\nEn ligne sur parameters.ma.\n\n\nGuide\nEn ligne en français et en arabe, 6 dispositifs ; retraites encore à rédiger ; version arabe pas encore relue.\n\n\nLab de politiques publiques\nOuvert au public, sur cas types seulement, en français, en anglais et en arabe.\n\n\n\n\n\nSénégal\nGuide · Lab · Lab public (sans compte, sans données) · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\n658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.\n\n\nStatistiques\n21 sources répertoriées ; séries datées du PIB, des opérations de l’État et des prix.\n\n\nMicrodonnées\nDonnées d’enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 45 fichiers de paramètres, tous référencés.\n\n\nExplorateur des paramètres\nPas encore en ligne.\n\n\nGuide\nEn ligne en français, 11 dispositifs.\n\n\nLab de politiques publiques\nOuvert aux utilisateurs invités depuis décembre 2026, avec les données d’enquête de 2011.\n\n\n\n\n\nMali\nGuide · Lab · Lab public (sans compte, sans données) · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\n1 239 numéros du journal officiel collectés, pour chaque année depuis 1997 ; pas encore de catalogue consultable.\n\n\nStatistiques\n13 sources répertoriées ; séries datées du PIB, des opérations de l’État et des prix ; séries de dette vérifiées.\n\n\nMicrodonnées\nDonnées d’enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 24 fichiers de paramètres, dont 66 % référencés ; couvre l’impôt sur les traitements et salaires, les cotisations sociales, l’impôt sur les sociétés et les impôts fonciers, la TVA, les droits de douane et d’enregistrement, et le salaire minimum.\n\n\nExplorateur des paramètres\nPas encore en ligne.\n\n\nGuide\nEn ligne en français, 12 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).\n\n\nLab de politiques publiques\nOuvert aux utilisateurs invités, avec les données d’enquête de 2011.\n\n\n\n\n\nCôte d’Ivoire\nGuide · Lab · Lab public (sans compte, sans données) · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\n61 textes juridiques collectés (de 1999 à 2026) ; pas encore de collecte du journal officiel.\n\n\nStatistiques\n19 sources répertoriées ; séries datées des opérations de l’État et des prix.\n\n\nMicrodonnées\nDonnées d’enquête de 2014 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 79 fichiers de paramètres, dont 98 % référencés.\n\n\nExplorateur des paramètres\nPas encore en ligne.\n\n\nGuide\nEn ligne en français, 19 dispositifs.\n\n\nLab de politiques publiques\nOuvert aux utilisateurs invités, avec les données d’enquête de 2014.\n\n\n\n\n\nParaguay\nGuide · Lab · Explorateur des paramètres · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\nCatalogue de 2 055 textes du journal officiel pour 2019 ; 55 lois issues d’une autre base juridique.\n\n\nStatistiques\n12 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l’institut de statistique.\n\n\nMicrodonnées\nEnquêtes sur l’emploi (de 2022 à 2025) et sur les revenus et les dépenses (de 2011 à 2012) détenues, pas encore raccordées.\n\n\nModèle de microsimulation\nPublié sur PyPI ; 23 fichiers de paramètres, dont 56 % référencés ; pas encore de TVA.\n\n\nExplorateur des paramètres\nEn ligne sur parameters.py.\n\n\nGuide\nEn ligne en espagnol et en anglais, 6 volumes, 8 dispositifs.\n\n\nLab de politiques publiques\nOuvert au public, sur cas types seulement, en espagnol, en anglais et en français.\n\n\n\n\n\nÉgypte\nGuide · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\nJournal officiel partiellement répertorié ; pas encore de collecte systématique.\n\n\nStatistiques\n60 sources répertoriées ; 16 séries extraites (exécution budgétaire, impôts, douanes).\n\n\nMicrodonnées\nPas encore de microdonnées.\n\n\nModèle de microsimulation\nPas encore de modèle OpenFisca.\n\n\nExplorateur des paramètres\nPrévu une fois le modèle construit.\n\n\nGuide\nEn ligne en anglais, environ 90 000 mots, 180 textes juridiques cités.\n\n\nLab de politiques publiques\nPrévu une fois le modèle construit.\n\n\n\n\n\nJordanie\nGuide · Page du pays\n\n\n\n\n\n\n\nMaillon\nÉtat\n\n\n\n\nTextes juridiques\nLois collectées une à une ; pas encore de collecte systématique du journal officiel.\n\n\nStatistiques\n24 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.\n\n\nMicrodonnées\nPas encore de microdonnées.\n\n\nModèle de microsimulation\nPas encore de modèle OpenFisca.\n\n\nExplorateur des paramètres\nPrévu une fois le modèle construit.\n\n\nGuide\nEn ligne en anglais, 6 dispositifs.\n\n\nLab de politiques publiques\nPrévu une fois le modèle construit."
+  },
+  {
+    "objectID": "about.fr.html#ouvert-par-construction",
+    "href": "about.fr.html#ouvert-par-construction",
+    "title": "Le projet",
+    "section": "Ouvert par construction",
+    "text": "Ouvert par construction\n\nLogiciel libre. Les modèles reposent sur OpenFisca, moteur de microsimulation libre, et sont publiés comme paquets Python.\nDépôts publics. Guides et modèles sont développés sur des dépôts publics ; leur historique, leurs tickets et leurs corrections sont visibles.\nSources citées. Les guides citent 3 260 textes juridiques, dont 3097 avec un lien vers le texte ; les paramètres des modèles portent leurs références juridiques.\nDonnées d’enquête protégées. Quand un lab utilise des données d’enquête auprès des ménages, l’accès se fait sur invitation ; les versions publiques des labs ne tournent que sur des cas types."
+  },
+  {
+    "objectID": "about.fr.html#contribuer",
+    "href": "about.fr.html#contribuer",
+    "title": "Le projet",
+    "section": "Contribuer",
+    "text": "Contribuer\nCorrections et commentaires sont bienvenus par les tickets de chaque dépôt. L’aide est particulièrement utile pour :\n\nrelire un guide ou un chapitre au regard du droit d’un pays que vous connaissez ;\ntraduire ou relire une langue, en particulier l’arabe ;\nfournir des textes juridiques (journaux officiels, lois, circulaires) difficiles à obtenir en ligne ;\nfournir des statistiques ou des données d’enquête pour comparer les modèles aux chiffres publiés ;\nutiliser un lab et nous dire ce qui manque ou ce qui est faux."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the project",
+    "section": "",
+    "text": "← Public Policy Guides · Version française\nPublic Policy Guides document tax and social benefit legislation, country by country: what the law says, how it has changed, and where each rule comes from. The guides cite 3,260 legal texts, 3097 of them with a link to the text.\nThe guides are one link in a chain that goes from the law to simulation. Official texts are collected; the parameters of each policy instrument (rates, thresholds, amounts) are written down with their dates and legal references; an OpenFisca microsimulation model computes taxes and benefits from them; a public explorer shows each parameter date by date; and a policy lab lets users change a parameter and see its effect on households and revenue.\nThe project covers 8 countries: Tunisia, Morocco, Senegal, Mali, Côte d’Ivoire, Paraguay, Egypt and Jordan. Guides are online for 8 of them, models are released for 6, policy labs run for 6 and parameter explorers for 3. How far each link goes differs from country to country; the state of each one is measured and published."
+  },
+  {
+    "objectID": "about.html#from-the-law-to-the-policy-lab",
+    "href": "about.html#from-the-law-to-the-policy-lab",
+    "title": "About the project",
+    "section": "From the law to the policy lab",
+    "text": "From the law to the policy lab\n\nLegal texts. Official gazettes and laws are collected, with a record of where each file comes from.\nSourced parameters. Each rate, threshold and amount is written down with the date it applies from and a reference to the text that sets it.\nModel. An OpenFisca microsimulation model computes taxes, contributions and benefits from these parameters. Models are released for 6 countries.\nParameter explorer. A public site shows each parameter’s values date by date, with their references. Online for 3 countries.\nGuide. Each policy instrument is described with its history, legal texts, amounts and sources. Online for 8 countries.\nPolicy lab. An online tool to change a parameter and see its effect, on test cases or on household survey data. Running for 6 countries; 4 also have a public version, without sign-in and without survey data.\n\nThis is a chain, not a fixed order: work can start from any link, and neighbouring links are kept in step (the guide and the model share the same parameters and references)."
+  },
+  {
+    "objectID": "about.html#method",
+    "href": "about.html#method",
+    "title": "About the project",
+    "section": "Method",
+    "text": "Method\n\nEvery figure has a source. Amounts and rates in the guides and in the models refer to the official text that sets them, with the date from which they apply.\nThe same parameters everywhere. The guide and the model of a country declare the same parameters; checks measure how far they match.\nMeasured state, not announcements. For each country and each link in the chain, the state is recorded from an inventory (files counted, sites tested, versions read) and dated. What is not measured is not shown.\nLimits stated. What is missing or still to do is written next to what exists.\nA minimal but correct model first. A model starts with a few policy instruments and grows; survey data are added to the lab where they are available."
+  },
+  {
+    "objectID": "about.html#where-things-stand-country-by-country",
+    "href": "about.html#where-things-stand-country-by-country",
+    "title": "About the project",
+    "section": "Where things stand, country by country",
+    "text": "Where things stand, country by country\nMeasured state of each link in the chain, as recorded on 24 December 2026.\n\n\nTunisia\nGuide · Policy lab · Public policy lab (no sign-in, no data) · Parameter explorer · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\nOver 14,000 issues of the official gazette collected, 1860 to today, in Arabic and French (20,907 files); catalogue in production, access on request.\n\n\nStatistics\n274 data files tracked; national accounts and general government accounts rebuilt.\n\n\nMicrodata\n2021 household budget survey in the lab; earlier surveys (1995 to 2015) held for later use.\n\n\nMicrosimulation model\nReleased on PyPI; 2,605 parameter files, 89% with a legal reference.\n\n\nParameter explorer\nOnline at parameters.tn; Arabic version in progress.\n\n\nGuide\nOnline in French and Arabic, 12 volumes.\n\n\nPolicy lab\nOpen to invited users, with the 2021 household budget survey.\n\n\n\n\n\nMorocco\nGuide · Policy lab · Parameter explorer · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\nOfficial bulletin available as PDF from the official website; collection started.\n\n\nStatistics\n9 statistical and public accounts sources registered; 208 files in the corpus.\n\n\nMicrodata\nConsumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.\n\n\nMicrosimulation model\nReleased on PyPI; 40 parameter files, all referenced, 978 dated values.\n\n\nParameter explorer\nOnline at parameters.ma.\n\n\nGuide\nOnline in French and Arabic, 6 policy instruments; pensions still to write; Arabic not yet reviewed.\n\n\nPolicy lab\nPublic, test cases only, in French, English and Arabic.\n\n\n\n\n\nSenegal\nGuide · Policy lab · Public policy lab (no sign-in, no data) · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\n658 official journal issues collected for every year since 2020; 227 with OCR.\n\n\nStatistics\n21 sources registered; dated series for GDP, government operations and prices.\n\n\nMicrodata\n2011 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.\n\n\nMicrosimulation model\nReleased on PyPI; 45 parameter files, all referenced.\n\n\nParameter explorer\nNot online yet.\n\n\nGuide\nOnline in French, 11 policy instruments.\n\n\nPolicy lab\nOpen to invited users since December 2026, with 2011 survey data.\n\n\n\n\n\nMali\nGuide · Policy lab · Public policy lab (no sign-in, no data) · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\n1,239 official journal issues collected for every year since 1997; no searchable catalogue yet.\n\n\nStatistics\n13 sources registered; dated series for GDP, government operations and prices; debt series checked.\n\n\nMicrodata\n2011 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.\n\n\nMicrosimulation model\nReleased on PyPI; 24 parameter files, 66% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum wage.\n\n\nParameter explorer\nNot online yet.\n\n\nGuide\nOnline in French, 12 policy instruments (taxes, social contributions, pensions, minimum wage).\n\n\nPolicy lab\nOpen to invited users, with 2011 survey data.\n\n\n\n\n\nCôte d’Ivoire\nGuide · Policy lab · Public policy lab (no sign-in, no data) · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\n61 legal texts collected (1999 to 2026); no official journal collection yet.\n\n\nStatistics\n19 sources registered; dated series for government operations and prices.\n\n\nMicrodata\n2014 survey data in the lab; EHCVM 2018 and 2021 converted, not yet plugged in.\n\n\nMicrosimulation model\nReleased on PyPI; 79 parameter files, 98% referenced.\n\n\nParameter explorer\nNot online yet.\n\n\nGuide\nOnline in French, 19 policy instruments.\n\n\nPolicy lab\nOpen to invited users, with 2014 survey data.\n\n\n\n\n\nParaguay\nGuide · Policy lab · Parameter explorer · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\nCatalogue of 2,055 official gazette texts for 2019; 55 laws from another legal database.\n\n\nStatistics\n12 sources registered; 189 files from the central bank, the ministry and the statistics institute.\n\n\nMicrodata\nLabour force (2022 to 2025) and income and expenditure (2011 to 2012) surveys held, not yet plugged in.\n\n\nMicrosimulation model\nReleased on PyPI; 23 parameter files, 56% referenced; no VAT yet.\n\n\nParameter explorer\nOnline at parameters.py.\n\n\nGuide\nOnline in Spanish and English, 6 volumes, 8 policy instruments.\n\n\nPolicy lab\nPublic, test cases only, in Spanish, English and French.\n\n\n\n\n\nEgypt\nGuide · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\nOfficial gazette partly registered; no systematic collection yet.\n\n\nStatistics\n60 sources registered; 16 series extracted (budget outturn, taxes, customs).\n\n\nMicrodata\nNo microdata yet.\n\n\nMicrosimulation model\nNo OpenFisca model yet.\n\n\nParameter explorer\nComes with the model.\n\n\nGuide\nOnline in English, about 90,000 words, 180 legal texts cited.\n\n\nPolicy lab\nComes with the model.\n\n\n\n\n\nJordan\nGuide · Country page\n\n\n\n\n\n\n\nLink in the chain\nState\n\n\n\n\nLegal texts\nIndividual laws collected; no systematic collection of the official gazette yet.\n\n\nStatistics\n24 sources registered; national accounts, statistical yearbooks and central bank data.\n\n\nMicrodata\nNo microdata yet.\n\n\nMicrosimulation model\nNo OpenFisca model yet.\n\n\nParameter explorer\nComes with the model.\n\n\nGuide\nOnline in English, 6 policy instruments.\n\n\nPolicy lab\nComes with the model."
+  },
+  {
+    "objectID": "about.html#open-by-design",
+    "href": "about.html#open-by-design",
+    "title": "About the project",
+    "section": "Open by design",
+    "text": "Open by design\n\nFree software. The models are built on OpenFisca, a free software microsimulation engine, and released as Python packages.\nPublic repositories. Guides and models are developed on public repositories; their history, issues and corrections are visible.\nSources cited. The guides cite 3,260 legal texts, 3097 of them with a link to the text; model parameters carry their legal references.\nSurvey data protected. Where a policy lab uses household survey data, access is by invitation; the public versions of the labs run on test cases only."
+  },
+  {
+    "objectID": "about.html#contribute",
+    "href": "about.html#contribute",
+    "title": "About the project",
+    "section": "Contribute",
+    "text": "Contribute\nCorrections and comments are welcome through the issues of each repository. Help is especially useful to:\n\nreview a guide or a chapter against the law of a country you know;\ntranslate or review a language, in particular Arabic;\nprovide legal texts (official gazettes, laws, circulars) that are hard to obtain online;\nprovide statistics or survey data to compare the models with published figures;\nuse a policy lab and tell us what is missing or wrong."
+  },
+  {
+    "objectID": "countries/egypt/index.html",
+    "href": "countries/egypt/index.html",
+    "title": "Egypt",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nAn open, sourced guide to the tax and social benefit legislation of Egypt: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\n\n\n\nTexts, data and tracking of corrections: the guide’s repository."
+  },
+  {
+    "objectID": "countries/jordan/index.html",
+    "href": "countries/jordan/index.html",
+    "title": "Jordan",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nAn open, sourced guide to the tax and social benefit legislation of Jordan: what the law says, how it has changed, and where each rule comes from, with references to the official texts.\ndraft\n\n\n\nThe guide\nThe guide in English, scheme by scheme.\n\n\n\nTexts, data and tracking of corrections: the guide’s repository."
+  },
+  {
+    "objectID": "countries/morocco/ar.html",
+    "href": "countries/morocco/ar.html",
+    "title": "المغرب",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nFrançais\n\n\nدليل مفتوح وموثّق للتشريع الجبائي والاجتماعي في المغرب: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كل قاعدة، مع الإحالة إلى النصوص الرسمية.\nمسودة أولى\n\n\n\nالدليل\nالدليل باللغة العربية، آليةً بآلية.\nمختبر السياسات العمومية\nمحاكاة على الإنترنت: تعديل معيار جبائي أو اجتماعي ورؤية أثره على أسر نموذجية. الواجهة حالياً بالفرنسية والإنجليزية.\nمعايير التشريع\nقيم معايير التشريع، تاريخاً بتاريخ، مع الإحالة إلى النصوص الرسمية؛ تصدير بصيغتي CSV وXLSX.\n\n\n\nالنصوص والبيانات ومتابعة التصويبات: مستودع الدليل."
+  },
+  {
+    "objectID": "countries/paraguay/es.html",
+    "href": "countries/paraguay/es.html",
+    "title": "Paraguay",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nEnglish\n\n\nUna guía abierta y documentada de la legislación tributaria y de protección social de Paraguay: lo que dice la ley, cómo ha cambiado y de dónde viene cada regla, con referencias a los textos oficiales.\nborrador\n\n\n\nLa guía\nLa guía en español, dispositivo por dispositivo.\nPublic Policy Lab\nSimulación en línea: modificar un parámetro tributario o social y ver su efecto en hogares tipo.\nParámetros de la legislación\nLos valores de los parámetros de la legislación, fecha por fecha, con sus referencias oficiales; exportación en CSV y XLSX.\n\n\n\nTextos, datos y seguimiento de las correcciones: el repositorio de la guía."
+  },
+  {
+    "objectID": "countries/senegal/index.html",
+    "href": "countries/senegal/index.html",
+    "title": "Sénégal",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale du Sénégal : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nébauche\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\n\n\n\nTextes, données et suivi des corrections : le dépôt du guide."
+  },
+  {
+    "objectID": "countries/tunisia/index.html",
+    "href": "countries/tunisia/index.html",
+    "title": "Tunisie",
+    "section": "",
+    "text": "← Public Policy Guides\n\n\nالعربية\n\n\nUn guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie : ce que dit la loi, comment elle a évolué et d’où vient chaque règle, avec les références aux textes officiels.\nle plus complet de la collection\n\n\n\nLe guide\nLe guide en français, dispositif par dispositif.\nPublic Policy Lab\nSimulation en ligne : modifier un paramètre fiscal ou social et voir son effet sur les recettes et les ménages. Connexion requise.\nParamètres de la législation\nLes valeurs des paramètres de la législation, date par date, avec leurs références officielles ; exports CSV et XLSX.\nCatalogue du JORT\nRecherche dans le Journal officiel de la République tunisienne : textes, numéros et fac-similés PDF. Connexion requise.\n\n\n\nTextes, données et suivi des corrections : le dépôt du guide."
+  }
+]
