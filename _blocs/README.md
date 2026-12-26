@@ -20,7 +20,7 @@ demi-page, page), `publics`, `niveau` (toujours `public` ici), `statut` (`brouil
 | Bloc | Longueur |
 |---|---|
 | `projet-demi-page` | demi-page |
-| `projet-5-lignes`, `projet-en-bref` | 5 lignes (deux variantes, à fusionner) |
+| `projet-5-lignes` | 5 lignes (sans chiffres ; `chiffres-cles` les apporte) |
 | `phrase-administration`, `phrase-chercheur` | 1 phrase |
 | `chiffres-cles` | 5 lignes (rangée de chiffres) |
 | `trois-formes`, `socle`, `ce-que-ce-n-est-pas`, `comment-voir` | demi-page |
