@@ -53,7 +53,7 @@ jobs:
       - name: Recette de qualité
         run: uv run ppg-acceptance --site _site --mentions "tax_benefit,CountryTaxBenefitSystem"  # portail : OpenFisca nommé (Q31, décision de l'auteur 25/12)
 
-      # Miroir tax-benefit.org (Emmanuel, Newt) : site COMPLET sur la branche `site` — portail + branche `site` de
+      # Miroir tax-benefit.org (hébergeur) : site COMPLET sur la branche `site` — portail + branche `site` de
       # chaque guide (public-policy-guides/<pays>, publiée par son propre workflow) sous /<pays>/, comme sur Pages.
       # Un seul commit réécrit à chaque publication (historique plat ; le miroir fait `git fetch --depth 1` et ne
       # construit rien). Assemblé hors de _site : l'artefact Pages du portail reste inchangé. Un échec n'empêche pas Pages.
