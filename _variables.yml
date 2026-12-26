@@ -1,7 +1,7 @@
 # Copie de _variables.yml (généré par chiffres.py depuis roadmap/carte.yml), faite par scripts/importer_variables.py :
 # ne pas éditer à la main. Lu par les blocs de présentation (_blocs/) via {{< var ... >}}.
-date_carte: '2026-12-24'
-date_carte_fr: 24 décembre 2026
+date_carte: '2026-12-26'
+date_carte_fr: 26 décembre 2026
 mois_carte_fr: décembre 2026
 limites: oui
 nb_pays: 8
@@ -88,11 +88,11 @@ pays:
         n3: 20 907
       statistiques:
         niveau: 3
-        state_en: 274 data files tracked; national accounts and general government accounts rebuilt.
-        phrase_en: 274 data files tracked; national accounts and general government accounts rebuilt.
-        state_fr: 274 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
-        phrase_fr: 274 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
-        n1: '274'
+        state_en: 276 data files tracked; national accounts and general government accounts rebuilt.
+        phrase_en: 276 data files tracked; national accounts and general government accounts rebuilt.
+        state_fr: 276 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
+        phrase_fr: 276 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
+        n1: '276'
       microdonnees:
         niveau: 3
         state_en: 2021 household budget survey in the lab; earlier surveys (1995 to 2015) held for later use.
@@ -144,17 +144,19 @@ pays:
     maillons:
       textes:
         niveau: 2
-        state_en: Official bulletin available as PDF from the official website; collection started.
-        phrase_en: Official bulletin available as PDF from the official website; collection started.
-        state_fr: Bulletin officiel disponible en PDF sur le site officiel ; collecte engagée.
-        phrase_fr: Bulletin officiel disponible en PDF sur le site officiel ; collecte engagée.
+        state_en: Official bulletin available as PDF from the official website; 8,014 issues collected, 1912 to today, in French and Arabic.
+        phrase_en: Official bulletin available as PDF from the official website; 8,014 issues collected, 1912 to today, in French and Arabic.
+        state_fr: Bulletin officiel disponible en PDF sur le site officiel ; 8 014 numéros collectés, de 1912 à aujourd'hui, en français et en arabe.
+        phrase_fr: Bulletin officiel disponible en PDF sur le site officiel ; 8 014 numéros collectés, de 1912 à aujourd'hui, en français et en arabe.
+        n1: 8 014
+        n2: '1912'
       statistiques:
         niveau: 2
-        state_en: 9 statistical and public accounts sources registered; 208 files in the corpus.
-        phrase_en: 9 statistical and public accounts sources registered; 208 files in the corpus.
-        state_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
-        phrase_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
-        n1: '9'
+        state_en: 10 statistical and public accounts sources registered; 208 files in the corpus.
+        phrase_en: 10 statistical and public accounts sources registered; 208 files in the corpus.
+        state_fr: 10 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
+        phrase_fr: 10 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
+        n1: '10'
         n2: '208'
       microdonnees:
         niveau: 1
@@ -205,20 +207,20 @@ pays:
     maillons:
       textes:
         niveau: 1
-        state_en: 658 official journal issues collected for every year since 2020; 227 with OCR.
-        phrase_en: 658 official journal issues collected for every year since 2020; 227 with OCR.
-        state_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
-        phrase_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
-        n1: '658'
+        state_en: 670 official journal issues collected for every year since 2020; 233 with OCR.
+        phrase_en: 670 official journal issues collected for every year since 2020; 233 with OCR.
+        state_fr: 670 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 233 numérisés en texte.
+        phrase_fr: 670 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 233 numérisés en texte.
+        n1: '670'
         n2: '2020'
-        n3: '227'
+        n3: '233'
       statistiques:
         niveau: 2
-        state_en: 21 sources registered; dated series for GDP, government operations and prices.
-        phrase_en: 21 sources registered; dated series for GDP, government operations and prices.
-        state_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
-        phrase_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
-        n1: '21'
+        state_en: 22 sources registered; dated series for GDP, government operations and prices.
+        phrase_en: 22 sources registered; dated series for GDP, government operations and prices.
+        state_fr: 22 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
+        phrase_fr: 22 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
+        n1: '22'
       microdonnees:
         niveau: 3
         state_en: 2011 survey data in the lab.
@@ -270,13 +272,13 @@ pays:
     maillons:
       textes:
         niveau: 2
-        state_en: 1,239 official journal issues collected for every year since 1997.
+        state_en: 1,526 official journal issues collected for every year since 1997.
         limits_en: no searchable catalogue yet.
-        phrase_en: 1,239 official journal issues collected for every year since 1997; no searchable catalogue yet.
-        state_fr: 1 239 numéros du journal officiel collectés, pour chaque année depuis 1997.
+        phrase_en: 1,526 official journal issues collected for every year since 1997; no searchable catalogue yet.
+        state_fr: 1 526 numéros du journal officiel collectés, pour chaque année depuis 1997.
         limits_fr: pas encore de catalogue consultable.
-        phrase_fr: 1 239 numéros du journal officiel collectés, pour chaque année depuis 1997 ; pas encore de catalogue consultable.
-        n1: 1 239
+        phrase_fr: 1 526 numéros du journal officiel collectés, pour chaque année depuis 1997 ; pas encore de catalogue consultable.
+        n1: 1 526
         n2: '1997'
       statistiques:
         niveau: 2
@@ -316,11 +318,11 @@ pays:
         phrase_fr: Pas encore en ligne.
       guide:
         niveau: 2
-        state_en: Online in French, 12 policy instruments (taxes, social contributions, pensions, minimum wage).
-        phrase_en: Online in French, 12 policy instruments (taxes, social contributions, pensions, minimum wage).
-        state_fr: En ligne en français, 12 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
-        phrase_fr: En ligne en français, 12 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
-        n1: '12'
+        state_en: Online in French, 17 policy instruments (taxes, social contributions, pensions, minimum wage).
+        phrase_en: Online in French, 17 policy instruments (taxes, social contributions, pensions, minimum wage).
+        state_fr: En ligne en français, 17 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
+        phrase_fr: En ligne en français, 17 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
+        n1: '17'
       lab:
         niveau: 3
         state_en: Open to invited users, with 2011 survey data.
@@ -416,11 +418,11 @@ pays:
         n3: '55'
       statistiques:
         niveau: 2
-        state_en: 12 sources registered; 189 files from the central bank, the ministry and the statistics institute.
-        phrase_en: 12 sources registered; 189 files from the central bank, the ministry and the statistics institute.
-        state_fr: 12 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
-        phrase_fr: 12 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
-        n1: '12'
+        state_en: 15 sources registered; 189 files from the central bank, the ministry and the statistics institute.
+        phrase_en: 15 sources registered; 189 files from the central bank, the ministry and the statistics institute.
+        state_fr: 15 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
+        phrase_fr: 15 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
+        n1: '15'
         n2: '189'
       microdonnees:
         niveau: 1
@@ -536,11 +538,11 @@ pays:
         phrase_fr: Lois collectées une à une ; pas encore de collecte systématique du journal officiel.
       statistiques:
         niveau: 2
-        state_en: 24 sources registered; national accounts, statistical yearbooks and central bank data.
-        phrase_en: 24 sources registered; national accounts, statistical yearbooks and central bank data.
-        state_fr: 24 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
-        phrase_fr: 24 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
-        n1: '24'
+        state_en: 25 sources registered; national accounts, statistical yearbooks and central bank data.
+        phrase_en: 25 sources registered; national accounts, statistical yearbooks and central bank data.
+        state_fr: 25 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
+        phrase_fr: 25 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
+        n1: '25'
       microdonnees:
         niveau: 0
         state_en: No microdata yet.
