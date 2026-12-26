@@ -1,0 +1,12 @@
+<!-- bloc
+theme: phrase
+longueur: 1-phrase
+publics: [administration]
+niveau: public
+statut: brouillon
+origine: "presentation-projet.md §1.9"
+max: {mots: 25}
+nombres_admis: []
+-->
+
+« Vous chiffrez vous-même une mesure et vous montrez d'où vient chaque chiffre. »

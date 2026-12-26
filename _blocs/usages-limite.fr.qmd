@@ -1,0 +1,12 @@
+<!-- bloc
+theme: usages
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md, encadré « Où en sont ces usages »"
+max: {mots: 80}
+nombres_admis: []
+-->
+
+Aujourd'hui, le chiffrage d'une mesure se fait dans les labs en ligne. L'accès par assistant d'IA sert à la production des guides, en Tunisie d'abord ; il n'est pas encore ouvert au public. Les simulateurs ciblés, la projection et le branchement de données administratives sont des usages que le modèle permet : ils se construisent avec le service qui en a besoin.

@@ -1,0 +1,17 @@
+<!-- bloc
+theme: limites
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Ce que ce n'est pas » (dérivé du §1.2)"
+max: {mots: 230}
+nombres_admis: []
+-->
+
+- **Pas une étude.** Aucun résultat figé, aucune recommandation : c'est l'instrument qui permet de refaire l'étude.
+- **Pas un texte officiel.** Le guide décrit, le texte cité fait foi. Une erreur se signale et se corrige.
+- **Pas un logiciel à vendre.** Guides, modèles et labs publics sont ouverts à tous ; l'outillage commun le sera prochainement.
+- **Pas une boîte noire macroéconomique.** Le calcul applique d'abord la règle aux revenus et aux dépenses observés. Des comportements s'ajoutent, hypothèses affichées : élasticités, répercussion sur les prix par les tableaux entrées-sorties (fait pour la Tunisie). Les enquêtes sont recalées sur les statistiques publiques.
+- **Pas une collecte de données individuelles.** Les cas types tournent sans aucune donnée, les enquêtes restent protégées. Le projet ne rassemble que du déjà publié : textes officiels et statistiques publiques.
+- **Pas une IA qui dit le droit.** L'assistant retrouve et cite ; le texte cité fait foi.

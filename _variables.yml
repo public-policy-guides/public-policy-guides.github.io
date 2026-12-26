@@ -1,6 +1,8 @@
 # Copie de _variables.yml (généré par chiffres.py depuis roadmap/carte.yml), faite par scripts/importer_variables.py :
 # ne pas éditer à la main. Lu par les blocs de présentation (_blocs/) via {{< var ... >}}.
 date_carte: '2026-12-24'
+date_carte_fr: 24 décembre 2026
+mois_carte_fr: décembre 2026
 limites: oui
 nb_pays: 8
 pays_liste_fr: Tunisie, Maroc, Sénégal, Mali, Côte d'Ivoire, Paraguay, Égypte et Jordanie
@@ -35,6 +37,28 @@ totaux:
   paliers:
     minimal: 6
     complet: 1
+  chaines_completes: 6
+  chaines_completes_liste_fr: Tunisie, Maroc, Sénégal, Mali, Côte d'Ivoire et Paraguay
+  labs_enquete: 4
+  labs_enquete_liste_fr: Tunisie, Sénégal, Mali et Côte d'Ivoire
+  labs_enquete_detail_fr: Tunisie (2021), Sénégal et Mali (2011), Côte d'Ivoire (2014)
+  pays_en_preparation: 3
+  pays_en_preparation_liste_fr: Ghana, Ouganda et Éthiopie
+  pays_en_preparation_carte_liste_fr: Ghana
+  pays_en_preparation_hors_carte_liste_fr: Ouganda et Éthiopie
+  modeles_publies: 6
+  lettres:
+    nb_pays: huit
+    chaines_completes: six
+    labs_enquete: quatre
+    pays_en_preparation: trois
+    modeles_publies: six
+  lettres_maj:
+    nb_pays: Huit
+    chaines_completes: Six
+    labs_enquete: Quatre
+    pays_en_preparation: Trois
+    modeles_publies: Six
 pays:
   tn:
     nom_fr: Tunisie
@@ -55,24 +79,33 @@ pays:
         state_fr: Plus de 14 000 numéros du journal officiel collectés, de 1860 à aujourd'hui, en arabe et en français (20 907 fichiers).
         limits_fr: catalogue en production, accès sur demande.
         phrase_fr: Plus de 14 000 numéros du journal officiel collectés, de 1860 à aujourd'hui, en arabe et en français (20 907 fichiers) ; catalogue en production, accès sur demande.
+        n1: 14 000
+        n2: '1860'
+        n3: 20 907
       statistiques:
         niveau: 3
         state_en: 274 data files tracked; national accounts and general government accounts rebuilt.
         phrase_en: 274 data files tracked; national accounts and general government accounts rebuilt.
         state_fr: 274 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
         phrase_fr: 274 fichiers de données suivis ; comptes nationaux et comptes des administrations publiques reconstitués.
+        n1: '274'
       microdonnees:
         niveau: 3
         state_en: 2021 household budget survey in the lab; earlier surveys (1995 to 2015) held for later use.
         phrase_en: 2021 household budget survey in the lab; earlier surveys (1995 to 2015) held for later use.
         state_fr: Enquête sur le budget des ménages de 2021 intégrée au lab ; enquêtes antérieures (de 1995 à 2015) conservées pour un usage ultérieur.
         phrase_fr: Enquête sur le budget des ménages de 2021 intégrée au lab ; enquêtes antérieures (de 1995 à 2015) conservées pour un usage ultérieur.
+        n1: '2021'
+        n2: '1995'
+        n3: '2015'
       modele:
         niveau: 3
         state_en: Released on PyPI; 2,605 parameter files, 89% with a legal reference.
         phrase_en: Released on PyPI; 2,605 parameter files, 89% with a legal reference.
         state_fr: Publié sur PyPI ; 2 605 fichiers de paramètres, dont 89 % avec une référence juridique.
         phrase_fr: Publié sur PyPI ; 2 605 fichiers de paramètres, dont 89 % avec une référence juridique.
+        n1: 2 605
+        n2: '89'
       explorateur:
         niveau: 3
         state_en: Online at parameters.tn.
@@ -87,12 +120,14 @@ pays:
         phrase_en: Online in French and Arabic, 12 volumes.
         state_fr: En ligne en français et en arabe, 12 volumes.
         phrase_fr: En ligne en français et en arabe, 12 volumes.
+        n1: '12'
       lab:
         niveau: 3
         state_en: Open to invited users, with the 2021 household budget survey.
         phrase_en: Open to invited users, with the 2021 household budget survey.
         state_fr: Ouvert aux utilisateurs invités, avec l'enquête sur le budget des ménages de 2021.
         phrase_fr: Ouvert aux utilisateurs invités, avec l'enquête sur le budget des ménages de 2021.
+        n1: '2021'
   ma:
     nom_fr: Maroc
     nom_en: Morocco
@@ -115,18 +150,24 @@ pays:
         phrase_en: 9 statistical and public accounts sources registered; 208 files in the corpus.
         state_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
         phrase_fr: 9 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
+        n1: '9'
+        n2: '208'
       microdonnees:
         niveau: 1
         state_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
         phrase_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
         state_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
         phrase_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
+        n1: '2014'
+        n2: '2007'
       modele:
         niveau: 3
         state_en: Released on PyPI; 40 parameter files, all referenced, 978 dated values.
         phrase_en: Released on PyPI; 40 parameter files, all referenced, 978 dated values.
         state_fr: Publié sur PyPI ; 40 fichiers de paramètres, tous référencés, 978 valeurs datées.
         phrase_fr: Publié sur PyPI ; 40 fichiers de paramètres, tous référencés, 978 valeurs datées.
+        n1: '40'
+        n2: '978'
       explorateur:
         niveau: 3
         state_en: Online at parameters.ma.
@@ -141,6 +182,7 @@ pays:
         state_fr: En ligne en français et en arabe, 6 dispositifs.
         limits_fr: retraites encore à rédiger ; version arabe pas encore relue.
         phrase_fr: En ligne en français et en arabe, 6 dispositifs ; retraites encore à rédiger ; version arabe pas encore relue.
+        n1: '6'
       lab:
         niveau: 3
         state_en: Public, test cases only, in French, English and Arabic.
@@ -163,12 +205,16 @@ pays:
         phrase_en: 658 official journal issues collected for every year since 2020; 227 with OCR.
         state_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
         phrase_fr: 658 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 227 numérisés en texte.
+        n1: '658'
+        n2: '2020'
+        n3: '227'
       statistiques:
         niveau: 2
         state_en: 21 sources registered; dated series for GDP, government operations and prices.
         phrase_en: 21 sources registered; dated series for GDP, government operations and prices.
         state_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
         phrase_fr: 21 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
+        n1: '21'
       microdonnees:
         niveau: 3
         state_en: 2011 survey data in the lab.
@@ -177,12 +223,16 @@ pays:
         state_fr: Données d'enquête de 2011 intégrées au lab.
         limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
         phrase_fr: Données d'enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        n1: '2011'
+        n2: '2018'
+        n3: '2021'
       modele:
         niveau: 3
         state_en: Released on PyPI; 45 parameter files, all referenced.
         phrase_en: Released on PyPI; 45 parameter files, all referenced.
         state_fr: Publié sur PyPI ; 45 fichiers de paramètres, tous référencés.
         phrase_fr: Publié sur PyPI ; 45 fichiers de paramètres, tous référencés.
+        n1: '45'
       explorateur:
         niveau: 1
         state_en: Not online yet.
@@ -195,12 +245,15 @@ pays:
         phrase_en: Online in French, 11 policy instruments.
         state_fr: En ligne en français, 11 dispositifs.
         phrase_fr: En ligne en français, 11 dispositifs.
+        n1: '11'
       lab:
         niveau: 3
         state_en: Open to invited users since December 2026, with 2011 survey data.
         phrase_en: Open to invited users since December 2026, with 2011 survey data.
         state_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011.
         phrase_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011.
+        n1: '2026'
+        n2: '2011'
   ml:
     nom_fr: Mali
     nom_en: Mali
@@ -219,12 +272,15 @@ pays:
         state_fr: 1 239 numéros du journal officiel collectés, pour chaque année depuis 1997.
         limits_fr: pas encore de catalogue consultable.
         phrase_fr: 1 239 numéros du journal officiel collectés, pour chaque année depuis 1997 ; pas encore de catalogue consultable.
+        n1: 1 239
+        n2: '1997'
       statistiques:
         niveau: 2
         state_en: 13 sources registered; dated series for GDP, government operations and prices; debt series checked.
         phrase_en: 13 sources registered; dated series for GDP, government operations and prices; debt series checked.
         state_fr: 13 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix ; séries de dette vérifiées.
         phrase_fr: 13 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix ; séries de dette vérifiées.
+        n1: '13'
       microdonnees:
         niveau: 3
         state_en: 2011 survey data in the lab.
@@ -233,6 +289,9 @@ pays:
         state_fr: Données d'enquête de 2011 intégrées au lab.
         limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
         phrase_fr: Données d'enquête de 2011 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        n1: '2011'
+        n2: '2018'
+        n3: '2021'
       modele:
         niveau: 2
         state_en: Released on PyPI; 24 parameter files, 66% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
@@ -243,6 +302,8 @@ pays:
           la TVA, les droits de douane et d'enregistrement, et le salaire minimum.
         phrase_fr: Publié sur PyPI ; 24 fichiers de paramètres, dont 66 % référencés ; couvre l'impôt sur les traitements et salaires, les cotisations sociales, l'impôt sur les sociétés et les impôts fonciers,
           la TVA, les droits de douane et d'enregistrement, et le salaire minimum.
+        n1: '24'
+        n2: '66'
       explorateur:
         niveau: 1
         state_en: Not online yet.
@@ -255,12 +316,14 @@ pays:
         phrase_en: Online in French, 12 policy instruments (taxes, social contributions, pensions, minimum wage).
         state_fr: En ligne en français, 12 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
         phrase_fr: En ligne en français, 12 dispositifs (impôts, cotisations sociales, retraites, salaire minimum).
+        n1: '12'
       lab:
         niveau: 3
         state_en: Open to invited users, with 2011 survey data.
         phrase_en: Open to invited users, with 2011 survey data.
         state_fr: Ouvert aux utilisateurs invités, avec les données d'enquête de 2011.
         phrase_fr: Ouvert aux utilisateurs invités, avec les données d'enquête de 2011.
+        n1: '2011'
   ci:
     nom_fr: Côte d'Ivoire
     nom_en: Côte d'Ivoire
@@ -279,12 +342,16 @@ pays:
         state_fr: 61 textes juridiques collectés (de 1999 à 2026).
         limits_fr: pas encore de collecte du journal officiel.
         phrase_fr: 61 textes juridiques collectés (de 1999 à 2026) ; pas encore de collecte du journal officiel.
+        n1: '61'
+        n2: '1999'
+        n3: '2026'
       statistiques:
         niveau: 2
         state_en: 19 sources registered; dated series for government operations and prices.
         phrase_en: 19 sources registered; dated series for government operations and prices.
         state_fr: 19 sources répertoriées ; séries datées des opérations de l'État et des prix.
         phrase_fr: 19 sources répertoriées ; séries datées des opérations de l'État et des prix.
+        n1: '19'
       microdonnees:
         niveau: 3
         state_en: 2014 survey data in the lab.
@@ -293,12 +360,17 @@ pays:
         state_fr: Données d'enquête de 2014 intégrées au lab.
         limits_fr: enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
         phrase_fr: Données d'enquête de 2014 intégrées au lab ; enquêtes EHCVM de 2018 et 2021 converties, pas encore raccordées.
+        n1: '2014'
+        n2: '2018'
+        n3: '2021'
       modele:
         niveau: 2
         state_en: Released on PyPI; 79 parameter files, 98% referenced.
         phrase_en: Released on PyPI; 79 parameter files, 98% referenced.
         state_fr: Publié sur PyPI ; 79 fichiers de paramètres, dont 98 % référencés.
         phrase_fr: Publié sur PyPI ; 79 fichiers de paramètres, dont 98 % référencés.
+        n1: '79'
+        n2: '98'
       explorateur:
         niveau: 1
         state_en: Not online yet.
@@ -311,12 +383,14 @@ pays:
         phrase_en: Online in French, 19 policy instruments.
         state_fr: En ligne en français, 19 dispositifs.
         phrase_fr: En ligne en français, 19 dispositifs.
+        n1: '19'
       lab:
         niveau: 3
         state_en: Open to invited users, with 2014 survey data.
         phrase_en: Open to invited users, with 2014 survey data.
         state_fr: Ouvert aux utilisateurs invités, avec les données d'enquête de 2014.
         phrase_fr: Ouvert aux utilisateurs invités, avec les données d'enquête de 2014.
+        n1: '2014'
   py:
     nom_fr: Paraguay
     nom_en: Paraguay
@@ -333,18 +407,27 @@ pays:
         phrase_en: Catalogue of 2,055 official gazette texts for 2019; 55 laws from another legal database.
         state_fr: Catalogue de 2 055 textes du journal officiel pour 2019 ; 55 lois issues d'une autre base juridique.
         phrase_fr: Catalogue de 2 055 textes du journal officiel pour 2019 ; 55 lois issues d'une autre base juridique.
+        n1: 2 055
+        n2: '2019'
+        n3: '55'
       statistiques:
         niveau: 2
         state_en: 12 sources registered; 189 files from the central bank, the ministry and the statistics institute.
         phrase_en: 12 sources registered; 189 files from the central bank, the ministry and the statistics institute.
         state_fr: 12 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
         phrase_fr: 12 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
+        n1: '12'
+        n2: '189'
       microdonnees:
         niveau: 1
         state_en: Labour force (2022 to 2025) and income and expenditure (2011 to 2012) surveys held, not yet plugged in.
         phrase_en: Labour force (2022 to 2025) and income and expenditure (2011 to 2012) surveys held, not yet plugged in.
         state_fr: Enquêtes sur l'emploi (de 2022 à 2025) et sur les revenus et les dépenses (de 2011 à 2012) détenues, pas encore raccordées.
         phrase_fr: Enquêtes sur l'emploi (de 2022 à 2025) et sur les revenus et les dépenses (de 2011 à 2012) détenues, pas encore raccordées.
+        n1: '2022'
+        n2: '2025'
+        n3: '2011'
+        n4: '2012'
       modele:
         niveau: 2
         state_en: Released on PyPI; 23 parameter files, 56% referenced.
@@ -353,6 +436,8 @@ pays:
         state_fr: Publié sur PyPI ; 23 fichiers de paramètres, dont 56 % référencés.
         limits_fr: pas encore de TVA.
         phrase_fr: Publié sur PyPI ; 23 fichiers de paramètres, dont 56 % référencés ; pas encore de TVA.
+        n1: '23'
+        n2: '56'
       explorateur:
         niveau: 3
         state_en: Online at parameters.py.
@@ -365,6 +450,8 @@ pays:
         phrase_en: Online in Spanish and English, 6 volumes, 8 policy instruments.
         state_fr: En ligne en espagnol et en anglais, 6 volumes, 8 dispositifs.
         phrase_fr: En ligne en espagnol et en anglais, 6 volumes, 8 dispositifs.
+        n1: '6'
+        n2: '8'
       lab:
         niveau: 3
         state_en: Public, test cases only, in Spanish, English and French.
@@ -393,6 +480,8 @@ pays:
         phrase_en: 60 sources registered; 16 series extracted (budget outturn, taxes, customs).
         state_fr: 60 sources répertoriées ; 16 séries extraites (exécution budgétaire, impôts, douanes).
         phrase_fr: 60 sources répertoriées ; 16 séries extraites (exécution budgétaire, impôts, douanes).
+        n1: '60'
+        n2: '16'
       microdonnees:
         niveau: 0
         state_en: No microdata yet.
@@ -417,6 +506,8 @@ pays:
         phrase_en: Online in English, about 90,000 words, 180 legal texts cited.
         state_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités.
         phrase_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités.
+        n1: 90 000
+        n2: '180'
       lab:
         niveau: 0
         state_en: Comes with the model.
@@ -445,6 +536,7 @@ pays:
         phrase_en: 24 sources registered; national accounts, statistical yearbooks and central bank data.
         state_fr: 24 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
         phrase_fr: 24 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
+        n1: '24'
       microdonnees:
         niveau: 0
         state_en: No microdata yet.
@@ -469,6 +561,7 @@ pays:
         phrase_en: Online in English, 6 policy instruments.
         state_fr: En ligne en anglais, 6 dispositifs.
         phrase_fr: En ligne en anglais, 6 dispositifs.
+        n1: '6'
       lab:
         niveau: 0
         state_en: Comes with the model.

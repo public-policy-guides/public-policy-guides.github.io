@@ -1,0 +1,35 @@
+<!-- bloc
+theme: projet
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-projet.md §1.7"
+max: {mots: 420}
+nombres_admis: []
+-->
+
+**Public Policy Guides : la législation fiscale et sociale d'un pays, lisible, sourcée et calculable**
+
+Dans beaucoup de pays, savoir ce que dit exactement la législation fiscale et sociale à une date donnée, et ce que coûterait
+une modification, oblige à rassembler des textes dispersés et des statistiques qui se perdent, puis à commander une étude.
+Public Policy Guides commence par ce socle : les journaux officiels sont collectés, catalogués et rendus cherchables ; les
+statistiques publiques fragiles (annuaires, rapports, liens disparus) sont récupérées et conservées avec leur provenance.
+
+Sur ce socle, le projet tient à jour, pays par pays, une description de la législation sous trois formes reliées. Un guide
+explique chaque dispositif (impôt sur le revenu, TVA, cotisations, prestations) et cite les textes. Une base de paramètres
+consigne chaque taux, seuil et montant, avec sa date d'effet et le texte qui le fixe. Un modèle libre (OpenFisca) applique
+ces règles à des ménages types ou à ceux d'une enquête nationale, pour le droit en vigueur comme pour une réforme ; un
+« lab » en ligne, exemple le plus abouti d'application, y donne accès sans programmer ; le même modèle sert aussi des
+simulateurs ciblés (fiche de paie, impôt, pension), la projection et l'estimation de l'année en cours, et peut être branché
+sur les données administratives d'un service. Entre les sources et ces produits, une représentation structurée et
+sourcée sert les personnes comme les assistants d'IA, qui répondent alors en citant le texte.
+
+Un service d'études ou de prévision peut ainsi répondre lui-même, en quelques heures, à la question « combien coûte cette
+mesure, qui y gagne, qui y perd », refaire le calcul l'année suivante et montrer d'où vient chaque chiffre, jusqu'à
+l'article de loi. Les modèles et les paramètres sont publics : le service peut installer l'outil chez lui, sur ses propres
+données, qui n'en sortent pas.
+
+Le projet couvre {{< var totaux.lettres.nb_pays >}} pays d'Afrique de l'Ouest, du Maghreb, du Proche-Orient et d'Amérique latine ; la chaîne est complète
+dans {{< var totaux.lettres.chaines_completes >}}. L'état de chaque maillon est mesuré et publié, limites comprises. Ce n'est ni une étude, ni un
+logiciel à vendre : c'est une référence commune, que chacun peut vérifier et réutiliser, et d'où l'on tire des applications.

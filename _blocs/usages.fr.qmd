@@ -1,0 +1,18 @@
+<!-- bloc
+theme: usages
+longueur: page
+publics: [administration, tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Ce qu'on peut en faire » (dérivé des §1.3 et 1.4)"
+max: {mots: 330}
+nombres_admis: []
+-->
+
+Le projet sert d'abord un service d'études, de prévision ou de politique fiscale et sociale. Il sert aussi les services d'un parlement, les chercheurs, les enseignants et les journalistes.
+
+1. **Chiffrer une mesure.** Le service modifie un barème, un taux, un seuil ou le montant d'une prestation. Il obtient le coût, les gagnants et les perdants par niveau de vie, en quelques heures, sans commander d'étude. Le calcul se refait l'année suivante ou sur une variante, et chaque chiffre se justifie jusqu'au texte.
+2. **Construire des simulateurs ciblés.** Le lab n'est qu'un exemple d'application. Le même modèle peut alimenter un simulateur de fiche de paie, d'impôt sur le revenu, de droits à pension ou de prestations, pour des agents, des contribuables ou des assurés.
+3. **Estimer l'année en cours et projeter.** Estimer l'année en cours avant que les données ne soient publiées (*nowcasting*), puis projeter recettes et dépenses sur plusieurs années, sous le droit en vigueur ou sous une réforme.
+4. **Brancher des données administratives, chez le service.** Déclarations fiscales, fichiers de cotisants ou d'allocataires : l'outil s'installe dans le service et s'applique à ses propres données, pour des simulations plus fines que l'enquête. Ces données n'en sortent pas.
+5. **Interroger les textes avec un assistant d'IA qui cite.** L'assistant lit une base datée et sourcée. Il répond en citant le numéro du journal officiel et la page, au lieu de répondre de mémoire : sa réponse se vérifie.

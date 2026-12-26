@@ -1,0 +1,16 @@
+<!-- bloc
+theme: projet
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md, encadré « En bref » (variante du §1.8)"
+max: {mots: 110}
+nombres_admis: []
+-->
+
+Public Policy Guides rassemble les textes officiels et les statistiques publiques d'un pays. Il décrit ensuite sa législation fiscale et sociale sous trois formes reliées : un guide qui l'explique, une base de paramètres datés et sourcés, un modèle libre qui la calcule.
+
+Un service d'études peut ainsi chiffrer lui-même une mesure (coût, gagnants, perdants), refaire le calcul chaque année et justifier chaque chiffre par le texte de loi. La même base s'interroge par un assistant d'IA, qui répond en citant le texte.
+
+Ce n'est ni une étude ni un calculateur pour particuliers : c'est une référence commune, tenue à jour, que chacun peut vérifier et réutiliser.

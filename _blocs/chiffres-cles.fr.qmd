@@ -1,0 +1,15 @@
+<!-- bloc
+theme: chiffres
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md, rangée de chiffres clés"
+max: {mots: 30}
+nombres_admis: []
+-->
+
+- **{{< var nb_pays >}}** pays en ligne
+- **{{< var totaux.chaines_completes >}}** chaînes complètes : guide, modèle et lab
+- **{{< var totaux.labs_enquete >}}** labs sur données d'enquête
+- **{{< var totaux.pays_en_preparation >}}** pays en préparation

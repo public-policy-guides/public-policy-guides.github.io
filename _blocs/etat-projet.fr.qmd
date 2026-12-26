@@ -1,0 +1,12 @@
+<!-- bloc
+theme: etat
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Où en est le projet » (§1.1, état)"
+max: {mots: 70}
+nombres_admis: []
+-->
+
+{{< var totaux.lettres_maj.nb_pays >}} pays sont en ligne, en Afrique de l'Ouest, au Maghreb, au Proche-Orient et en Amérique latine ; la chaîne est complète (guide, modèle, lab) dans {{< var totaux.lettres.chaines_completes >}}. {{< var totaux.lettres_maj.pays_en_preparation >}} autres sont en préparation. L'état de chaque maillon est mesuré et publié, limites comprises.

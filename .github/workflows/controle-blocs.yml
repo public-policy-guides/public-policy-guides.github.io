@@ -1,0 +1,24 @@
+# Contrôle des textes publics (blocs _blocs/ et pages de la racine) : liste privée de mots interdits lue dans le secret
+# PPG_MOTS_INTERDITS (jamais écrite dans ce dépôt ; le journal n'affiche pas les mots), plus des contrôles génériques.
+# Sans le secret (non créé, ou PR venue d'une bifurcation), le contrôle de la liste est sauté avec un avertissement.
+name: Contrôle des blocs publics
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Contrôler les textes publics
+        env:
+          PPG_MOTS_INTERDITS: ${{ secrets.PPG_MOTS_INTERDITS }}
+        run: python3 scripts/controle_mots.py
