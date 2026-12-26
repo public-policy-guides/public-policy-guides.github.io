@@ -1,4 +1,14 @@
-<!-- Bloc de présentation « chaine » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+<!-- bloc
+theme: chaine
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: publiable
+origine: "bloc déjà publié (statut constaté, sans empreinte de relecture)"
+max: {mots: 200}
+nombres_admis: []
+note: "Bloc de présentation « chaine » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici)."
+-->
 
 ## From the law to the policy lab
 

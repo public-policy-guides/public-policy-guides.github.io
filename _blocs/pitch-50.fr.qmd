@@ -1,3 +1,13 @@
-<!-- Bloc de présentation « pitch-50 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+<!-- bloc
+theme: pitch-50
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: publiable
+origine: "bloc déjà publié (statut constaté, sans empreinte de relecture)"
+max: {mots: 50}
+nombres_admis: []
+note: "Bloc de présentation « pitch-50 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici)."
+-->
 
 Les Public Policy Guides décrivent la législation fiscale et sociale pays par pays, textes officiels à l'appui. Des guides sont en ligne pour {{< var totaux.liens_guide >}} pays ; {{< var totaux.niveau2.modele >}} ont aussi un modèle de microsimulation OpenFisca, et {{< var totaux.liens_lab >}} un lab pour simuler des réformes. Guides et modèles sont développés sur des dépôts publics.

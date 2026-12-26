@@ -1,4 +1,14 @@
-<!-- Bloc de présentation « pitch-150 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici). -->
+<!-- bloc
+theme: pitch-150
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: publiable
+origine: "bloc déjà publié (statut constaté, sans empreinte de relecture)"
+max: {mots: 161}
+nombres_admis: []
+note: "Bloc de présentation « pitch-150 » : à inclure (shortcode include) dans une page, non rendu seul. Chiffres : _variables.yml (ne pas les taper ici)."
+-->
 
 Public Policy Guides document tax and social benefit legislation, country by country: what the law says, how it has changed, and where each rule comes from. The guides cite {{< var totaux.textes_cites_en >}} legal texts, {{< var totaux.textes_cites_avec_lien >}} of them with a link to the text.
 
