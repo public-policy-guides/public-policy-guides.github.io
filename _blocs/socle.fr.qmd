@@ -1,0 +1,16 @@
+<!-- bloc
+theme: socle
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Le socle » (dérivé du §1.1)"
+max: {mots: 170}
+nombres_admis: []
+-->
+
+Sous ces trois formes, un socle que le projet constitue d'abord, parce que rien ne tient sans lui.
+
+- **Les textes, réunis et cherchables.** Les journaux officiels sont collectés numéro par numéro, catalogués avec leur origine, convertis en texte. On y cherche en plein texte, au lieu de fouiller des PDF dispersés.
+- **Les statistiques fragiles, récupérées.** Annuaires, rapports d'exécution, tableaux restés sur papier ou disparus avec un lien cassé : ils sont retrouvés, conservés avec leur provenance et mis en séries datées.
+- **Des registres structurés.** Entre ces sources et les produits, chaque dispositif est décrit avec ses étapes datées et ses textes, chaque paramètre avec sa référence, chaque série avec sa source. Le guide, le modèle et le lab en dérivent.

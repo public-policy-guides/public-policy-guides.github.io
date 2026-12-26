@@ -1,0 +1,19 @@
+<!-- bloc
+theme: projet
+longueur: 5-lignes
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "fusion des deux variantes en cinq lignes (argumentaire long §1.8 et encadré « En bref » de la présentation externe), décembre 2026"
+usage: "présentation courte autonome ; sans chiffres, à suivre du bloc chiffres-cles quand il faut des nombres"
+max: {mots: 130}
+nombres_admis: []
+-->
+
+Public Policy Guides rassemble les textes officiels et les statistiques publiques d'un pays, puis décrit sa législation fiscale et sociale sous trois formes reliées : un guide qui l'explique, une base de paramètres datés et sourcés, un modèle libre qui la calcule.
+
+Un service d'études peut ainsi chiffrer lui-même une mesure (coût, gagnants, perdants), refaire le calcul chaque année et justifier chaque chiffre par le texte de loi. La même base s'interroge par un assistant d'IA, qui répond en citant le texte.
+
+Guides, modèles et labs sont publics et réutilisables ; les données d'enquête restent protégées. L'état de chaque pays est mesuré et publié.
+
+Ce n'est ni une étude ni un calculateur pour particuliers : c'est une référence commune, tenue à jour, que chacun peut vérifier et réutiliser.

@@ -1,0 +1,22 @@
+<!-- bloc
+theme: projet
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Ce que c'est » (dérivé du §1.1)"
+max: {mots: 260}
+nombres_admis: []
+-->
+
+Dans beaucoup de pays, savoir ce que dit exactement la législation fiscale et sociale à une date donnée, et ce que coûterait une modification, oblige à rassembler des textes dispersés et des statistiques qui se perdent, puis à commander une étude. Le projet tient à jour, pays par pays, une description de cette législation sous trois formes reliées entre elles.
+
+| Forme | Contenu | Pour qui d'abord |
+|-----------------------|------------------------------------------------|---------------------------|
+| Lisible : le **guide** | Chaque dispositif expliqué en clair (impôt sur le revenu, TVA, cotisations, prestations), textes cités. | Juriste, administrateur, journaliste, étudiant |
+| Sourcée : la **base de paramètres** | Chaque taux, seuil et montant, avec sa date d'effet et la référence du texte qui le fixe. | Service d'études, chercheur, auteur d'un autre modèle |
+| Calculable : le **modèle** et le **lab** en ligne | La règle appliquée à un ménage type ou aux ménages d'une enquête, pour le droit en vigueur ou pour une réforme. Le modèle repose sur OpenFisca, un moteur de calcul libre ; le lab y donne accès sans programmer. | Service de prévision, parlementaire, chercheur |
+
+: Trois formes reliées
+
+Ce qui est propre au projet, c'est le **lien** entre les trois : un chiffre du lab remonte au paramètre, le paramètre à l'article de loi, l'article au guide. C'est aussi l'**entretien** dans le temps : l'historique des barèmes est conservé, et la mise à jour suit chaque loi de finances.

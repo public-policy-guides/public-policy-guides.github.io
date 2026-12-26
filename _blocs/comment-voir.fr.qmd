@@ -1,0 +1,28 @@
+<!-- bloc
+theme: liens
+longueur: demi-page
+publics: [tous]
+niveau: public
+statut: brouillon
+origine: "presentation-externe.md « Comment le voir »"
+max: {mots: 200}
+nombres_admis: []
+-->
+
+Tout se consulte en ligne, sans compte.
+
+- Présentation du projet : <https://public-policy-guides.github.io/about.fr.html>
+- Portail des guides et état de chaque pays : <https://public-policy-guides.github.io/>
+
+| Pays | Guide | Lab ouvert à tous (cas types, sans compte) |
+|-------------|-----------------------------------------|-----------------------------------------|
+| Tunisie | <https://public-policy-guides.github.io/tunisia/fr/> | <https://lab-tunisia-public.tax-benefit.org/> |
+| Maroc | <https://public-policy-guides.github.io/morocco/fr/> | <https://lab-morocco.tax-benefit.org/> |
+| Sénégal | <https://public-policy-guides.github.io/senegal/fr/> | <https://lab-senegal-public.tax-benefit.org/> |
+| Mali | <https://public-policy-guides.github.io/mali/fr/> | <https://lab-mali-public.tax-benefit.org/> |
+| Côte d'Ivoire | <https://public-policy-guides.github.io/cote-divoire/fr/> | <https://lab-cote-divoire-public.tax-benefit.org/> |
+| Paraguay | <https://public-policy-guides.github.io/paraguay/en/> | <https://lab-paraguay.tax-benefit.org/> |
+| Égypte | <https://public-policy-guides.github.io/egypt/> | |
+| Jordanie | <https://public-policy-guides.github.io/jordan/en/> | |
+
+: Adresses des guides et des labs
