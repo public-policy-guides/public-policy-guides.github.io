@@ -21,4 +21,4 @@ pagetitle: "About — Public Policy Guides"
 
 ## Use of artificial intelligence
 
-The guides and labs of this project are written and programmed with the help of artificial intelligence agents, under the direction of their author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first drafts.
+The guides and labs of this project are written and programmed with the help of artificial intelligence agents, under the direction of their author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first drafts. Full rules: [AI use policy](ai-policy.qmd).

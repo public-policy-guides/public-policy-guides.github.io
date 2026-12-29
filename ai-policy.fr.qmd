@@ -1,0 +1,45 @@
+---
+title: "Politique d'usage de l'IA"
+pagetitle: "Politique d'usage de l'IA — Public Policy Guides"
+lang: fr
+---
+
+<!-- Gabarit du socle (ppg-structure --page ai-policy --lang fr), publié par le portail
+(https://public-policy-guides.github.io/ai-policy.fr.html), où renvoient les pages « À propos » des guides.
+Version publique de core/docs/conventions/politique-ia.md (Q308 a) : la tenir à jour avec elle. -->
+
+::: {.retour}
+[← Public Policy Guides](index.qmd) · [English version](ai-policy.qmd){lang="en"}
+:::
+
+Ces règles valent pour les guides (Public Policy Guides), les labs (Public Policy Labs), la bibliothèque commune
+qui les fabrique et les modèles OpenFisca que ces projets maintiennent.
+
+1. **Ce que fait l'IA.** Des agents de code (modèles de langage, pilotés par l'auteur) écrivent l'essentiel du code,
+   des tests, des notes et des textes publiés : chapitres, libellés, traductions. Les applications publiées
+   (sites, labs) n'appellent aucun modèle d'IA : elles calculent avec OpenFisca et affichent des textes déjà écrits.
+2. **Ce qui reste humain.** L'auteur fixe les objectifs, tranche les choix de fond, consignés dans un registre des
+   décisions, et donne les accords que les consignes réservent : accès aux données, envoi à des tiers,
+   suppressions.
+3. **Code.** Le code produit par un agent passe par une demande de fusion. Les tests et les contrôles automatiques
+   doivent passer avant la fusion ; ils tiennent lieu de relecture ligne à ligne.
+4. **Textes publiés.** Tout texte publié écrit par un agent reste un **premier jet** tant qu'un humain ne l'a pas
+   relu, et il est affiché comme tel : le bandeau « Statut de vérification » de chaque chapitre commence par
+   « premier jet » tant qu'aucune relecture humaine n'est enregistrée. Les chiffres, dates et références juridiques
+   s'appuient sur des sources conservées et sont contrôlés automatiquement.
+5. **Traçabilité.** Chaque modification produite avec l'aide d'un agent porte la mention git
+   `Assisted-by: <modèle>`, par exemple `Assisted-by: claude-opus-5-5`. Une modification écrite sans aide n'en porte
+   pas.
+6. **Données.** Les agents lisent les microdonnées (enquêtes publiées et anonymisées) sans pouvoir les modifier. Ils
+   n'en montrent au modèle que des sorties filtrées : agrégats, extraits courts.
+7. **Information du public.** Chaque guide et chaque lab le dit sur sa page « À propos », dans chaque édition.
+
+**Relectures.** Dans un guide, les relectures humaines sont inscrites dans un registre public (`verification.yml`,
+à la racine du dépôt du guide) ; la page « Comment ce guide est vérifié » en donne l'état chapitre par chapitre.
+Dans un lab, un fichier `reviewed.yml` liste les relectures par langue ; une langue servie sans relecture est
+affichée « premier jet, en cours de relecture ».
+
+**Phrase type des pages « À propos ».** « Ce guide (ce lab) est rédigé et programmé avec l'aide d'agents
+d'intelligence artificielle, sous la direction de son auteur. Les chiffres et les références juridiques renvoient
+à des sources conservées. Les textes qui n'ont pas encore été relus par un humain sont signalés comme premiers
+jets. »

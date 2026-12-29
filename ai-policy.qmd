@@ -1,0 +1,42 @@
+---
+title: "AI use policy"
+pagetitle: "AI use policy — Public Policy Guides"
+lang: en
+---
+
+<!-- Core template (ppg-structure --page ai-policy --lang en), published by the portal
+(https://public-policy-guides.github.io/ai-policy.html), which the guides' "About" pages link to.
+Public version of core/docs/conventions/politique-ia.md (Q308 a): keep it in step with it. -->
+
+::: {.retour}
+[← Public Policy Guides](index.qmd) · [Version française](ai-policy.fr.qmd){lang="fr"}
+:::
+
+These rules apply to the guides (Public Policy Guides), the labs (Public Policy Labs), the shared library that
+builds them and the OpenFisca models these projects maintain.
+
+1. **What AI does.** Coding agents (language models, directed by the author) write most of the code, tests, notes
+   and published texts: chapters, labels, translations. The published applications (sites, labs) call no AI model:
+   they compute with OpenFisca and display texts written beforehand.
+2. **What stays human.** The author sets the goals, settles substantive choices, recorded in a decision log, and
+   gives the approvals the instructions reserve: data access, sending to third parties, deletions.
+3. **Code.** Code written by an agent goes through a pull request. Tests and automated checks must pass before
+   merging; they stand in for line-by-line review.
+4. **Published texts.** Any published text written by an agent stays a **first draft** until a human has reviewed
+   it, and is shown as such: the "Verification status" banner of each chapter starts with "first draft" as long as
+   no human review is recorded. Figures, dates and legal references rest on kept sources and are checked
+   automatically.
+5. **Traceability.** Every change produced with an agent's help carries the git trailer `Assisted-by: <model>`,
+   e.g. `Assisted-by: claude-opus-5-5`. A change written without help carries none.
+6. **Data.** Agents read microdata (published, anonymised surveys) but cannot modify it. They show the model only
+   filtered outputs: aggregates, short extracts.
+7. **Informing the public.** Each guide and lab says so on its "About" page, in every edition.
+
+**Reviews.** In a guide, human reviews are entered in a public register (`verification.yml`, at the root of the
+guide's repository); the "How this guide is verified" page shows their state chapter by chapter. In a lab, a
+`reviewed.yml` file lists reviews per language; a language served without a review is shown as "first draft,
+under review".
+
+**Standard sentence for "About" pages.** "This guide (this lab) is written and programmed with the help of
+artificial intelligence agents, under the direction of its author. Figures and legal references point to kept
+sources. Texts not yet reviewed by a person are marked as first drafts."
