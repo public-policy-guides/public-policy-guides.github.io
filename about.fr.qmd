@@ -19,3 +19,7 @@ lang: fr
 {{< include _blocs/ouverture.fr.qmd >}}
 
 {{< include _blocs/contribuer.fr.qmd >}}
+
+## Usage de l'intelligence artificielle
+
+Les guides et les labs de ce projet sont rédigés et programmés avec l'aide d'agents d'intelligence artificielle, sous la direction de leur auteur. Les chiffres et les références juridiques renvoient à des sources conservées. Les textes qui n'ont pas encore été relus par un humain sont signalés comme premiers jets.
