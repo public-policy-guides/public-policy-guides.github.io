@@ -4,10 +4,7 @@ Tenu à jour à chaque point d'arrêt. Une entrée faite sort de la liste (trace
 
 ## Prêt
 
-- **Liens explorateur Sénégal, Mali, Côte d'Ivoire.** `parameters.{sn,ml,ci}.tax-benefit.org` répondent en HTTP 200
-  le 29/12/2026, titres « <Pays> — Paramètres de la législation ». Ajouter « Paramètres de la législation » à
-  `countries/{senegal,mali,cote-divoire}/index.qmd`, même forme que `countries/morocco/index.qmd`, dans la liste (pas
-  après). Vérifier avant une page de paramètre par pays (pas seulement la racine).
+(rien)
 
 ## En attente d'un autre dépôt
 
@@ -17,6 +14,13 @@ Tenu à jour à chaque point d'arrêt. Une entrée faite sort de la liste (trace
   entrée dans `carte.yml` le 28/12 (sinon comptée deux fois ; PR #29 a utilisé une copie corrigée).
 - **Date de l'état des pays** : `carte.yml` reste datée du 26/12 (pas de remesure depuis) ; un état « au 29/12 »
   demande d'abord une remesure de la carte par roadmap.
+
+- **Liens explorateur Sénégal, Mali, Côte d'Ivoire** (deploy, publication des explorateurs). Le 29/12/2026,
+  `parameters.{sn,ml,ci}.tax-benefit.org` répondent 200 mais ne servent qu'une page d'attente (« Première publication
+  en préparation », ~200 octets ; `/parameters` en 404). Ne pas lier avant qu'une page de paramètre réponde. Ensuite :
+  « Paramètres de la législation » dans `countries/{senegal,mali,cote-divoire}/index.qmd` (forme de
+  `countries/morocco/index.qmd`) et « · legislation parameters » sur leur ligne de `index.qmd`. Contrôle :
+  `curl -sL https://parameters.<c>.tax-benefit.org/parameters` renvoie la liste des paramètres.
 
 ## Plus tard
 
