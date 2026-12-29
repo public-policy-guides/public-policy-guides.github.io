@@ -6,13 +6,13 @@ niveau: public
 statut: publiable
 origine: "généré depuis roadmap/carte.yml"
 max: {mots: 1500}
-nombres_admis: [26, 2026]
+nombres_admis: [29, 2026]
 note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées."
 -->
 
 ## Where things stand, country by country
 
-Measured state of each link in the chain, as recorded on 26 December 2026.
+Measured state of each link in the chain, as recorded on 29 December 2026.
 
 ::: {.etat-pays}
 
