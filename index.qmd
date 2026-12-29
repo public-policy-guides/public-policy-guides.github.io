@@ -30,15 +30,15 @@ Open guides to tax and social benefit legislation: what the law says, how it has
 
 - [Senegal](countries/senegal/index.qmd) [draft]{.etiquette-compte}
 
-  Guide: [Français]{lang="fr"} · Public Policy Lab
+  Guide: [Français]{lang="fr"} · Public Policy Lab · legislation parameters
 
 - [Côte d’Ivoire](countries/cote-divoire/index.qmd) [draft]{.etiquette-compte}
 
-  Guide: [Français]{lang="fr"} · Public Policy Lab
+  Guide: [Français]{lang="fr"} · Public Policy Lab · legislation parameters
 
 - [Mali](countries/mali/index.qmd) [draft]{.etiquette-compte}
 
-  Guide: [Français]{lang="fr"} · Public Policy Lab
+  Guide: [Français]{lang="fr"} · Public Policy Lab · legislation parameters
 
 - [Morocco](countries/morocco/index.qmd) [early draft]{.etiquette-compte}
 
