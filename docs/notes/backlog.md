@@ -24,5 +24,9 @@ Tenu à jour à chaque point d'arrêt. Une entrée faite sort de la liste (trace
 
 ## Plus tard
 
+- **Pages ai-policy** : à la prochaine montée de ppg-core (≥ 8b7de61, core#429), régénérer `ai-policy.qmd` et
+  `ai-policy.fr.qmd` par `uv run ppg-structure --page ai-policy --lang en|fr` ; le texte doit coïncider avec la
+  correction de #35 (à un retour à la ligne près). Contrôle : `ppg-acceptance` (jargon interne) vert.
+
 - Liens explorateur engendrés depuis `[modele] explorateur` des guides si le nombre de pays dépasse ~6 (option 2 de
   `plan-liens-explorateur.md`).
