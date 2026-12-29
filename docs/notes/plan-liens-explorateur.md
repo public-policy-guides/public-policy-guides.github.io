@@ -3,6 +3,10 @@
 Worktree : `~/projets/public-policy-guides/wt-portail-explorateur`, branche `liens-explorateur` (depuis `origin/main` 69ad2be).
 Établi le 2026-12-24.
 
+**Clos le 29/12/2026 : fait.** TN et MA (fr, ar) et PY (en, es) ont leur lien dans `countries/*/` (constaté sur main). Les
+suites (Paraguay `[modele] explorateur`, liens SN/ML/CI) sont dans `docs/notes/backlog.md`. Le reste de cette note est
+historique.
+
 ## Objectif
 
 Sur chaque page pays du portail (`countries/<pays>/*.qmd`), ajouter une entrée « Explorateur de paramètres » dans
