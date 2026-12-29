@@ -34,9 +34,9 @@ qui les fabrique et les modèles OpenFisca que ces projets maintiennent.
    n'en montrent au modèle que des sorties filtrées : agrégats, extraits courts.
 7. **Information du public.** Chaque guide et chaque lab le dit sur sa page « À propos », dans chaque édition.
 
-**Relectures.** Dans un guide, les relectures humaines sont inscrites dans un registre public (`verification.yml`,
-à la racine du dépôt du guide) ; la page « Comment ce guide est vérifié » en donne l'état chapitre par chapitre.
-Dans un lab, un fichier `reviewed.yml` liste les relectures par langue ; une langue servie sans relecture est
+**Relectures.** Dans un guide, les relectures humaines sont inscrites dans un registre public, à la racine
+du dépôt du guide ; la page « Comment ce guide est vérifié » en donne l'état chapitre par chapitre.
+Dans un lab, un registre public liste les relectures par langue ; une langue servie sans relecture est
 affichée « premier jet, en cours de relecture ».
 
 **Phrase type des pages « À propos ».** « Ce guide (ce lab) est rédigé et programmé avec l'aide d'agents
