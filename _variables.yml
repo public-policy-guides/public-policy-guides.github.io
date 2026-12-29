@@ -45,9 +45,9 @@ totaux:
   labs_enquete_liste_fr: Tunisie, Sénégal, Mali et Côte d'Ivoire
   labs_enquete_detail_fr: Tunisie (2021), Sénégal et Mali (2011), Côte d'Ivoire (2014)
   pays_en_preparation: 3
-  pays_en_preparation_liste_fr: Ghana, Ouganda et Éthiopie
-  pays_en_preparation_carte_liste_fr: Ghana
-  pays_en_preparation_hors_carte_liste_fr: Ouganda et Éthiopie
+  pays_en_preparation_liste_fr: Ghana, Éthiopie et Ouganda
+  pays_en_preparation_carte_liste_fr: Ghana et Éthiopie
+  pays_en_preparation_hors_carte_liste_fr: Ouganda
   modeles_publies: 6
   lettres:
     nb_pays: huit
