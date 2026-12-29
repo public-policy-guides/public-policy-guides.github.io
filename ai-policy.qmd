@@ -32,9 +32,9 @@ builds them and the OpenFisca models these projects maintain.
    filtered outputs: aggregates, short extracts.
 7. **Informing the public.** Each guide and lab says so on its "About" page, in every edition.
 
-**Reviews.** In a guide, human reviews are entered in a public register (`verification.yml`, at the root of the
-guide's repository); the "How this guide is verified" page shows their state chapter by chapter. In a lab, a
-`reviewed.yml` file lists reviews per language; a language served without a review is shown as "first draft,
+**Reviews.** In a guide, human reviews are entered in a public register at the root of the
+guide's repository; the "How this guide is verified" page shows their state chapter by chapter. In a lab, a
+public register lists reviews per language; a language served without a review is shown as "first draft,
 under review".
 
 **Standard sentence for "About" pages.** "This guide (this lab) is written and programmed with the help of
