@@ -1,0 +1,27 @@
+---
+title: "Uganda"
+subtitle: "Public Policy Guide"
+pagetitle: "Uganda — Public Policy Guides"
+lang: en
+---
+
+::: {.retour lang="en" dir="ltr"}
+[← Public Policy Guides](../../index.qmd)
+:::
+
+::: {.objet-precis}
+An open, sourced guide to the tax and social benefit legislation of Uganda: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+[draft]{.etiquette-compte}
+:::
+
+::: {.sommaire-parties}
+- [The guide](/uganda/en/)
+
+  The guide in English, scheme by scheme: income tax (PAYE, local service tax), VAT, pension contributions (NSSF, PSPF) and the Senior Citizens’ Grant.
+
+:::
+
+::: {.portail-pied}
+Texts, data and tracking of corrections: [the guide’s repository](https://github.com/public-policy-guides/uganda).
+:::
