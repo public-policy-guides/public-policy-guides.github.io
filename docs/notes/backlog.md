@@ -12,8 +12,9 @@ Tenu à jour à chaque point d'arrêt. Une entrée faite sort de la liste (trace
   `prefixes_langue` (`/es`, `/en`). Idem SN/ML/CI (liens publiés au portail le 30/12, EXP-02). Backlog du guide concerné.
 - **Liste manuelle des pays en préparation** (`~/projets/candidatures/base/faits/manuels.yml`) : retirer l'Éthiopie,
   entrée dans `carte.yml` le 28/12 (sinon comptée deux fois ; PR #29 a utilisé une copie corrigée).
-- **Date de l'état des pays** : `carte.yml` reste datée du 26/12 (pas de remesure depuis) ; un état « au 29/12 »
-  demande d'abord une remesure de la carte par roadmap.
+- **État des pays après le 29/12** (31/12) : `carte.yml` (roadmap) est datée du 29/12 mais porte des phrases du
+  30-31/12 ; on attend (roadmap, option c) : remesure des 12 pays le 01/01, carte.yml redatée, puis demande de régénération
+  (`chiffres.py --sortie /tmp/…`, `importer_variables.py`, `blocs_etat_pays.py`). La RDC, non relue, n'entre que dans « pays en préparation » (Q112 a).
 
 ## Plus tard
 
