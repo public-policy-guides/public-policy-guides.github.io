@@ -44,6 +44,10 @@ Open guides to tax and social benefit legislation: what the law says, how it has
 
   Guide: [Français]{lang="fr"} · Public Policy Lab · legislation parameters
 
+- [Democratic Republic of the Congo](countries/dr-congo/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [Français]{lang="fr"}
+
 - [Morocco](countries/morocco/index.qmd) [early draft]{.etiquette-compte}
 
   Guide: [Français]{lang="fr"} · [العربية]{lang="ar"} · Public Policy Lab · legislation parameters
