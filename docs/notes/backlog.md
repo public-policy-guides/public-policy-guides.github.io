@@ -4,15 +4,15 @@ Tenu à jour à chaque point d'arrêt. Une entrée faite sort de la liste (trace
 
 ## Prêt
 
-(rien)
+- **Labs publics sur les pages pays** (01/01/2027) : `carte.yml` déclare `liens.lab_public` pour TN, SN, ML, CI, PY
+  (`lab-<pays>-public.tax-benefit.org`, 200 le 01/01) ; le bloc `etat-pays` les lie (#42), pas les pages
+  `countries/*`. Ajouter une entrée « Lab public (sans compte, sans données) » après le Lab, dans chaque langue de
+  page, et sur la ligne du pays dans `index.qmd`.
 
 ## En attente d'un autre dépôt
 
 - **Paraguay : déclarer `[modele] explorateur`** dans `paraguay/socle.toml` (absent le 29/12), avec
   `prefixes_langue` (`/es`, `/en`). Idem SN/ML/CI (liens publiés au portail le 30/12, EXP-02). Backlog du guide concerné.
-- **État des pays après le 29/12** (31/12) : `carte.yml` (roadmap) est datée du 29/12 mais porte des phrases du
-  30-31/12 ; on attend (roadmap, option c) : remesure des 12 pays le 01/01, carte.yml redatée, puis demande de régénération
-  (`chiffres.py --sortie /tmp/…`, `importer_variables.py`, `blocs_etat_pays.py`). La RDC, non relue, n'entre que dans « pays en préparation » (Q112 a).
 
 ## Plus tard
 
