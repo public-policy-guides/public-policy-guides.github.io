@@ -1,28 +1,28 @@
 # Copie de _variables.yml (généré par chiffres.py depuis roadmap/carte.yml), faite par scripts/importer_variables.py :
 # ne pas éditer à la main. Lu par les blocs de présentation (_blocs/) via {{< var ... >}}.
-date_carte: '2026-12-29'
-date_carte_fr: 29 décembre 2026
-mois_carte_fr: décembre 2026
+date_carte: '2027-01-01'
+date_carte_fr: 1 janvier 2027
+mois_carte_fr: janvier 2027
 limites: oui
 nb_pays: 8
 pays_liste_fr: Tunisie, Maroc, Sénégal, Mali, Côte d'Ivoire, Paraguay, Égypte et Jordanie
 pays_liste_en: Tunisia, Morocco, Senegal, Mali, Côte d'Ivoire, Paraguay, Egypt and Jordan
 totaux:
   niveau3:
-    textes: 1
-    statistiques: 1
-    microdonnees: 4
-    modele: 3
-    explorateur: 3
-    guide: 1
-    lab: 6
-  niveau3_total: 19
-  niveau2:
-    textes: 4
+    textes: 5
     statistiques: 8
     microdonnees: 4
     modele: 6
     explorateur: 3
+    guide: 3
+    lab: 6
+  niveau3_total: 35
+  niveau2:
+    textes: 8
+    statistiques: 8
+    microdonnees: 5
+    modele: 8
+    explorateur: 6
     guide: 8
     lab: 6
   textes_cites: 3260
@@ -32,11 +32,11 @@ totaux:
   labs_ouverts: 6
   liens_lab: 6
   liens_explorateur: 3
-  liens_lab_public: 4
+  liens_lab_public: 5
   liens_guide: 8
   paliers:
     minimal: 6
-    complet: 1
+    complet: 4
   chaines_completes: 6
   chaines_completes_liste_fr: Tunisie, Maroc, Sénégal, Mali, Côte d'Ivoire et Paraguay
   guide_seul: 2
@@ -44,25 +44,25 @@ totaux:
   labs_enquete: 4
   labs_enquete_liste_fr: Tunisie, Sénégal, Mali et Côte d'Ivoire
   labs_enquete_detail_fr: Tunisie (2021), Sénégal et Mali (2011), Côte d'Ivoire (2014)
-  pays_en_preparation: 3
-  pays_en_preparation_liste_fr: Ghana, Éthiopie et Ouganda
-  pays_en_preparation_carte_liste_fr: Ghana et Éthiopie
-  pays_en_preparation_hors_carte_liste_fr: Ouganda
-  modeles_publies: 6
+  pays_en_preparation: 4
+  pays_en_preparation_liste_fr: Ghana, Éthiopie, République démocratique du Congo et Ouganda
+  pays_en_preparation_carte_liste_fr: Ghana, Éthiopie, République démocratique du Congo et Ouganda
+  pays_en_preparation_hors_carte_liste_fr: ''
+  modeles_publies: 8
   lettres:
     nb_pays: huit
     chaines_completes: six
     guide_seul: deux
     labs_enquete: quatre
-    pays_en_preparation: trois
-    modeles_publies: six
+    pays_en_preparation: quatre
+    modeles_publies: huit
   lettres_maj:
     nb_pays: Huit
     chaines_completes: Six
     guide_seul: Deux
     labs_enquete: Quatre
-    pays_en_preparation: Trois
-    modeles_publies: Six
+    pays_en_preparation: Quatre
+    modeles_publies: Huit
 pays:
   tn:
     nom_fr: Tunisie
@@ -143,27 +143,31 @@ pays:
       explorateur: https://parameters.ma.tax-benefit.org/
     maillons:
       textes:
-        niveau: 2
-        state_en: Official bulletin available as PDF from the official website; 12,731 issues collected, 1912 to today, in French and Arabic.
-        phrase_en: Official bulletin available as PDF from the official website; 12,731 issues collected, 1912 to today, in French and Arabic.
-        state_fr: Bulletin officiel disponible en PDF sur le site officiel ; 12 731 numéros collectés, de 1912 à aujourd'hui, en français et en arabe.
-        phrase_fr: Bulletin officiel disponible en PDF sur le site officiel ; 12 731 numéros collectés, de 1912 à aujourd'hui, en français et en arabe.
+        niveau: 3
+        state_en: Official bulletin available as PDF from the official website; 12,731 issues collected, 1912 to today, in French and Arabic; a searchable catalogue of 2,808 Arabic issues held locally.
+        phrase_en: Official bulletin available as PDF from the official website; 12,731 issues collected, 1912 to today, in French and Arabic; a searchable catalogue of 2,808 Arabic issues held locally.
+        state_fr: Bulletin officiel disponible en PDF sur le site officiel ; 12 731 numéros collectés, de 1912 à aujourd'hui, en français et en arabe ; catalogue interrogeable de 2 808 numéros en arabe,
+          tenu en local.
+        phrase_fr: Bulletin officiel disponible en PDF sur le site officiel ; 12 731 numéros collectés, de 1912 à aujourd'hui, en français et en arabe ; catalogue interrogeable de 2 808 numéros en arabe,
+          tenu en local.
         n1: 12 731
         n2: '1912'
+        n3: 2 808
       statistiques:
-        niveau: 2
-        state_en: 12 statistical and public accounts sources registered; 208 files in the corpus.
-        phrase_en: 12 statistical and public accounts sources registered; 208 files in the corpus.
-        state_fr: 12 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
-        phrase_fr: 12 sources statistiques et de comptes publics répertoriées ; 208 fichiers dans le corpus.
+        niveau: 3
+        state_en: 12 statistical and public accounts sources registered; 41 data files, including a 66-year series.
+        phrase_en: 12 statistical and public accounts sources registered; 41 data files, including a 66-year series.
+        state_fr: 12 sources statistiques et de comptes publics répertoriées ; 41 fichiers de données, dont une série de 66 ans.
+        phrase_fr: 12 sources statistiques et de comptes publics répertoriées ; 41 fichiers de données, dont une série de 66 ans.
         n1: '12'
-        n2: '208'
+        n2: '41'
+        n3: '66'
       microdonnees:
-        niveau: 1
-        state_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
-        phrase_en: 'Consumption (2014) and living standards (2007) surveys held, not yet plugged in: the lab runs on test cases.'
-        state_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
-        phrase_fr: 'Enquêtes sur la consommation (2014) et sur les niveaux de vie (2007) détenues, pas encore raccordées : le lab fonctionne sur des cas types.'
+        niveau: 2
+        state_en: 'Consumption survey (2014) converted to parquet for the model; living-standards survey (2007) held, not yet plugged in: the lab still runs on test cases.'
+        phrase_en: 'Consumption survey (2014) converted to parquet for the model; living-standards survey (2007) held, not yet plugged in: the lab still runs on test cases.'
+        state_fr: 'Enquête sur la consommation (2014) convertie en parquet pour le modèle ; enquête sur les niveaux de vie (2007) détenue, pas encore raccordée : le lab fonctionne encore sur des cas types.'
+        phrase_fr: 'Enquête sur la consommation (2014) convertie en parquet pour le modèle ; enquête sur les niveaux de vie (2007) détenue, pas encore raccordée : le lab fonctionne encore sur des cas types.'
         n1: '2014'
         n2: '2007'
       modele:
@@ -181,13 +185,13 @@ pays:
         state_fr: En ligne sur parameters.ma.
         phrase_fr: En ligne sur parameters.ma.
       guide:
-        niveau: 2
-        state_en: Online in French and Arabic, 6 policy instruments.
-        limits_en: pensions still to write; Arabic not yet reviewed.
-        phrase_en: Online in French and Arabic, 6 policy instruments; pensions still to write; Arabic not yet reviewed.
-        state_fr: En ligne en français et en arabe, 6 dispositifs.
-        limits_fr: retraites encore à rédiger ; version arabe pas encore relue.
-        phrase_fr: En ligne en français et en arabe, 6 dispositifs ; retraites encore à rédiger ; version arabe pas encore relue.
+        niveau: 3
+        state_en: Online in French and Arabic, 6 policy instruments including pensions, every dated step verified.
+        limits_en: Arabic not yet reviewed.
+        phrase_en: Online in French and Arabic, 6 policy instruments including pensions, every dated step verified; Arabic not yet reviewed.
+        state_fr: En ligne en français et en arabe, 6 dispositifs dont les retraites, chaque étape datée vérifiée.
+        limits_fr: version arabe pas encore relue.
+        phrase_fr: En ligne en français et en arabe, 6 dispositifs dont les retraites, chaque étape datée vérifiée ; version arabe pas encore relue.
         n1: '6'
       lab:
         niveau: 3
@@ -206,16 +210,22 @@ pays:
       lab_public: https://lab-senegal-public.tax-benefit.org/
     maillons:
       textes:
-        niveau: 1
-        state_en: 670 official journal issues collected for every year since 2020; 295 with OCR.
-        phrase_en: 670 official journal issues collected for every year since 2020; 295 with OCR.
-        state_fr: 670 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 295 numérisés en texte.
-        phrase_fr: 670 numéros du journal officiel collectés, pour chaque année depuis 2020 ; 295 numérisés en texte.
-        n1: '670'
-        n2: '2020'
-        n3: '295'
+        niveau: 3
+        state_en: 1,436 official journal issues collected (1960-2026, complete since 2020); a searchable catalogue lists 2,082; 713 readable in full text, 322 more through their table of contents.
+        phrase_en: 1,436 official journal issues collected (1960-2026, complete since 2020); a searchable catalogue lists 2,082; 713 readable in full text, 322 more through their table of contents.
+        state_fr: 1 436 numéros du journal officiel collectés (1960-2026, suivi complet depuis 2020) ; un catalogue interrogeable en recense 2 082 ; 713 lisibles en texte intégral, 322 de plus par leur
+          sommaire.
+        phrase_fr: 1 436 numéros du journal officiel collectés (1960-2026, suivi complet depuis 2020) ; un catalogue interrogeable en recense 2 082 ; 713 lisibles en texte intégral, 322 de plus par leur
+          sommaire.
+        n1: 1 436
+        n2: '1960'
+        n3: '2026'
+        n4: '2020'
+        n5: 2 082
+        n6: '713'
+        n7: '322'
       statistiques:
-        niveau: 2
+        niveau: 3
         state_en: 22 sources registered; dated series for GDP, government operations and prices.
         phrase_en: 22 sources registered; dated series for GDP, government operations and prices.
         state_fr: 22 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix.
@@ -240,11 +250,13 @@ pays:
         phrase_fr: Publié sur PyPI ; 45 fichiers de paramètres, tous référencés.
         n1: '45'
       explorateur:
-        niveau: 1
-        state_en: Not online yet.
-        phrase_en: Not online yet.
-        state_fr: Pas encore en ligne.
-        phrase_fr: Pas encore en ligne.
+        niveau: 2
+        state_en: Online since 30 December 2026 (parameters.sn.tax-benefit.org).
+        phrase_en: Online since 30 December 2026 (parameters.sn.tax-benefit.org).
+        state_fr: En ligne depuis le 30 décembre 2026 (parameters.sn.tax-benefit.org).
+        phrase_fr: En ligne depuis le 30 décembre 2026 (parameters.sn.tax-benefit.org).
+        n1: '30'
+        n2: '2026'
       guide:
         niveau: 2
         state_en: Online in French, 12 policy instruments.
@@ -254,12 +266,13 @@ pays:
         n1: '12'
       lab:
         niveau: 3
-        state_en: Open to invited users since December 2026, with 2011 survey data.
-        phrase_en: Open to invited users since December 2026, with 2011 survey data.
-        state_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011.
-        phrase_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011.
+        state_en: Open to invited users since December 2026, with the 2011 and 2021 household survey data; a public version without data is also online.
+        phrase_en: Open to invited users since December 2026, with the 2011 and 2021 household survey data; a public version without data is also online.
+        state_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011 et de 2021 ; une version publique sans données est aussi en ligne.
+        phrase_fr: Ouvert aux utilisateurs invités depuis décembre 2026, avec les données d'enquête de 2011 et de 2021 ; une version publique sans données est aussi en ligne.
         n1: '2026'
         n2: '2011'
+        n3: '2021'
   ml:
     nom_fr: Mali
     nom_en: Mali
@@ -271,17 +284,15 @@ pays:
       lab_public: https://lab-mali-public.tax-benefit.org/
     maillons:
       textes:
-        niveau: 2
-        state_en: 1,526 official journal issues collected for every year since 1997.
-        limits_en: no searchable catalogue yet.
-        phrase_en: 1,526 official journal issues collected for every year since 1997; no searchable catalogue yet.
-        state_fr: 1 526 numéros du journal officiel collectés, pour chaque année depuis 1997.
-        limits_fr: pas encore de catalogue consultable.
-        phrase_fr: 1 526 numéros du journal officiel collectés, pour chaque année depuis 1997 ; pas encore de catalogue consultable.
-        n1: 1 526
+        niveau: 3
+        state_en: 1,527 official journal issues collected for every year since 1997, with a searchable catalogue.
+        phrase_en: 1,527 official journal issues collected for every year since 1997, with a searchable catalogue.
+        state_fr: 1 527 numéros du journal officiel collectés, pour chaque année depuis 1997, avec un catalogue interrogeable.
+        phrase_fr: 1 527 numéros du journal officiel collectés, pour chaque année depuis 1997, avec un catalogue interrogeable.
+        n1: 1 527
         n2: '1997'
       statistiques:
-        niveau: 2
+        niveau: 3
         state_en: 13 sources registered; dated series for GDP, government operations and prices; debt series checked.
         phrase_en: 13 sources registered; dated series for GDP, government operations and prices; debt series checked.
         state_fr: 13 sources répertoriées ; séries datées du PIB, des opérations de l'État et des prix ; séries de dette vérifiées.
@@ -300,22 +311,24 @@ pays:
         n3: '2021'
       modele:
         niveau: 2
-        state_en: Released on PyPI; 24 parameter files, 66% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
+        state_en: Released on PyPI; 24 parameter files, 79% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
           wage.
-        phrase_en: Released on PyPI; 24 parameter files, 66% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
+        phrase_en: Released on PyPI; 24 parameter files, 79% referenced; covers wage income tax, social contributions, corporate and property taxes, VAT, customs and registration duties, and the minimum
           wage.
-        state_fr: Publié sur PyPI ; 24 fichiers de paramètres, dont 66 % référencés ; couvre l'impôt sur les traitements et salaires, les cotisations sociales, l'impôt sur les sociétés et les impôts fonciers,
+        state_fr: Publié sur PyPI ; 24 fichiers de paramètres, dont 79 % référencés ; couvre l'impôt sur les traitements et salaires, les cotisations sociales, l'impôt sur les sociétés et les impôts fonciers,
           la TVA, les droits de douane et d'enregistrement, et le salaire minimum.
-        phrase_fr: Publié sur PyPI ; 24 fichiers de paramètres, dont 66 % référencés ; couvre l'impôt sur les traitements et salaires, les cotisations sociales, l'impôt sur les sociétés et les impôts fonciers,
+        phrase_fr: Publié sur PyPI ; 24 fichiers de paramètres, dont 79 % référencés ; couvre l'impôt sur les traitements et salaires, les cotisations sociales, l'impôt sur les sociétés et les impôts fonciers,
           la TVA, les droits de douane et d'enregistrement, et le salaire minimum.
         n1: '24'
-        n2: '66'
+        n2: '79'
       explorateur:
-        niveau: 1
-        state_en: Not online yet.
-        phrase_en: Not online yet.
-        state_fr: Pas encore en ligne.
-        phrase_fr: Pas encore en ligne.
+        niveau: 2
+        state_en: Online since 30 December 2026, in French.
+        phrase_en: Online since 30 December 2026, in French.
+        state_fr: En ligne depuis le 30 décembre 2026, en français.
+        phrase_fr: En ligne depuis le 30 décembre 2026, en français.
+        n1: '30'
+        n2: '2026'
       guide:
         niveau: 2
         state_en: Online in French, 16 policy instruments (taxes, social contributions, pensions, minimum wage).
@@ -341,7 +354,7 @@ pays:
       lab_public: https://lab-cote-divoire-public.tax-benefit.org/
     maillons:
       textes:
-        niveau: 1
+        niveau: 2
         state_en: 63 legal texts collected (1999 to 2026).
         limits_en: no official journal collection yet.
         phrase_en: 63 legal texts collected (1999 to 2026); no official journal collection yet.
@@ -352,7 +365,7 @@ pays:
         n2: '1999'
         n3: '2026'
       statistiques:
-        niveau: 2
+        niveau: 3
         state_en: 19 sources registered; dated series for government operations and prices.
         phrase_en: 19 sources registered; dated series for government operations and prices.
         state_fr: 19 sources répertoriées ; séries datées des opérations de l'État et des prix.
@@ -370,19 +383,20 @@ pays:
         n2: '2018'
         n3: '2021'
       modele:
-        niveau: 2
-        state_en: Released on PyPI; 79 parameter files, 98% referenced.
-        phrase_en: Released on PyPI; 79 parameter files, 98% referenced.
-        state_fr: Publié sur PyPI ; 79 fichiers de paramètres, dont 98 % référencés.
-        phrase_fr: Publié sur PyPI ; 79 fichiers de paramètres, dont 98 % référencés.
-        n1: '79'
-        n2: '98'
+        niveau: 3
+        state_en: Released on PyPI; 80 parameter files, all referenced.
+        phrase_en: Released on PyPI; 80 parameter files, all referenced.
+        state_fr: Publié sur PyPI ; 80 fichiers de paramètres, tous référencés.
+        phrase_fr: Publié sur PyPI ; 80 fichiers de paramètres, tous référencés.
+        n1: '80'
       explorateur:
-        niveau: 1
-        state_en: Not online yet.
-        phrase_en: Not online yet.
-        state_fr: Pas encore en ligne.
-        phrase_fr: Pas encore en ligne.
+        niveau: 2
+        state_en: Online since 30 December 2026.
+        phrase_en: Online since 30 December 2026.
+        state_fr: En ligne depuis le 30 décembre 2026.
+        phrase_fr: En ligne depuis le 30 décembre 2026.
+        n1: '30'
+        n2: '2026'
       guide:
         niveau: 2
         state_en: Online in French, 19 policy instruments.
@@ -405,6 +419,7 @@ pays:
       portail: https://public-policy-guides.github.io/countries/paraguay/index.html
       guide: https://public-policy-guides.github.io/paraguay/en/
       lab: https://lab-paraguay.tax-benefit.org/
+      lab_public: https://lab-paraguay-public.tax-benefit.org/
       explorateur: https://parameters.py.tax-benefit.org/
     maillons:
       textes:
@@ -417,13 +432,14 @@ pays:
         n2: '2019'
         n3: '55'
       statistiques:
-        niveau: 2
-        state_en: 15 sources registered; 189 files from the central bank, the ministry and the statistics institute.
-        phrase_en: 15 sources registered; 189 files from the central bank, the ministry and the statistics institute.
-        state_fr: 15 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
-        phrase_fr: 15 sources répertoriées ; 189 fichiers de la banque centrale, du ministère et de l'institut de statistique.
+        niveau: 3
+        state_en: 15 sources registered; 32 data files in the guide, including a 53-year series.
+        phrase_en: 15 sources registered; 32 data files in the guide, including a 53-year series.
+        state_fr: 15 sources répertoriées ; 32 fichiers de données dans le guide, dont une série de 53 ans.
+        phrase_fr: 15 sources répertoriées ; 32 fichiers de données dans le guide, dont une série de 53 ans.
         n1: '15'
-        n2: '189'
+        n2: '32'
+        n3: '53'
       microdonnees:
         niveau: 1
         state_en: Labour force (2022 to 2025) and income and expenditure (2011 to 2012) surveys held, not yet plugged in.
@@ -435,15 +451,12 @@ pays:
         n3: '2011'
         n4: '2012'
       modele:
-        niveau: 2
-        state_en: Released on PyPI; 23 parameter files, 56% referenced.
-        limits_en: no VAT yet.
-        phrase_en: Released on PyPI; 23 parameter files, 56% referenced; no VAT yet.
-        state_fr: Publié sur PyPI ; 23 fichiers de paramètres, dont 56 % référencés.
-        limits_fr: pas encore de TVA.
-        phrase_fr: Publié sur PyPI ; 23 fichiers de paramètres, dont 56 % référencés ; pas encore de TVA.
-        n1: '23'
-        n2: '56'
+        niveau: 3
+        state_en: Released on PyPI; 26 parameter files, all referenced, including VAT.
+        phrase_en: Released on PyPI; 26 parameter files, all referenced, including VAT.
+        state_fr: Publié sur PyPI ; 26 fichiers de paramètres, tous référencés, TVA incluse.
+        phrase_fr: Publié sur PyPI ; 26 fichiers de paramètres, tous référencés, TVA incluse.
+        n1: '26'
       explorateur:
         niveau: 3
         state_en: Online at parameters.py.
@@ -473,21 +486,22 @@ pays:
       guide: https://public-policy-guides.github.io/egypt/
     maillons:
       textes:
-        niveau: 1
-        state_en: Official gazette partly registered.
-        limits_en: no systematic collection yet.
-        phrase_en: Official gazette partly registered; no systematic collection yet.
-        state_fr: Journal officiel partiellement répertorié.
-        limits_fr: pas encore de collecte systématique.
-        phrase_fr: Journal officiel partiellement répertorié ; pas encore de collecte systématique.
+        niveau: 3
+        state_en: Searchable official-gazette catalogue (1,763 issues) and a source registry with 561 provenance entries, checksummed.
+        phrase_en: Searchable official-gazette catalogue (1,763 issues) and a source registry with 561 provenance entries, checksummed.
+        state_fr: Catalogue interrogeable du journal officiel (1 763 numéros) et registre de sources avec 561 entrées de provenance, avec empreinte.
+        phrase_fr: Catalogue interrogeable du journal officiel (1 763 numéros) et registre de sources avec 561 entrées de provenance, avec empreinte.
+        n1: 1 763
+        n2: '561'
       statistiques:
-        niveau: 2
-        state_en: 77 sources registered; 16 series extracted (budget outturn, taxes, customs).
-        phrase_en: 77 sources registered; 16 series extracted (budget outturn, taxes, customs).
-        state_fr: 77 sources répertoriées ; 16 séries extraites (exécution budgétaire, impôts, douanes).
-        phrase_fr: 77 sources répertoriées ; 16 séries extraites (exécution budgétaire, impôts, douanes).
+        niveau: 3
+        state_en: 77 sources registered; 133 data files, including a 53-year national accounts series.
+        phrase_en: 77 sources registered; 133 data files, including a 53-year national accounts series.
+        state_fr: 77 sources répertoriées ; 133 fichiers de données, dont une série de comptes nationaux sur 53 ans.
+        phrase_fr: 77 sources répertoriées ; 133 fichiers de données, dont une série de comptes nationaux sur 53 ans.
         n1: '77'
-        n2: '16'
+        n2: '133'
+        n3: '53'
       microdonnees:
         niveau: 0
         state_en: No microdata yet.
@@ -495,11 +509,12 @@ pays:
         state_fr: Pas encore de microdonnées.
         phrase_fr: Pas encore de microdonnées.
       modele:
-        niveau: 0
-        state_en: No OpenFisca model yet.
-        phrase_en: No OpenFisca model yet.
-        state_fr: Pas encore de modèle OpenFisca.
-        phrase_fr: Pas encore de modèle OpenFisca.
+        niveau: 2
+        state_en: OpenFisca model repository started, packaged, 12 parameter files, half referenced to a text.
+        phrase_en: OpenFisca model repository started, packaged, 12 parameter files, half referenced to a text.
+        state_fr: Dépôt de modèle OpenFisca commencé, empaqueté, 12 fichiers de paramètres, dont la moitié référencés à un texte.
+        phrase_fr: Dépôt de modèle OpenFisca commencé, empaqueté, 12 fichiers de paramètres, dont la moitié référencés à un texte.
+        n1: '12'
       explorateur:
         niveau: 0
         state_en: Comes with the model.
@@ -507,11 +522,11 @@ pays:
         state_fr: Prévu une fois le modèle construit.
         phrase_fr: Prévu une fois le modèle construit.
       guide:
-        niveau: 2
-        state_en: Online in English, about 90,000 words, 180 legal texts cited.
-        phrase_en: Online in English, about 90,000 words, 180 legal texts cited.
-        state_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités.
-        phrase_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités.
+        niveau: 3
+        state_en: Online in English, about 90,000 words, 180 legal texts cited, every dated step verified against a primary text.
+        phrase_en: Online in English, about 90,000 words, 180 legal texts cited, every dated step verified against a primary text.
+        state_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités, chaque étape datée vérifiée sur un texte primaire.
+        phrase_fr: En ligne en anglais, environ 90 000 mots, 180 textes juridiques cités, chaque étape datée vérifiée sur un texte primaire.
         n1: 90 000
         n2: '180'
       lab:
@@ -529,7 +544,7 @@ pays:
       guide: https://public-policy-guides.github.io/jordan/en/
     maillons:
       textes:
-        niveau: 1
+        niveau: 2
         state_en: Individual laws collected.
         limits_en: no systematic collection of the official gazette yet.
         phrase_en: Individual laws collected; no systematic collection of the official gazette yet.
@@ -537,7 +552,7 @@ pays:
         limits_fr: pas encore de collecte systématique du journal officiel.
         phrase_fr: Lois collectées une à une ; pas encore de collecte systématique du journal officiel.
       statistiques:
-        niveau: 2
+        niveau: 3
         state_en: 29 sources registered; national accounts, statistical yearbooks and central bank data.
         phrase_en: 29 sources registered; national accounts, statistical yearbooks and central bank data.
         state_fr: 29 sources répertoriées ; comptes nationaux, annuaires statistiques et données de la banque centrale.
@@ -550,11 +565,11 @@ pays:
         state_fr: Pas encore de microdonnées.
         phrase_fr: Pas encore de microdonnées.
       modele:
-        niveau: 0
-        state_en: No OpenFisca model yet.
-        phrase_en: No OpenFisca model yet.
-        state_fr: Pas encore de modèle OpenFisca.
-        phrase_fr: Pas encore de modèle OpenFisca.
+        niveau: 3
+        state_en: 'OpenFisca model built: income tax and social security contributions, every parameter referenced.'
+        phrase_en: 'OpenFisca model built: income tax and social security contributions, every parameter referenced.'
+        state_fr: 'Modèle OpenFisca construit : impôt sur le revenu et cotisations de sécurité sociale, chaque paramètre référencé.'
+        phrase_fr: 'Modèle OpenFisca construit : impôt sur le revenu et cotisations de sécurité sociale, chaque paramètre référencé.'
       explorateur:
         niveau: 0
         state_en: Comes with the model.
