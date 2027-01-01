@@ -6,13 +6,13 @@ niveau: public
 statut: publiable
 origine: "généré depuis roadmap/carte.yml"
 max: {mots: 1500}
-nombres_admis: [29, 2026]
+nombres_admis: [1, 2027]
 note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées."
 -->
 
 ## Where things stand, country by country
 
-Measured state of each link in the chain, as recorded on 29 December 2026.
+Measured state of each link in the chain, as recorded on 1 January 2027.
 
 ::: {.etat-pays}
 
@@ -88,7 +88,7 @@ Measured state of each link in the chain, as recorded on 29 December 2026.
 
 ### {{< var pays.py.nom_en >}}
 
-[Guide]({{< var pays.py.liens.guide >}}) · [Policy lab]({{< var pays.py.liens.lab >}}) · [Parameter explorer]({{< var pays.py.liens.explorateur >}}) · [Country page]({{< var pays.py.liens.portail >}})
+[Guide]({{< var pays.py.liens.guide >}}) · [Policy lab]({{< var pays.py.liens.lab >}}) · [Public policy lab (no sign-in, no data)]({{< var pays.py.liens.lab_public >}}) · [Parameter explorer]({{< var pays.py.liens.explorateur >}}) · [Country page]({{< var pays.py.liens.portail >}})
 
 | Link in the chain | State |
 |----|------------|

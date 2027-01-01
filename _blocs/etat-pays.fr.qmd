@@ -6,13 +6,13 @@ niveau: public
 statut: publiable
 origine: "généré depuis roadmap/carte.yml"
 max: {mots: 1500}
-nombres_admis: [29, 2026]
+nombres_admis: [1, 2027]
 note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pas éditer à la main. Limites affichées."
 -->
 
 ## Où en est chaque pays
 
-État mesuré de chaque maillon de la chaîne, relevé le 29 décembre 2026.
+État mesuré de chaque maillon de la chaîne, relevé le 1er janvier 2027.
 
 ::: {.etat-pays}
 
@@ -88,7 +88,7 @@ note: "Généré par scripts/blocs_etat_pays.py depuis roadmap/carte.yml : ne pa
 
 ### {{< var pays.py.nom_fr >}}
 
-[Guide]({{< var pays.py.liens.guide >}}) · [Lab]({{< var pays.py.liens.lab >}}) · [Explorateur des paramètres]({{< var pays.py.liens.explorateur >}}) · [Page du pays]({{< var pays.py.liens.portail >}})
+[Guide]({{< var pays.py.liens.guide >}}) · [Lab]({{< var pays.py.liens.lab >}}) · [Lab public (sans compte, sans données)]({{< var pays.py.liens.lab_public >}}) · [Explorateur des paramètres]({{< var pays.py.liens.explorateur >}}) · [Page du pays]({{< var pays.py.liens.portail >}})
 
 | Maillon | État |
 |----|------------|
