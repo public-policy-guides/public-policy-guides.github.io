@@ -24,5 +24,8 @@ Tout se consulte en ligne, sans compte.
 | Paraguay | <https://public-policy-guides.github.io/paraguay/en/> | <https://lab-paraguay.tax-benefit.org/> |
 | Égypte | <https://public-policy-guides.github.io/egypt/> | |
 | Jordanie | <https://public-policy-guides.github.io/jordan/en/> | |
+| Ghana | <https://public-policy-guides.github.io/ghana/en/> | |
+| Ouganda | <https://public-policy-guides.github.io/uganda/en/> | |
+| République démocratique du Congo | <https://public-policy-guides.github.io/dr-congo/fr/> | <https://lab-dr-congo.tax-benefit.org/> |
 
 : Adresses des guides et des labs
