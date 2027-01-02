@@ -32,6 +32,10 @@ Open guides to tax and social benefit legislation: what the law says, how it has
 
   Guide: [English]{lang="en"}
 
+- [Ethiopia](countries/ethiopia/index.qmd) [draft]{.etiquette-compte}
+
+  Guide: [English]{lang="en"}
+
 - [Senegal](countries/senegal/index.qmd) [draft]{.etiquette-compte}
 
   Guide: [Français]{lang="fr"} · Public Policy Lab · legislation parameters
