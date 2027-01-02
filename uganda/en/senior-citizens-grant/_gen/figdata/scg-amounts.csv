@@ -1,0 +1,10 @@
+# Figure data — generated on 2026-12-27
+# series : ug-scg-paid, ug-gdp-b2024
+# sources (citation) : 
+# source notes : 
+# method/assumptions : 
+# note : SAGE funds paid to beneficiaries of the Senior Citizens' Grant, fiscal years 2021/22-2023/24
+Year,"Spending, current prices (bn UGX)",% of GDP
+2022,103.1,0.05
+2023,102.1,0.05
+2024,101.3,0.04
